@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ma veille du matin</title>
+<meta name="description" content="Veille quotidienne : automobile, sport, crédit, pouvoir d'achat, néo-banques.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ma veille">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#F4F2FF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F2FF; --surface:#FFFFFF; --ink:#231F3D; --muted:#56536F; --line:#E4E0F7;
+  --home:#6D4AFF; --auto:#F2603A; --fin:#0E9F8E; --lead:#5B3AE0; --accent:var(--home);
+  --tint:color-mix(in srgb,var(--accent) 11%,var(--surface));
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#16132A; --surface:#201C3A; --ink:#F1EFFF; --muted:#A9A5C8; --line:#322D55; --home:#9B84FF; --auto:#FF8D6B; --fin:#3CCDB9; --lead:#4A3AB8;}
+}
+:root{color-scheme:light dark}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.55;padding:env(safe-area-inset-top,0px) 0 calc(90px + env(safe-area-inset-bottom,0px))}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+header{padding:22px 0 6px}
+header h1{font-weight:800;font-size:28px;line-height:1.15;margin:0;letter-spacing:-.02em}
+header p{margin:4px 0 0;color:var(--muted);font-size:14px}
+h2{font-size:15px;font-weight:700;margin:20px 0 8px;color:var(--muted)}
+.card{background:var(--surface);border-radius:18px;margin:12px 0;overflow:hidden;box-shadow:0 1px 0 var(--line)}
+.head{background:var(--tint);padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:700;font-size:18px;border-bottom:3px solid var(--accent)}
+.count{font-weight:500;font-size:13px;color:var(--muted);white-space:nowrap}
+.body{padding:12px 16px 6px}
+.resume{margin:0 0 6px}
+.art{display:block;text-decoration:none;color:inherit;padding:12px 0;border-top:1px solid var(--line)}
+.card .body>.art:first-child{border-top:0}
+.art b{display:block;font-weight:700;font-size:15.5px;line-height:1.35}
+.art span{font-size:13px;color:var(--muted)}
+.art .why{display:block;font-size:14px;color:var(--ink);margin-top:2px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--ink);background:color-mix(in srgb,var(--c) 20%,var(--surface));border-radius:99px;padding:3px 12px 3px 9px;margin-bottom:6px}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
+.lead{display:block;text-decoration:none;background:var(--lead);color:#fff;border-radius:22px;padding:18px;margin:14px 0}
+.lead .chip{background:#fff;color:#2B1B86}
+.lead .chip::before{background:#5B3AE0}
+.lead b{display:block;font-size:22px;line-height:1.25;font-weight:800;letter-spacing:-.01em}
+.lead p{margin:8px 0 0;font-size:15px}
+.lead span.d{font-size:13px;display:block;margin-top:8px}
+.msg{background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:16px;margin:18px 0;color:var(--muted)}
+.tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);display:flex;gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));z-index:5}
+.tabbar button{flex:1;border:0;background:none;color:var(--muted);font:700 14px "Plus Jakarta Sans",system-ui,sans-serif;min-height:48px;border-radius:14px;cursor:pointer}
+.tabbar button[aria-selected="true"]{color:var(--ink);background:var(--tint);box-shadow:inset 0 -3px 0 var(--accent)}
+a:focus-visible,.tabbar button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><h1>Ma veille du matin</h1><p id="meta">Chargement…</p></header>
+  <main id="contenu" role="tabpanel"></main>
+</div>
+<nav class="tabbar" role="tablist" aria-label="Rubriques">
+  <button role="tab" id="t-home" aria-selected="true">Accueil</button>
+  <button role="tab" id="t-auto_sport" aria-selected="false">Auto et sport</button>
+  <button role="tab" id="t-finance" aria-selected="false">Finance</button>
+</nav>
+<script>
+var DATA = null, tab = "home";
+var COULEUR = {auto_sport: "auto", finance: "fin"};
+var TITRES = {"auto_sport": "Auto et sport", "finance": "Finance"};
+
+function esc(s){return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function lien(u){return /^https?:\/\//i.test(u || "") ? u : "#"}
+function quand(iso){
+  var d = new Date(iso); if (isNaN(d)) return "";
+  var p = {}; new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"numeric", month:"short", hour:"2-digit", minute:"2-digit", hour12:false})
+    .formatToParts(d).forEach(function(x){p[x.type] = x.value});
+  return p.day + " " + p.month + " · " + p.hour + " h " + p.minute;
+}
+function art(a){
+  return '<a class="art" href="' + esc(lien(a.lien)) + '" target="_blank" rel="noopener"><b>' + esc(a.titre) + '</b><span>' +
+    esc(a.source) + ' · ' + esc(quand(a.date)) + '</span>' + (a.pourquoi ? '<span class="why">' + esc(a.pourquoi) + '</span>' : '') + '</a>';
+}
+function render(){
+  var h = "", main = document.getElementById("contenu");
+  document.documentElement.style.setProperty("--accent", "var(--" + (tab === "home" ? "home" : COULEUR[tab]) + ")");
+  if (!DATA) { main.innerHTML = '<div class="msg">Impossible de charger la veille. Vérifie ta connexion puis rouvre l’application.</div>'; return; }
+  if (tab === "home") {
+    var u = DATA.accueil && DATA.accueil.une;
+    if (!u) h = '<div class="msg">Aucune information importante aujourd’hui.</div>';
+    else {
+      h = '<a class="lead" href="' + esc(lien(u.lien)) + '" target="_blank" rel="noopener"><span class="chip">À la une · ' + esc(u.sujet) + '</span><b>' + esc(u.titre) +
+        '</b>' + (u.pourquoi ? '<p>' + esc(u.pourquoi) + '</p>' : '') + '<span class="d">' + esc(u.source) + ' · ' + esc(quand(u.date)) + '</span></a>';
+      var autres = DATA.accueil.autres || [];
+      if (autres.length) h += '<h2>Les autres infos importantes</h2><div class="card"><div class="body">' + autres.map(function(i){
+        var c = COULEUR[i.rubrique] || "home";
+        return '<a class="art" href="' + esc(lien(i.lien)) + '" target="_blank" rel="noopener"><span class="chip" style="--c:var(--' + c + ')">' + esc(i.sujet) + '</span><b>' + esc(i.titre) +
+          '</b><span>' + esc(i.source) + ' · ' + esc(quand(i.date)) + '</span></a>';
+      }).join("") + '</div></div>';
+    }
+  } else {
+    var sujets = (DATA.rubriques || {})[tab] || [];
+    h = sujets.map(function(t){
+      var n = (t.actus || []).length;
+      return '<section class="card"><div class="head"><span>' + esc(t.nom) + '</span><span class="count">' + n + (n > 1 ? ' actus' : ' actu') + '</span></div><div class="body"><p class="resume">' +
+        esc(t.resume) + '</p>' + (t.actus || []).map(art).join("") + '</div></section>';
+    }).join("") || '<div class="msg">Rien à afficher pour cette rubrique.</div>';
+  }
+  main.innerHTML = h;
+  ["home","auto_sport","finance"].forEach(function(k){document.getElementById("t-" + k).setAttribute("aria-selected", k === tab)});
+}
+["home","auto_sport","finance"].forEach(function(k){
+  document.getElementById("t-" + k).onclick = function(){tab = k; render(); window.scrollTo(0, 0)};
+});
+function charger(){
+  fetch("data/veille.json?v=" + Date.now(), {cache: "no-store"})
+    .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(j){
+      DATA = j;
+      var d = new Date(j.genere_le), jr = new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", weekday:"long", day:"numeric", month:"long", hour:"2-digit", minute:"2-digit", hour12:false}).format(d);
+      document.getElementById("meta").textContent = "Mise à jour " + jr.replace(":", " h ");
+      render();
+    })
+    .catch(function(){ DATA = null; document.getElementById("meta").textContent = "Veille indisponible"; render(); });
+}
+document.addEventListener("visibilitychange", function(){ if (!document.hidden) charger(); });
+charger();
+</script>
+</body>
+</html>
