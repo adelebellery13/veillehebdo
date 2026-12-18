@@ -24,14 +24,17 @@ CONFIG = ICI / "veille-config.json"
 SORTIE = ICI / "data" / "veille.json"
 CANDIDATS = ICI / "data" / "candidats.json"
 MODELE = os.environ.get("VEILLE_MODELE", "claude-sonnet-5-5")
-MAX_PAR_SUJET = 8
+MAX_PAR_SUJET = 12
 NB_ACCUEIL = 6  # 1 à la une + 5 autres
 
 SYSTEME = (
-    "Tu rédiges la veille quotidienne d'une lectrice francophone. "
-    "Tu t'appuies UNIQUEMENT sur les titres fournis : tu n'ajoutes aucun fait, "
-    "chiffre ou nom qui n'y figure pas. Si les titres ne permettent pas de conclure, "
-    "tu le dis simplement. Réponds uniquement avec un JSON valide, sans texte autour."
+    "Tu rédiges la veille quotidienne d'une lectrice francophone, cheffe de projet. "
+    "Tu t'appuies UNIQUEMENT sur les titres fournis : tu n'ajoutes aucun fait, chiffre ou nom "
+    "qui n'y figure pas. Tu écartes sans hésiter les articles hors sujet, les annonces "
+    "commerciales, les petites annonces, les rétrospectives et les articles qui semblent anciens. "
+    "Tu écris des phrases factuelles et directes. Tu ne commentes JAMAIS les limites des titres "
+    "(n'écris pas « les titres ne permettent pas », « les titres du jour portent sur », etc.). "
+    "Réponds uniquement avec un JSON valide, sans texte autour."
 )
 
 
@@ -116,6 +119,8 @@ def garder(a, sujet, cfg, limite):
     """Applique la liste blanche, la fenêtre de temps et les règles du sujet."""
     if a["date"] < limite or not domaine_autorise(a["domaine"], domaines(sujet)):
         return False
+    if domaine_autorise(a["domaine"], cfg.get("domaines_exclus", [])):
+        return False
     t = a["titre"].lower()
     exclus = cfg.get("defauts_proposes_a_valider", {}).get("a_exclure", [])
     if any(x.lower() in t for x in exclus):
@@ -147,11 +152,12 @@ def collecter(sujet, cfg):
     fen = cfg["publication"]["fenetre_heures"]
     limite = datetime.now(timezone.utc) - timedelta(hours=fen)
     sites = " OR ".join(f"site:{d}" for d in domaines(sujet))
+    excl = "".join(f" -site:{d}" for d in cfg.get("domaines_exclus", []))
     jours = max(1, -(-fen // 24))
     trouves = []
     for q, combo in requetes(sujet):
         url = ("https://news.google.com/rss/search?q="
-               + urllib.parse.quote(f"{q} ({sites}) when:{jours}d")
+               + urllib.parse.quote(f"{q} ({sites}){excl} when:{jours}d")
                + "&hl=fr&gl=FR&ceid=FR:fr")
         try:
             arts = lire_flux(telecharger(url))
@@ -177,25 +183,36 @@ def extraire_json(texte):
 
 
 def synthetiser(client, sujet, arts):
+    vide = "Pas d'actualité marquante sur ce sujet aujourd'hui."
     if not arts:
-        return {"resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.", "choix": []}
+        return {"resume": vide, "choix": [], "ok": True}
     lignes = "\n".join(
         f"[{i}] {a['titre']} ({a['source']}, {a['date'].astimezone().strftime('%d/%m %H:%M')})"
         for i, a in enumerate(arts)
     )
     consigne = (
-        f"Sujet : {sujet['nom']}.\nVoici les titres du jour :\n{lignes}\n\n"
-        'Réponds avec ce JSON : {"resume": "2 à 3 phrases en français qui résument '
-        'l\'essentiel d\'après ces titres", "choix": [{"i": numéro, "importance": 1 à 5, '
-        '"pourquoi": "une phrase courte sur l\'intérêt de l\'info"}]} '
-        "en retenant les 3 à 5 articles les plus utiles."
+        f"Sujet : {sujet['nom']}.\n"
+        f"Ce qui intéresse la lectrice : {sujet.get('focus', sujet['nom'])}\n\n"
+        f"Titres collectés aujourd'hui :\n{lignes}\n\n"
+        "1) Ne retiens que les articles vraiment utiles pour ce sujet (3 à 5 au maximum). "
+        "Écarte tout ce qui est hors sujet ou purement commercial.\n"
+        "2) Note l'importance de chaque article retenu de 1 à 5 : 5 = information majeure "
+        "pour ce sujet aujourd'hui, 1 = information secondaire.\n"
+        "3) Rédige un résumé de 1 à 2 phrases qui ne s'appuie que sur les articles retenus.\n"
+        "Si aucun article n'est pertinent, renvoie un résumé vide et une liste vide.\n\n"
+        'Réponds avec ce JSON : {"resume": "...", "choix": [{"i": numéro, "importance": 1 à 5, '
+        '"pourquoi": "une phrase courte sur l\'intérêt de l\'info"}]}'
     )
     rep = client.messages.create(
         model=MODELE, max_tokens=1200, system=SYSTEME,
         messages=[{"role": "user", "content": consigne}],
     )
     texte = "".join(b.text for b in rep.content if b.type == "text")
-    return extraire_json(texte)
+    r = extraire_json(texte)
+    if not r.get("choix"):
+        r["resume"] = vide
+    r["ok"] = True
+    return r
 
 
 def fiche(a, importance=None, pourquoi=None):
@@ -218,7 +235,7 @@ def construire(cfg, resultats):
             i = c.get("i")
             if isinstance(i, int) and 0 <= i < len(arts):
                 choisis.append((arts[i], c.get("importance", 1), c.get("pourquoi", "")))
-        if not choisis:  # secours : les articles les plus récents
+        if not choisis and not synth.get("ok"):  # secours si la synthèse a échoué
             choisis = [(a, 1, "") for a in arts[:3]]
         rubriques[sujet["rubrique"]].append({
             "id": sid, "nom": sujet["nom"], "resume": synth.get("resume", ""),

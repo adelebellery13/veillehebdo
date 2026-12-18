@@ -1,65 +1,235 @@
 {
   "_aide": "Fichier à modifier pour changer la veille : ajouter un sujet, un mot-clé ou une source. Les champs marqués 'verifier' sont des domaines que je dois tester à l'étape de test.",
-  "publication": { "heure": "09:00", "fuseau": "Europe/Paris", "fenetre_heures": 24, "langue_resumes": "fr" },
+  "publication": {
+    "heure": "09:00",
+    "fuseau": "Europe/Paris",
+    "fenetre_heures": 24,
+    "langue_resumes": "fr"
+  },
   "rubriques": [
-    { "id": "auto_sport", "nom": "Auto et sport" },
-    { "id": "finance", "nom": "Finance" }
+    {
+      "id": "auto_sport",
+      "nom": "Auto et sport"
+    },
+    {
+      "id": "finance",
+      "nom": "Finance"
+    }
   ],
   "sujets": [
     {
-      "id": "auto_premium", "rubrique": "auto_sport", "nom": "Automobile premium",
-      "mots_cles": ["Porsche", "Ferrari", "Mercedes-AMG"],
-      "sources": ["caradisiac.com", "largus.fr", "fr.motor1.com", "journalauto.com", "europe.autonews.com"]
+      "id": "auto_premium",
+      "rubrique": "auto_sport",
+      "nom": "Automobile premium",
+      "mots_cles": [
+        "Porsche",
+        "Ferrari",
+        "Mercedes-AMG"
+      ],
+      "sources": [
+        "caradisiac.com",
+        "largus.fr",
+        "fr.motor1.com",
+        "journalauto.com",
+        "europe.autonews.com"
+      ],
+      "focus": "Industrie et marques automobiles haut de gamme (Porsche, Ferrari, Mercedes-AMG…) : nouveaux modèles, lancements, stratégie, résultats, marché. Exclure les annonces de véhicules d'occasion, le leasing et les petites annonces."
     },
     {
-      "id": "auto_autres", "rubrique": "auto_sport", "nom": "Automobile (autres segments)",
-      "mots_cles": ["Renault", "R5", "Alpine A290", "Alpine A390", "Cupra", "BYD"],
-      "sources": ["caradisiac.com", "autoplus.fr", "journalauto.com", "largus.fr"]
+      "id": "auto_autres",
+      "rubrique": "auto_sport",
+      "nom": "Automobile (autres segments)",
+      "mots_cles": [
+        "Renault",
+        "R5",
+        "Alpine A290",
+        "Alpine A390",
+        "Cupra",
+        "BYD"
+      ],
+      "sources": [
+        "caradisiac.com",
+        "autoplus.fr",
+        "journalauto.com",
+        "largus.fr"
+      ],
+      "focus": "Industrie automobile généraliste et ses marques (Renault, R5, Alpine A290 et A390, Cupra, BYD…) : modèles, lancements, marché, stratégie. Exclure les annonces d'occasion."
     },
     {
-      "id": "f1", "rubrique": "auto_sport", "nom": "Formule 1",
-      "mots_cles": ["Alpine Formula One", "Gasly", "Colapinto", "Ferrari"],
-      "sources": ["formula1.com", "motorsport.com", "autosport.com", "f1i.com", "lequipe.fr"]
+      "id": "f1",
+      "rubrique": "auto_sport",
+      "nom": "Formule 1",
+      "mots_cles": [
+        "Alpine Formula One",
+        "Gasly",
+        "Colapinto",
+        "Ferrari"
+      ],
+      "sources": [
+        "formula1.com",
+        "motorsport.com",
+        "autosport.com",
+        "f1i.com",
+        "lequipe.fr"
+      ],
+      "focus": "Actualité de la Formule 1 : résultats, écuries (surtout Alpine et Ferrari), pilotes (Gasly, Colapinto), évolutions techniques, marché des pilotes. Ignorer les rétrospectives et les articles anciens."
     },
     {
-      "id": "padel", "rubrique": "auto_sport", "nom": "Padel",
-      "mots_cles": ["Arturo Coello", "Coello"],
-      "sources": ["premierpadel.com", "fft.fr", "lequipe.fr", "padelmagazine.fr (verifier)"]
+      "id": "padel",
+      "rubrique": "auto_sport",
+      "nom": "Padel",
+      "mots_cles": [
+        "Arturo Coello",
+        "Coello"
+      ],
+      "sources": [
+        "premierpadel.com",
+        "fft.fr",
+        "lequipe.fr",
+        "padelmagazine.fr (verifier)"
+      ],
+      "focus": "Actualité du padel : circuit Premier Padel, tournois, joueurs (notamment Arturo Coello), développement du padel en France."
     },
     {
-      "id": "wec", "rubrique": "auto_sport", "nom": "Endurance (WEC)",
-      "mots_cles": ["Hypercar", "Alpine", "Porsche", "Ferrari"],
-      "doit_contenir_aussi": ["WEC", "endurance", "Hypercar", "Le Mans"],
-      "sources": ["fiawec.com", "24h-lemans.com", "endurance-info.com", "sportscar365.com", "dailysportscar.com"]
+      "id": "wec",
+      "rubrique": "auto_sport",
+      "nom": "Endurance (WEC)",
+      "mots_cles": [
+        "Hypercar",
+        "Alpine",
+        "Porsche",
+        "Ferrari"
+      ],
+      "doit_contenir_aussi": [
+        "WEC",
+        "endurance",
+        "Hypercar",
+        "Le Mans"
+      ],
+      "sources": [
+        "fiawec.com",
+        "24h-lemans.com",
+        "endurance-info.com",
+        "sportscar365.com",
+        "dailysportscar.com"
+      ],
+      "focus": "Championnat du monde d'endurance (WEC) et 24 Heures du Mans : équipes, constructeurs en Hypercar, résultats, équilibre des performances."
     },
     {
-      "id": "credit", "rubrique": "finance", "nom": "Crédit",
-      "mots_cles": ["Sofinco", "Cetelem", "Cofidis", "Younited", "Floa", "Oney", "taux immobilier"],
+      "id": "credit",
+      "rubrique": "finance",
+      "nom": "Crédit",
+      "mots_cles": [
+        "Sofinco",
+        "Cetelem",
+        "Cofidis",
+        "Younited",
+        "Floa",
+        "Oney",
+        "taux immobilier"
+      ],
       "mots_cles_a_combiner": {
-        "crédit": ["taux", "conso", "immobilier", "prêt", "emprunt"],
-        "banques": ["crédit", "taux", "prêt", "clients"]
+        "crédit": [
+          "taux",
+          "conso",
+          "immobilier",
+          "prêt",
+          "emprunt"
+        ],
+        "banques": [
+          "crédit",
+          "taux",
+          "prêt",
+          "clients"
+        ]
       },
-      "sources": ["banque-france.fr", "lesechos.fr", "moneyvox.fr", "capital.fr", "observatoire-creditlogement.fr (verifier)", "boursorama.com", "leparisien.fr", "mind.eu.com", "lemondeinformatique.fr"]
+      "sources": [
+        "banque-france.fr",
+        "lesechos.fr",
+        "moneyvox.fr",
+        "capital.fr",
+        "observatoire-creditlogement.fr (verifier)",
+        "boursorama.com",
+        "leparisien.fr",
+        "mind.eu.com",
+        "lemondeinformatique.fr"
+      ],
+      "focus": "Crédit aux particuliers en France : crédit à la consommation et immobilier, taux pratiqués, acteurs (Sofinco, Cetelem, Cofidis, Younited, Floa, Oney), régulation. Les décisions de banques centrales ne comptent que si elles touchent directement le crédit des ménages français (par exemple la BCE)."
     },
     {
-      "id": "neobanques", "rubrique": "finance", "nom": "Néo-banques",
-      "mots_cles": ["Klarna", "Alma", "Younited", "Floa", "néobanque", "néo-banque"],
-      "sources": ["maddyness.com", "frenchweb.fr", "lesechos.fr", "fintechfutures.com", "financemag.fr", "boursorama.com", "leparisien.fr", "mind.eu.com", "lemondeinformatique.fr"]
+      "id": "neobanques",
+      "rubrique": "finance",
+      "nom": "Néo-banques",
+      "mots_cles": [
+        "Klarna",
+        "Alma",
+        "Younited",
+        "Floa",
+        "néobanque",
+        "néo-banque"
+      ],
+      "sources": [
+        "maddyness.com",
+        "frenchweb.fr",
+        "lesechos.fr",
+        "fintechfutures.com",
+        "financemag.fr",
+        "boursorama.com",
+        "leparisien.fr",
+        "mind.eu.com",
+        "lemondeinformatique.fr"
+      ],
+      "focus": "Néo-banques et fintechs (Klarna, Alma, Younited, Floa…) : lancements d'offres, résultats, régulation, incidents de sécurité."
     },
     {
-      "id": "pouvoir_achat", "rubrique": "finance", "nom": "Pouvoir d'achat des Français",
-      "mots_cles": ["pouvoir d'achat des Français", "pouvoir d'achat", "inflation ménages"],
-      "etudes": ["INSEE", "IFOP", "OpinionWay"],
-      "sources": ["insee.fr", "ifop.com", "opinion-way.com", "lesechos.fr", "lemonde.fr", "capital.fr", "quechoisir.org", "boursorama.com", "leparisien.fr"]
+      "id": "pouvoir_achat",
+      "rubrique": "finance",
+      "nom": "Pouvoir d'achat des Français",
+      "mots_cles": [
+        "pouvoir d'achat des Français",
+        "pouvoir d'achat",
+        "inflation ménages"
+      ],
+      "etudes": [
+        "INSEE",
+        "IFOP",
+        "OpinionWay"
+      ],
+      "sources": [
+        "insee.fr",
+        "ifop.com",
+        "opinion-way.com",
+        "lesechos.fr",
+        "lemonde.fr",
+        "capital.fr",
+        "quechoisir.org",
+        "boursorama.com",
+        "leparisien.fr"
+      ],
+      "focus": "Pouvoir d'achat et budget des ménages français : inflation, salaires, prix, consommation, études et sondages (INSEE, IFOP, OpinionWay)."
     }
   ],
   "defauts_proposes_a_valider": {
-    "a_exclure": ["petites annonces", "jeu concours"],
-    "prioritaires_accueil": ["lancement", "rachat", "résultats", "baisse des taux"]
+    "a_exclure": [
+      "petites annonces",
+      "jeu concours",
+      "leasing",
+      "€/mois",
+      "à vendre"
+    ],
+    "prioritaires_accueil": [
+      "lancement",
+      "rachat",
+      "résultats",
+      "baisse des taux"
+    ]
   },
   "regles": {
     "liste_blanche": "Seuls les articles venant des domaines listés dans 'sources' sont retenus.",
     "page_accueil": "6 infos : 1 à la une + 5 autres, tous sujets mélangés, sans doublon.",
     "collecte": "Flux RSS du média si disponible, sinon Google Actualités restreint au domaine."
-  }
+  },
+  "domaines_exclus": [
+    "occasion.largus.fr"
+  ]
 }
