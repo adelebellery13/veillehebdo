@@ -1,152 +1,87 @@
 {
-  "genere_le": "2026-12-18T22:39:31.044713+00:00",
+  "genere_le": "2026-12-18T22:52:21.678583+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Les titres du jour ne sont que des annonces de véhicules d'occasion Porsche publiées sur L'argus Occasion le 18/12 : Taycan, Macan, Panamera, Cayenne Coupé et 718 Spyder. Ils ne contiennent aucune actualité, aucune analyse de marché ni évolution de prix. Ils ne permettent donc pas de tirer de conclusion sur l'automobile premium, sinon que l'offre Porsche d'occasion est variée (thermique, hybride rechargeable, électrique).",
+        "resume": "Porsche transforme la 911 GT3 Cup en voiture de rallye, avec 75 modifications.",
         "actus": [
           {
-            "titre": "Porsche taycan 476 ch avec batterie performance plus - Leasing 649 Euros/ mois",
-            "source": "L'argus Occasion",
-            "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1FDandfRjdLekNsdU5WNGFoUlFuN3RxUVBCeHBPbFl4TzlDX2Y4aEt2ZF93amczYm5DeWlVRzNjOUZ1ck9ZR1kzTXNPR3h0VzhBV3M4TVBsWG1qb19kd1lmdHdzdWl5czhzOG9IZVJRd3FaNUx0VVJaSVlWM1hsb2xSRkhwZXlLWjRnVHozaEtsUWFzRXRiQ0d6d1RMOGdlWVgtNEZXTQ?oc=5",
-            "date": "2026-12-18T21:53:44+00:00",
+            "titre": "Porsche transforme la 911 GT3 Cup en voiture de rallye avec 75 modifications",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56TkJETUJ0XzU2V0hXdS1vZkRxc3FINlpRZ3NYWjhYRWxfaGxsNERINDhXNTlRcUZzOVZRQjJPMVZSenluTDM3LXZYYVpNYkU1RnhOalJTMmhQc1VSSHVkejZlN3RjYTQ4WDhkdzJR?oc=5",
+            "date": "2026-12-18T10:08:00+00:00",
             "importance": 3,
-            "pourquoi": "Seule annonce électrique, avec un loyer de leasing affiché (649 €/mois) pour une Taycan 476 ch, utile comme repère de prix."
-          },
-          {
-            "titre": "Porsche Panamera Sport Turismo 4 E-Hybrid 462 ch – Origine france – Entretien porsche – Pack chrono – Bose – Toit pano",
-            "source": "L'argus Occasion",
-            "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHBCemZ4UzZSYUNGSnlHMmZPVTVtY3ZiLXVHSDBZWEZJSFJYZFo3dkdjZXRxNVZUTUZKa2cxX3pVMmo3dE5LTXFIcExITm5fcDFfVjhBcFJJM2xkYnk5MldHV01KdlhZOGpvMzhheFVXSzd3NzYtdlhTTnV4S0JOb3VvUHpNWW5KcEIyTWxRajNYRkNDa202VmJ1Tmh0Mmk1YVFVTkk0bHZZQQ?oc=5",
-            "date": "2026-12-18T19:58:58+00:00",
-            "importance": 3,
-            "pourquoi": "Panamera Sport Turismo 4 E-Hybrid 462 ch annoncée avec origine France, entretien Porsche et options détaillées, ce qui en fait l'annonce la plus documentée."
-          },
-          {
-            "titre": "PORSCHE 718 Spyder 4.0i 420 ch Spyder",
-            "source": "L'argus Occasion",
-            "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHBsSXhyZ3gxYlJIdnRXYXlMM2JYa1RhR3JGbjlXT0NKOXBTS3BfeW5fSllaaTI1bnlpOEVwV2kwWmd5NWp4X2J6bXhRVXhIY1d2ZU1icWJtZ25PekVoM3U0RW5KR3VUcVJveUlHendvS2hGZHFRS1lfU3psczZpdkpBX2dxa0tfT2ZPeU0wZFlaakd2SHgxbmhZazE2a2ZkaXc?oc=5",
-            "date": "2026-12-18T18:51:46+00:00",
-            "importance": 2,
-            "pourquoi": "La 718 Spyder 4.0i 420 ch est un modèle sportif de niche, intéressant pour les amateurs de thermique."
-          },
-          {
-            "titre": "PORSCHE CAYENNE COUPE 3.0i V6 340 CH BVA TIPTRONIC S E-HYBRID RECHARGEABLE",
-            "source": "L'argus Occasion",
-            "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzBNTVRqS0tObFpORXVFay1lRGhtcjVDZTRTQzN5c0lCemx5LXZGdlZlUnlWbGJHci1qMGZlZHFCNjJYR2ltVXZKallMQnFVV2pyR1BxTWhuQ3JtbXJFOGtwTW5MNTZoNS1IZFhaRFgtNXRHT1NjNVRvMm82N3JTaFhseWotVngwNWlFTlhaOHkwdkZHUTdfSzlDcEZLVURJMlppczM5eXlMdw?oc=5",
-            "date": "2026-12-18T19:58:58+00:00",
-            "importance": 2,
-            "pourquoi": "Cayenne Coupé E-Hybrid rechargeable, exemple d'offre hybride dans le SUV premium d'occasion."
+            "pourquoi": "Porsche décline sa 911 GT3 Cup en version rallye, une évolution de sa gamme compétition."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "Les titres du jour sont uniquement des annonces de voitures d'occasion Renault publiées sur L'argus Occasion le 18/12 : Mégane E-TECH électrique, Clio (V en essence ou full hybrid, IV diesel), Austral, Arkana et Captur en hybride. Il ne s'agit pas d'articles d'actualité : les titres ne donnent ni prix, ni kilométrage, ni tendance de marché, donc aucune conclusion sur le marché n'est possible.",
+        "resume": "Renault est au centre de l'actualité : le groupe pèse plus que Stellantis en Bourse, la Twingo E-Tech obtient seulement deux étoiles et Renault assume, et Cadillac viserait l'usine F1 de Viry-Châtillon. BYD étend son réseau de recharge ultrarapide au Royaume-Uni, et Renault est présenté comme un acteur majeur du boom automobile marocain.",
         "actus": [
           {
-            "titre": "Renault Mégane E-TECH EV60 220 ch optimum charge Techno",
-            "source": "L'argus Occasion",
-            "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXkzN1FyN05PVTRDTG0wMktKZkF1aDdwM1ZjNG5ram9KUHlYMXpPSjQwNnRfM3F1ZHNDSWI0VGJxQkFVcVlIeGwyVzBYTU44bnMtbnZtS3FOWklEMVJuWjR5Y3JLY1FEb0tBUTZBV01rcmwtdllzQUgyVDdXc0EyVHpfYkM1N1hFSkxiVS1GSFZvdFI3MU9KRl9VTE14enhrRzZJaVNsTQ?oc=5",
-            "date": "2026-12-18T22:17:38+00:00",
+            "titre": "Stellantis vaut moins que Renault en Bourse, et doit jurer qu'il n'appellera pas les actionnaires à l'aide",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMnY0Q0R5Q2xtaHo1VFFTUXlrVWN1WmRMRzEtejY0YTlVVVNydXRqRmZ0M3Nyem9scjFEYmotX2VtNkp4SlhIelNKSmtXQllRWFZ4S3NyeWlLeU1oQlRiSU1UYW05M2JqVGQ5RFktMkIxODlRQVZfNHNMVGxYakhLdHNoczJ4Z2RzQ3RnV1EyUDRlNFAydE5BVFV0TU8yZklDTi0zX0xTbEFjbTFPYmd2VTJjNTRZazZVTFV3SmVxM3BHYVFta2NiajNELVh0VW1JOU56RjhqTWxWaGlhTlI4aHVuYw?oc=5",
+            "date": "2026-12-18T15:45:25+00:00",
+            "importance": 4,
+            "pourquoi": "Stellantis vaut désormais moins que Renault en Bourse, ce qui éclaire le rapport de force entre constructeurs."
+          },
+          {
+            "titre": "Deux étoiles seulement pour la Twingo E-Tech, et Renault assume",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUhIelJEZ1U5c2o5QVFDLWJ0M2NkUTRPcDVrVHl5NERCM3lwblczZnc2RmxnY1lZVXFTY0tXUG91eTluTjZfbmVLQnQ2ZE9GeHZmcXFuUUFhV1c4Z3h4X0ZrLWJ4XzRlU1dwZkZKamxHaURvZHNEZkZXNHk4TUk3MS1IVlMtVTlKZkdaTUUxUXBTYlFWLThmRmxIQWJtc3Ewb25ualA0ZXRMbkNaSDJXS0ZCTWQ4cFAxRGRwY1NLUkxXQzlyOVpqakVpa3k?oc=5",
+            "date": "2026-12-18T15:15:16+00:00",
+            "importance": 4,
+            "pourquoi": "La Twingo E-Tech obtient deux étoiles seulement et Renault assume ce résultat."
+          },
+          {
+            "titre": "L’expertise moteur de Renault en Formule 1 bientôt vendue aux Américains ? Cadillac voudrait racheter l’usine de Viry-Châtillon",
+            "source": "Caradisiac",
+            "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNejhUQ3pObE1rRUthVVNVWTZ1RE1ISHktbXpLOXRrb09WMmJFOVBvZWlOVENva1NuYmF6V1lVeHRUY21maWFhWllVZ2hkV1JOd3Z6LURTbFZEa20wYnFPbU1yZndQYXdJTFgtQWtaQjBHWHJoTlhHczRWUzBpZ25kRkQwbmpJMmpzRjFGaS1YcUhmeVNzYVRnaU5wVFdqS185d0E3ZWpSS0YzRWhUWFhqdGJnbTg1eWZpTEQyRVNjRi10c2I5X3NzMFNtaTJscmNiYzFCMnpYTThXTmlNb3RsSkNjNnVWdVJoTy1Ka1FZbUJVb3RQQXc?oc=5",
+            "date": "2026-12-18T06:00:00+00:00",
+            "importance": 4,
+            "pourquoi": "Cadillac voudrait racheter l'usine de Viry-Châtillon, siège de l'expertise moteur de Renault en F1."
+          },
+          {
+            "titre": "BYD ajoute le Royaume-Uni à son déploiement européen de bornes de recharge ultrarapide",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUJEbjRjdFIxVC1KdWNXZnlvb3JNN0h1cWtrb3N0aVZfajZURGh3bk1Cb0EwTnl3Q2xlUXAwQUJMZkFXVkZTeE5SclFLNEV5eEFpYnpvZExOX3lQSkdLNWc5N240MDBiQ0wxNTZTa3JENm51eEFvd1l4ZDlDb2xSZg?oc=5",
+            "date": "2026-12-18T07:00:20+00:00",
             "importance": 3,
-            "pourquoi": "Seule annonce d'une Renault 100 % électrique (Mégane E-TECH EV60 220 ch), utile pour qui s'intéresse à l'électrique d'occasion."
+            "pourquoi": "BYD ajoute le Royaume-Uni à son déploiement européen de bornes de recharge ultrarapide."
           },
           {
-            "titre": "Renault Captur E-Tech full hybrid 160 ch esprit Alpine",
-            "source": "L'argus Occasion",
-            "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGZRc0FBM29QTUwycEZSTkN2dTNtS3JGTW4xT3pRMG1abF9vLUtXSGV2QnItUi10SHdFbHg4YnA2TmJOenJ2Q3JVbXF3SGZJcms3eWdKZGt1LWx2UVpad0o3YjJYTkdhVXpQRXZMMWVmS0tYOHBIdDBZN1ZfRnRmMGNDSDVHdXl1bTE1czNnYnc4WnZoT05JeXRXXzN6bzhZVjVPdGln?oc=5",
-            "date": "2026-12-18T22:09:39+00:00",
+            "titre": "Le groupe Renault, acteur majeur du boom de l’industrie automobile marocaine",
+            "source": "L'argus",
+            "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ0lyaDRTQUUyeGt3aW9vN0xlOUVfX3ByMWVnekdCM2Q3OGFId1lvcFB1ZkxBMkF5cXVBQWREV0xka2dNM1pTVTNoVlBKVXZidm9BbUlZRzlvVkpfckNHQXJ3OVRsNkpmZ3NKNUtpLWxhX0ZZZzYtNmJfZ1Y1RlFqZnZIamw0TU9DNnhIcG1xSTRUY3hyYjZJa2F1UFFkTng4ZzB2SDlmNHgydmhYR2Mxa0RPMVFwY1dRWXdrbE5nV2RfQU9tamxmWDA2RFp1UHRwOGc?oc=5",
+            "date": "2026-12-18T14:45:00+00:00",
             "importance": 3,
-            "pourquoi": "Captur E-Tech full hybrid 160 ch en finition esprit Alpine, un SUV urbain hybride à repérer."
-          },
-          {
-            "titre": "Renault Austral 1.2 E-TECH200 ICONIC ESPRIT ALPINE BA",
-            "source": "L'argus Occasion",
-            "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdEY5ZVNjVnc4MmxMUWNYczNRUWdvOWdMd0xxd2habXBTOS1ZUndhNzl0djhJSTJFcFN5RE9iajZBaEcwYmxhUlBib3RrU0ZnZURKZkZDNGs1T3ktQnNoZUdvb1oxNFNKR0FPU2RSTlJ3VU9RMUJrUWdZMGh5Vi11M0lWQVZic3NiMndfRVNlRTZqRDVpa2JBZ0l6ZjV0d3NBWUk1TVRpWVI?oc=5",
-            "date": "2026-12-18T22:09:40+00:00",
-            "importance": 2,
-            "pourquoi": "Austral 1.2 E-TECH 200 en finition Iconic esprit Alpine, un SUV familial de la gamme hybride."
-          },
-          {
-            "titre": "Renault Clio V E-Tech full hybrid 145 ch GSR2 Techno",
-            "source": "L'argus Occasion",
-            "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEpJc1hSX0wzbFFkNnVNamdLMVNhM2xiWjFkRTBDemRXN1RrelFkU2FCQ1oweGd6ZWk1N3NON0lvYW1KNTA4d0psbERTV1NsMDdQV0xzTGZhZGRSQWY4cmNnS25Icm5hZFZ1R0g2czZvMzFXSjA4cXdXczk2aGFNVVNuN0ctakQ4MmVoazJKSTFzblBSV2t0WjcyUnF0SjNMX1B2dA?oc=5",
-            "date": "2026-12-18T22:17:38+00:00",
-            "importance": 2,
-            "pourquoi": "Clio V E-Tech full hybrid 145 ch en finition Techno, une citadine hybride d'occasion."
-          },
-          {
-            "titre": "RENAULT ARKANA 1.6 Hybride 145 - BVA E-Tech Engineered",
-            "source": "L'argus Occasion",
-            "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXJOd0xvcWZGVG85SEJQendoSnkzbG1kcE9wMjNsTEJYOXRlRFpobzd1MmZTUnpSNmVMRzh3RXhYM1VoaXBMTTI2UFhpdlRIMi1UdGRaRTM2QzdyczZOZVRCV1FnS3FfZzRBNFdLVjlweUlvMlpOYUN6NU0wV1hQWktrVzVXbkh5RkJxMDBjMEIzdE1EVkE0dkE0OUdtZnZwVFl0eE5jRHA?oc=5",
-            "date": "2026-12-18T22:09:40+00:00",
-            "importance": 2,
-            "pourquoi": "Arkana 1.6 hybride 145 en finition E-Tech Engineered, un SUV coupé hybride à boîte automatique."
+            "pourquoi": "Le groupe Renault est un acteur majeur de la croissance de l'industrie automobile marocaine."
           }
         ]
       },
       {
         "id": "f1",
         "nom": "Formule 1",
-        "resume": "Les titres du jour tournent surtout autour de Ferrari, dont le directeur Binotto reconnaît des erreurs de jugement après la victoire manquée à Monaco et explique les difficultés rencontrées en Hongrie. Ferrari envisage aussi une pénalité de moteur pour Sainz au GP de France. Du côté d'Alpine, Gasly est mis en avant pour ses qualifications, et l'écurie demande un droit de révision à propos de son podium manqué. Les titres ne précisent pas le contexte de cette demande ni son issue.",
-        "actus": [
-          {
-            "titre": "'We made mistakes in our judgement' says Binotto after Ferrari lose out on Monaco victory",
-            "source": "Formula 1",
-            "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUVBeTJTN1ZvTDByRlFhVXJMWUZQcUtsWEhkVTRtcWVDcGpqcUpSOUlXT25KS1ZFLUY2N1RyUGZudGlqb2VxcDBRc1Zqd2x4NUNsMFg0OC1jOXBOWTBWeGVhelloUkE1TDlCZFdqSUlpdkt4S1JQZUxTSVpVMUlDOV9DX0lnckJrb29QamYtUWdOTVZsMDg0RDFRdnlYd1VqdWV4eWdDRDN6X21Genp1aWhXLTgtVVA3SGRpbmN0M0hFcmpVZ2hfRVFjMEFPTGc1NVQ5cWd6bw?oc=5",
-            "date": "2026-12-18T20:26:15+00:00",
-            "importance": 5,
-            "pourquoi": "Le directeur de Ferrari admet des erreurs de jugement après la victoire manquée à Monaco, ce qui éclaire les choix stratégiques de l'écurie."
-          },
-          {
-            "titre": "Ferrari evaluating taking penalty with new engine for Sainz in French GP",
-            "source": "Formula 1",
-            "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRVNwTVJfUklaSTBLWHRrT3VpMEl1WXRaYVF1V00wdWM1QUxkaWJXbE5SYUdOTTZpNXBPUXRldTNwNkVFMUw1WURpaVFFQ244b2hPUzJOZU43SHNyNEt5YWp5THJ4ZVpzSldrQzFDWVNjTEdRWk9KNV9DWkg1ZkpXakFqNlB2VDlKdTU0cUJVYXBQNXRkSjdaZlVyTUZFMm03Q0RPdDRqVHp0RDdjMTJDRi1aRV8xTGEwTU5Rc0ttSk9NT2RlbmtpellHZ0dVWTB3WWFsV2h2UFNsR3c2c0Z5NkNXVG16MlIzcDhEb3dZM1ZzcGRxbV9WS1Q1c2VwQ0ROOW1DOVZHaFNqNU1xZ2pRUEZGSV9oQQ?oc=5",
-            "date": "2026-12-18T19:19:23+00:00",
-            "importance": 4,
-            "pourquoi": "Ferrari évalue une pénalité avec un nouveau moteur pour Sainz au GP de France, ce qui peut peser sur la grille et la suite de sa saison."
-          },
-          {
-            "titre": "Alpine request Right of Review over Gasly’s missed podium",
-            "source": "Formula 1",
-            "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOW8tUHMzQlVrTHozU3ZWRjQ2WjRkZGpORm1hWS1paGRhb0JmRDc3dldZYVRnVktLUFlvaXZla1dNRWoyQ0hYTjFmTURhWW5LRVF3WjRnOW5qanJSVC02Y2VPbmRXcGQzNUZkV2pvUTdscFdsSDk1Y2V3c2ZXSjRqZGtNM2xyejdqTXJZM3NJcWJ4T2R6eVF2UnVVbTFGRWN1eEJzOVRsYldMNGw0TXowSVZWbndmV1VPblhUQk1kWENtQkRHRlpKTmlEa1RrR2c4bldYR0J2Ym1NUEgxN2U5aU9GVXpsUlE?oc=5",
-            "date": "2026-12-18T17:09:50+00:00",
-            "importance": 4,
-            "pourquoi": "Alpine demande un droit de révision à propos du podium manqué par Gasly, une démarche dont l'issue reste à suivre."
-          },
-          {
-            "titre": "Binotto explains why Ferrari struggled in Hungarian Grand Prix | Formula 1®",
-            "source": "Formula 1",
-            "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZkVBeWY3TlJjWDVhMGpBSEtuaFlwbEJ3bVBuRTVFZGxZTDRPa2lHV0tpZ3hvMWFnclI0TW9tSDZ5Vm1MYXVaQXFGay1zcFl4MXVVRmdLanVTeHhELW1TWWFKRmJ0Wnd3Wk92c2d2S2YwVHhzNHN2ZTJfcW1BcGp1aWRMdXpoYnpJN0l4TXpjQTFFS3ozZ2JSMmJ6OVY5NmtmSGtBc1N4Rlh5ZnNCWnNtTHJYYUdkclAxY013THBGeFc3QjFHWV9PbTlkaFF0dHlXUW5CSFhR?oc=5",
-            "date": "2026-12-18T16:48:50+00:00",
-            "importance": 3,
-            "pourquoi": "Binotto explique pourquoi Ferrari a souffert au Grand Prix de Hongrie, un éclairage sur les difficultés de l'écurie."
-          },
-          {
-            "titre": "Gasly delighted to split the Mercedes pair with ‘best quali of the year’ in Baku",
-            "source": "Formula 1",
-            "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQX2NLRC1ocmNBUXJtdEJnMHdPYmpIaHhvUkg3em14bFNkbW0tYjBPVDFGTzNnbFlhUWl6Z0J3QWxEbUJSclJ6bkxWQk5PTHRBbDIzVUdydVdHTENsSDlzd1dMenk3TkVPQkJ1dmRXTmdudXRvZW1vNDd0aW5kTDMzaWZGWDhkQUs5RDFvZE1GU2EyOVVwOTBHNlRfVV9lS0FXOGFSZVJ0NWtkNGFfeVAzS2sxSktnNTUzT3Z6MFRTcHdwVXJUbk5TRXByN0NQYnF1cl9Ha2tqazQ2RnNKRE1XSlZtZ3lxSEtOYVNRT2JNVHZsVHpCOHdqRA?oc=5",
-            "date": "2026-12-18T16:30:00+00:00",
-            "importance": 3,
-            "pourquoi": "Gasly se réjouit de s'intercaler entre les deux Mercedes à Bakou, ce qu'il qualifie de meilleure qualification de l'année."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "padel",
         "nom": "Padel",
-        "resume": "Un seul titre est disponible aujourd'hui sur le padel : Padel Magazine s'interroge sur la mesure dans laquelle les joueurs amateurs devraient s'inspirer de Coello et Tapia, deux des meilleurs joueurs. Le titre ne donne aucune réponse ni détail sur le contenu de l'article, donc impossible d'en dire plus.",
+        "resume": "Padel Magazine se demande jusqu'où les joueurs amateurs doivent s'inspirer du jeu de Coello et Tapia, deux des meilleurs joueurs du circuit.",
         "actus": [
           {
             "titre": "Copier Coello et Tapia : jusqu’où les amateurs doivent-ils s’inspirer des meilleurs ?",
             "source": "Padel Magazine",
             "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjhhcElaRjBqbzlUUHM0cVVGc2FyRWtEQ1UtY0JOTzVqcDBBekxwcE1vM19zUy1WVTNfNFQ0X1hETld5aVFMbEtBNGw5d2ExZ1pwWnlFNUxZWS02MVJOSWFmWEd1Z3JYQVkxa2xDRlVrak9lenk0ZkRnaVp2T3VSY1o2ZmwwQUF4bUFtNTVkVGNtRlA3ZUpFQUxicl9sMENCMGpBaVhKelo?oc=5",
             "date": "2026-12-18T07:09:00+00:00",
-            "importance": 3,
-            "pourquoi": "Il pose une question utile aux amateurs sur l'intérêt, et les limites, d'imiter le jeu de Coello et Tapia, mais le titre seul ne permet pas de connaître les conclusions."
+            "importance": 2,
+            "pourquoi": "Article de fond sur Coello et Tapia, mais sans lien direct avec l'actualité du circuit ou des tournois."
           }
         ]
       },
@@ -161,33 +96,8 @@
       {
         "id": "credit",
         "nom": "Crédit",
-        "resume": "Les titres du jour portent surtout sur la politique monétaire : les banques centrales aborderaient 2027 avec des rythmes de hausse des taux différents, et celle du Japon serait la plus susceptible de poursuivre ses hausses tout en restant accommodante. Un autre article évoque l'adoption de l'IA par les clients comme un risque pour les banques. Les titres seuls ne permettent pas de détailler les chiffres, les pays concernés ni l'ampleur de ces mouvements.",
-        "actus": [
-          {
-            "titre": "Les banques centrales du monde entier entament l'année 2027 à des rythmes de hausse des taux différents",
-            "source": "Boursorama",
-            "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNk1QWm1kcFJlXzRTY2hHajNiZHYwV3RtSlZnVkR4SmUxc21xdTJRMFFuUU5uTFZGUjhEcnhNT2RzM2dSb3AycWxZRjBnblB0c040SmlUX29kSW83RkczY0Q4Y2tjOC1ucmQyVWZWWmhFZF8xRnAwMnFDQk9MYlJsaUx3M0cwRkQ2NExjSU5kaDZkMGNPZnZtZDRPRzdaMFI0VTlwd3FkRUZiMzdrNV9rVkJEQzJ2a1NfaEJqNnhEdkxBcFoyZXp2MlNiNFFQOEY1OVFUSTEyZGRsa1ZIX05OUl9URVc4MVQyRmEyTnRJV0lvWGhRM2JLa1UzRThFbFBCS3ZWS0F6MmdXOHgzX1HSAZMCQVVfeXFMTzczOUJyNGZ1VldBNkxBQTJYa2cxWGQ2cG5HOW9OSzRSZGVzSHFIem1oYmlMWXZlMHpkOWp0MnBiNWhteFY4WXNGcHdKYmF0M3ZfcVA0cnBJNC1LUG5YX3V5V2l2UkVPWmc5NVpnajdmbEdlTG94N19RcE02RUVMYWJKaV9NZEFldGtyTXY1UkE2MzY0RGRxS3dQblFGdEYtRU5SSlhBX1A3Z1labFdwZmNjR2FOV1A1REJ3WEJfVXYtQzEyREJvVUtzWjdrejJhNzd3UjdJckNGN0pWVU5Ec3FEcUEzZ3B2MVhucEN6VktEazk0UzdjLVRlYkhQVXNnM3VZZ0g2RVBaRHJ3dDVSa3JvZ2c?oc=5",
-            "date": "2026-12-18T11:27:44+00:00",
-            "importance": 4,
-            "pourquoi": "Il donne une vue d'ensemble des trajectoires de taux, déterminantes pour le coût du crédit, avec des rythmes qui diffèrent selon les banques centrales."
-          },
-          {
-            "titre": "Plus sûrement que les autres banques centrales, celle du Japon continuera d'augmenter son taux d'intérêt directeur l'an prochain, tout en veillant à rester accommodante",
-            "source": "Les Echos",
-            "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNzBHX0RjdEZhT2k0ZUhHcTdKbEJyWTdSMlh4RUdMSXQ3cmJ4aWJMSkdvUWxOR24zRGxHXzd1ZXFsY3hienM2NTY1YUs2cDgxWnFfZnFmdzgtZUlIWkdkMHl1SDUxNlN3SG1lNE5EdjBrR2ZoeFZyOEpPUmRnOU45YXN4MG55eGZrWlJKUms5V1QwOGpVVGNrcW1HXzV6dS01MG5fR05zRmYxTThkT0RCMW8xby1CamMtZUlvMzE1NHJ6bGV4a1dGTy0tY1pwS0piZjlMOVFLeEZPYW9hbUUxWVR0UFNkZWxjWnk3SFZKRS1RbDVFbmlNdDVBQ3pQREppR3FVVk1YdVQyX0ZBWkEyVWF3dmM?oc=5",
-            "date": "2026-12-18T10:56:17+00:00",
-            "importance": 4,
-            "pourquoi": "Il indique que la banque centrale du Japon devrait continuer à relever son taux directeur l'an prochain, tout en gardant une orientation accommodante."
-          },
-          {
-            "titre": "L'adoption par les clients, l'autre vrai risque que fait peser l'IA sur les banques",
-            "source": "Les Echos",
-            "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWk53ZWVlVjEtNXNraU5rUFUxN0UtRlI0bENRdWIzUFlUN1RnLUhUWS11R2V5aTlNNTlmQ09MUk9tRnBuMlhUcE5UZjR2dzdnX3VrZ0JsUFYwMFRnU1JSZDI2YW4wbVhTTkV0UEZxSGZEaHRkdEpJZERqcjNtMUh3ekxuWjR6aWowV0czYTRvcmZKeER4dFc3WGxsaXY2eUVMM2NhRnZHRVhvUnFneVpDYVlFV1lQVFVTal9GWnBnNjk2SWptcEV5dXNMNE1DWl9JTEVsS2pXbTVRM2ZzS0E?oc=5",
-            "date": "2026-12-18T16:56:40+00:00",
-            "importance": 3,
-            "pourquoi": "Il met en avant l'adoption de l'IA par les clients comme un risque pour les banques, un enjeu différent de celui des taux mais utile pour suivre le secteur."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "neobanques",
@@ -198,23 +108,15 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "Les deux titres du jour dressent un tableau plutôt sombre du pouvoir d'achat des Français. D'après Capital, la Banque de France ne prévoirait pas de gains avant 2028. Selon Les Echos, une nouvelle hausse des taux de la BCE pèserait sur le pouvoir d'achat immobilier. Les titres seuls ne permettent pas d'en dire plus sur les chiffres ou les mécanismes précis.",
+        "resume": "Les prévisions de la Banque de France, jugées sombres, laissent entrevoir une absence de gains de pouvoir d'achat avant 2028.",
         "actus": [
           {
             "titre": "Pouvoir d'achat : pas de gains avant 2028 ? Les sombres prévisions de la Banque de France pour votre budget",
             "source": "Capital.fr",
             "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV0dZemdTQXFjajhaQWV1SzZBRW1jOFdtUk5iS29kX25nUHFwT29QZXAyUTBTMlI2b183M0lTX1JmWDFvczl3UXlLMUJycExUMjh3b3ZfY2taUjVZcU43UE5hYWM5N0g1WjJVWnpyQTdVRUFUWTVyeElscWVNRHd6YWlOMm5ISkstRnROOHM4Tmx3eE1DSkNxWjdjMmw5REVNYV9vWGRhdWVWQ2syaDdpdDFJc0x1T255amNUR2x1ZkJzLWlobmdySVgwZGRUVDB6R215MGJ6cGxBUm9hUmRTN05vTnRRdndY?oc=5",
             "date": "2026-12-18T11:40:35+00:00",
-            "importance": 5,
-            "pourquoi": "Il donne une perspective large sur le budget des ménages, avec des prévisions de la Banque de France évoquant l'absence de gains avant 2028."
-          },
-          {
-            "titre": "« Ce qu'on va donner en plus à son banquier, on ne le donnera pas au vendeur » : comment la nouvelle hausse des taux de la BCE va affecter le pouvoir d'achat immobilier des Français",
-            "source": "Les Echos",
-            "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPcC1hdHBya2llcFFRUmpKanVXTE9FcnhSMVFyc2ctWUxwcnQ5MXhHWENJT3B3RlhSaXJQckZhVlJTeW8zNHNaRzdxeU5VQ2pocXNwVlB6LUFMZk5CVHp2MlVOVVJyUWRoYkx0dWFhWmxBeE9laGhtYllMRHlZWDgyaHEwQURnTGVlWG9HVmUzWTh2WlNPSklSdTFVM2ZjMnJmSWs3OEtHVE1GeUN4Ym9wSDM3aW4tS1kweHpsZUVrOTc3OV9yR3lJMXU5T2ZJTjJoU2dxS3RYMlRWdUQ1X0VYVm1FZzRWbE81TTZiOXNCQVh6ME1VaWZsNG1TeGo0MlZ3VU52d2h2cmlxZXFSVG5kSk4tck1lVWtleWI4QXZmRlg1bVBweXlKWTlRYmdVZWZ4T21ERGF4YmlKbnhyMTVjUHFMWVlUQW5Eamc?oc=5",
-            "date": "2026-12-18T06:15:08+00:00",
             "importance": 4,
-            "pourquoi": "Il explique, d'après son titre, l'effet de la nouvelle hausse des taux de la BCE sur le pouvoir d'achat immobilier, utile pour les projets d'achat."
+            "pourquoi": "Les projections de la Banque de France donnent un horizon à 2028 pour une amélioration du pouvoir d'achat des ménages."
           }
         ]
       }
@@ -222,13 +124,13 @@
   },
   "accueil": {
     "une": {
-      "titre": "'We made mistakes in our judgement' says Binotto after Ferrari lose out on Monaco victory",
-      "source": "Formula 1",
-      "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLUVBeTJTN1ZvTDByRlFhVXJMWUZQcUtsWEhkVTRtcWVDcGpqcUpSOUlXT25KS1ZFLUY2N1RyUGZudGlqb2VxcDBRc1Zqd2x4NUNsMFg0OC1jOXBOWTBWeGVhelloUkE1TDlCZFdqSUlpdkt4S1JQZUxTSVpVMUlDOV9DX0lnckJrb29QamYtUWdOTVZsMDg0RDFRdnlYd1VqdWV4eWdDRDN6X21Genp1aWhXLTgtVVA3SGRpbmN0M0hFcmpVZ2hfRVFjMEFPTGc1NVQ5cWd6bw?oc=5",
-      "date": "2026-12-18T20:26:15+00:00",
-      "importance": 5,
-      "pourquoi": "Le directeur de Ferrari admet des erreurs de jugement après la victoire manquée à Monaco, ce qui éclaire les choix stratégiques de l'écurie.",
-      "sujet": "Formule 1",
+      "titre": "Stellantis vaut moins que Renault en Bourse, et doit jurer qu'il n'appellera pas les actionnaires à l'aide",
+      "source": "Auto Plus",
+      "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMnY0Q0R5Q2xtaHo1VFFTUXlrVWN1WmRMRzEtejY0YTlVVVNydXRqRmZ0M3Nyem9scjFEYmotX2VtNkp4SlhIelNKSmtXQllRWFZ4S3NyeWlLeU1oQlRiSU1UYW05M2JqVGQ5RFktMkIxODlRQVZfNHNMVGxYakhLdHNoczJ4Z2RzQ3RnV1EyUDRlNFAydE5BVFV0TU8yZklDTi0zX0xTbEFjbTFPYmd2VTJjNTRZazZVTFV3SmVxM3BHYVFta2NiajNELVh0VW1JOU56RjhqTWxWaGlhTlI4aHVuYw?oc=5",
+      "date": "2026-12-18T15:45:25+00:00",
+      "importance": 4,
+      "pourquoi": "Stellantis vaut désormais moins que Renault en Bourse, ce qui éclaire le rapport de force entre constructeurs.",
+      "sujet": "Automobile (autres segments)",
       "rubrique": "auto_sport"
     },
     "autres": [
@@ -237,38 +139,18 @@
         "source": "Capital.fr",
         "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV0dZemdTQXFjajhaQWV1SzZBRW1jOFdtUk5iS29kX25nUHFwT29QZXAyUTBTMlI2b183M0lTX1JmWDFvczl3UXlLMUJycExUMjh3b3ZfY2taUjVZcU43UE5hYWM5N0g1WjJVWnpyQTdVRUFUWTVyeElscWVNRHd6YWlOMm5ISkstRnROOHM4Tmx3eE1DSkNxWjdjMmw5REVNYV9vWGRhdWVWQ2syaDdpdDFJc0x1T255amNUR2x1ZkJzLWlobmdySVgwZGRUVDB6R215MGJ6cGxBUm9hUmRTN05vTnRRdndY?oc=5",
         "date": "2026-12-18T11:40:35+00:00",
-        "importance": 5,
-        "pourquoi": "Il donne une perspective large sur le budget des ménages, avec des prévisions de la Banque de France évoquant l'absence de gains avant 2028.",
+        "importance": 4,
+        "pourquoi": "Les projections de la Banque de France donnent un horizon à 2028 pour une amélioration du pouvoir d'achat des ménages.",
         "sujet": "Pouvoir d'achat des Français",
         "rubrique": "finance"
       },
       {
-        "titre": "Les banques centrales du monde entier entament l'année 2027 à des rythmes de hausse des taux différents",
-        "source": "Boursorama",
-        "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNk1QWm1kcFJlXzRTY2hHajNiZHYwV3RtSlZnVkR4SmUxc21xdTJRMFFuUU5uTFZGUjhEcnhNT2RzM2dSb3AycWxZRjBnblB0c040SmlUX29kSW83RkczY0Q4Y2tjOC1ucmQyVWZWWmhFZF8xRnAwMnFDQk9MYlJsaUx3M0cwRkQ2NExjSU5kaDZkMGNPZnZtZDRPRzdaMFI0VTlwd3FkRUZiMzdrNV9rVkJEQzJ2a1NfaEJqNnhEdkxBcFoyZXp2MlNiNFFQOEY1OVFUSTEyZGRsa1ZIX05OUl9URVc4MVQyRmEyTnRJV0lvWGhRM2JLa1UzRThFbFBCS3ZWS0F6MmdXOHgzX1HSAZMCQVVfeXFMTzczOUJyNGZ1VldBNkxBQTJYa2cxWGQ2cG5HOW9OSzRSZGVzSHFIem1oYmlMWXZlMHpkOWp0MnBiNWhteFY4WXNGcHdKYmF0M3ZfcVA0cnBJNC1LUG5YX3V5V2l2UkVPWmc5NVpnajdmbEdlTG94N19RcE02RUVMYWJKaV9NZEFldGtyTXY1UkE2MzY0RGRxS3dQblFGdEYtRU5SSlhBX1A3Z1labFdwZmNjR2FOV1A1REJ3WEJfVXYtQzEyREJvVUtzWjdrejJhNzd3UjdJckNGN0pWVU5Ec3FEcUEzZ3B2MVhucEN6VktEazk0UzdjLVRlYkhQVXNnM3VZZ0g2RVBaRHJ3dDVSa3JvZ2c?oc=5",
-        "date": "2026-12-18T11:27:44+00:00",
-        "importance": 4,
-        "pourquoi": "Il donne une vue d'ensemble des trajectoires de taux, déterminantes pour le coût du crédit, avec des rythmes qui diffèrent selon les banques centrales.",
-        "sujet": "Crédit",
-        "rubrique": "finance"
-      },
-      {
-        "titre": "Renault Mégane E-TECH EV60 220 ch optimum charge Techno",
-        "source": "L'argus Occasion",
-        "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOXkzN1FyN05PVTRDTG0wMktKZkF1aDdwM1ZjNG5ram9KUHlYMXpPSjQwNnRfM3F1ZHNDSWI0VGJxQkFVcVlIeGwyVzBYTU44bnMtbnZtS3FOWklEMVJuWjR5Y3JLY1FEb0tBUTZBV01rcmwtdllzQUgyVDdXc0EyVHpfYkM1N1hFSkxiVS1GSFZvdFI3MU9KRl9VTE14enhrRzZJaVNsTQ?oc=5",
-        "date": "2026-12-18T22:17:38+00:00",
+        "titre": "Porsche transforme la 911 GT3 Cup en voiture de rallye avec 75 modifications",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56TkJETUJ0XzU2V0hXdS1vZkRxc3FINlpRZ3NYWjhYRWxfaGxsNERINDhXNTlRcUZzOVZRQjJPMVZSenluTDM3LXZYYVpNYkU1RnhOalJTMmhQc1VSSHVkejZlN3RjYTQ4WDhkdzJR?oc=5",
+        "date": "2026-12-18T10:08:00+00:00",
         "importance": 3,
-        "pourquoi": "Seule annonce d'une Renault 100 % électrique (Mégane E-TECH EV60 220 ch), utile pour qui s'intéresse à l'électrique d'occasion.",
-        "sujet": "Automobile (autres segments)",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Porsche taycan 476 ch avec batterie performance plus - Leasing 649 Euros/ mois",
-        "source": "L'argus Occasion",
-        "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1FDandfRjdLekNsdU5WNGFoUlFuN3RxUVBCeHBPbFl4TzlDX2Y4aEt2ZF93amczYm5DeWlVRzNjOUZ1ck9ZR1kzTXNPR3h0VzhBV3M4TVBsWG1qb19kd1lmdHdzdWl5czhzOG9IZVJRd3FaNUx0VVJaSVlWM1hsb2xSRkhwZXlLWjRnVHozaEtsUWFzRXRiQ0d6d1RMOGdlWVgtNEZXTQ?oc=5",
-        "date": "2026-12-18T21:53:44+00:00",
-        "importance": 3,
-        "pourquoi": "Seule annonce électrique, avec un loyer de leasing affiché (649 €/mois) pour une Taycan 476 ch, utile comme repère de prix.",
+        "pourquoi": "Porsche décline sa 911 GT3 Cup en version rallye, une évolution de sa gamme compétition.",
         "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       },
@@ -277,9 +159,29 @@
         "source": "Padel Magazine",
         "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjhhcElaRjBqbzlUUHM0cVVGc2FyRWtEQ1UtY0JOTzVqcDBBekxwcE1vM19zUy1WVTNfNFQ0X1hETld5aVFMbEtBNGw5d2ExZ1pwWnlFNUxZWS02MVJOSWFmWEd1Z3JYQVkxa2xDRlVrak9lenk0ZkRnaVp2T3VSY1o2ZmwwQUF4bUFtNTVkVGNtRlA3ZUpFQUxicl9sMENCMGpBaVhKelo?oc=5",
         "date": "2026-12-18T07:09:00+00:00",
-        "importance": 3,
-        "pourquoi": "Il pose une question utile aux amateurs sur l'intérêt, et les limites, d'imiter le jeu de Coello et Tapia, mais le titre seul ne permet pas de connaître les conclusions.",
+        "importance": 2,
+        "pourquoi": "Article de fond sur Coello et Tapia, mais sans lien direct avec l'actualité du circuit ou des tournois.",
         "sujet": "Padel",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "Deux étoiles seulement pour la Twingo E-Tech, et Renault assume",
+        "source": "Auto Plus",
+        "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUhIelJEZ1U5c2o5QVFDLWJ0M2NkUTRPcDVrVHl5NERCM3lwblczZnc2RmxnY1lZVXFTY0tXUG91eTluTjZfbmVLQnQ2ZE9GeHZmcXFuUUFhV1c4Z3h4X0ZrLWJ4XzRlU1dwZkZKamxHaURvZHNEZkZXNHk4TUk3MS1IVlMtVTlKZkdaTUUxUXBTYlFWLThmRmxIQWJtc3Ewb25ualA0ZXRMbkNaSDJXS0ZCTWQ4cFAxRGRwY1NLUkxXQzlyOVpqakVpa3k?oc=5",
+        "date": "2026-12-18T15:15:16+00:00",
+        "importance": 4,
+        "pourquoi": "La Twingo E-Tech obtient deux étoiles seulement et Renault assume ce résultat.",
+        "sujet": "Automobile (autres segments)",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "L’expertise moteur de Renault en Formule 1 bientôt vendue aux Américains ? Cadillac voudrait racheter l’usine de Viry-Châtillon",
+        "source": "Caradisiac",
+        "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNejhUQ3pObE1rRUthVVNVWTZ1RE1ISHktbXpLOXRrb09WMmJFOVBvZWlOVENva1NuYmF6V1lVeHRUY21maWFhWllVZ2hkV1JOd3Z6LURTbFZEa20wYnFPbU1yZndQYXdJTFgtQWtaQjBHWHJoTlhHczRWUzBpZ25kRkQwbmpJMmpzRjFGaS1YcUhmeVNzYVRnaU5wVFdqS185d0E3ZWpSS0YzRWhUWFhqdGJnbTg1eWZpTEQyRVNjRi10c2I5X3NzMFNtaTJscmNiYzFCMnpYTThXTmlNb3RsSkNjNnVWdVJoTy1Ka1FZbUJVb3RQQXc?oc=5",
+        "date": "2026-12-18T06:00:00+00:00",
+        "importance": 4,
+        "pourquoi": "Cadillac voudrait racheter l'usine de Viry-Châtillon, siège de l'expertise moteur de Renault en F1.",
+        "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       }
     ]
