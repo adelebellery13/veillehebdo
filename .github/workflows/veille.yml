@@ -1,0 +1,41 @@
+name: Veille quotidienne
+
+on:
+  schedule:
+    # 6h30 UTC = 7h30 (hiver) ou 8h30 (été) à Paris, pour que la veille soit prête avant 9h.
+    - cron: "30 6 * * *"
+  workflow_dispatch: # permet de la lancer à la main depuis l'onglet Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer la bibliothèque Anthropic
+        run: pip install anthropic
+
+      - name: Générer la veille
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python veille.py
+
+      - name: Enregistrer le résultat
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add data/veille.json
+          git diff --cached --quiet || git commit -m "Veille du $(TZ=Europe/Paris date +%d/%m/%Y)"
+          git push
