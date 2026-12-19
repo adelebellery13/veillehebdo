@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-18T22:52:21.678583+00:00",
+  "genere_le": "2026-12-19T07:25:52.470467+00:00",
   "rubriques": {
     "auto_sport": [
       {
@@ -13,14 +13,14 @@
             "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56TkJETUJ0XzU2V0hXdS1vZkRxc3FINlpRZ3NYWjhYRWxfaGxsNERINDhXNTlRcUZzOVZRQjJPMVZSenluTDM3LXZYYVpNYkU1RnhOalJTMmhQc1VSSHVkejZlN3RjYTQ4WDhkdzJR?oc=5",
             "date": "2026-12-18T10:08:00+00:00",
             "importance": 3,
-            "pourquoi": "Porsche décline sa 911 GT3 Cup en version rallye, une évolution de sa gamme compétition."
+            "pourquoi": "Porsche décline sa 911 GT3 Cup en version rallye, avec 75 modifications."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "Renault est au centre de l'actualité : le groupe pèse plus que Stellantis en Bourse, la Twingo E-Tech obtient seulement deux étoiles et Renault assume, et Cadillac viserait l'usine F1 de Viry-Châtillon. BYD étend son réseau de recharge ultrarapide au Royaume-Uni, et Renault est présenté comme un acteur majeur du boom automobile marocain.",
+        "resume": "Renault est au centre de l'actualité : sa valeur en Bourse dépasse celle de Stellantis, la Twingo E-Tech obtient deux étoiles et Renault assume, et l'usine de Douai augmente sa cadence. Le groupe est aussi un acteur majeur de l'essor de l'industrie automobile marocaine, tandis que le groupe Maurin est en passe de devenir le premier distributeur BYD en France.",
         "actus": [
           {
             "titre": "Stellantis vaut moins que Renault en Bourse, et doit jurer qu'il n'appellera pas les actionnaires à l'aide",
@@ -28,7 +28,7 @@
             "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMnY0Q0R5Q2xtaHo1VFFTUXlrVWN1WmRMRzEtejY0YTlVVVNydXRqRmZ0M3Nyem9scjFEYmotX2VtNkp4SlhIelNKSmtXQllRWFZ4S3NyeWlLeU1oQlRiSU1UYW05M2JqVGQ5RFktMkIxODlRQVZfNHNMVGxYakhLdHNoczJ4Z2RzQ3RnV1EyUDRlNFAydE5BVFV0TU8yZklDTi0zX0xTbEFjbTFPYmd2VTJjNTRZazZVTFV3SmVxM3BHYVFta2NiajNELVh0VW1JOU56RjhqTWxWaGlhTlI4aHVuYw?oc=5",
             "date": "2026-12-18T15:45:25+00:00",
             "importance": 4,
-            "pourquoi": "Stellantis vaut désormais moins que Renault en Bourse, ce qui éclaire le rapport de force entre constructeurs."
+            "pourquoi": "Renault vaut plus que Stellantis en Bourse, un signal fort sur le rapport de force entre constructeurs."
           },
           {
             "titre": "Deux étoiles seulement pour la Twingo E-Tech, et Renault assume",
@@ -36,54 +36,54 @@
             "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUhIelJEZ1U5c2o5QVFDLWJ0M2NkUTRPcDVrVHl5NERCM3lwblczZnc2RmxnY1lZVXFTY0tXUG91eTluTjZfbmVLQnQ2ZE9GeHZmcXFuUUFhV1c4Z3h4X0ZrLWJ4XzRlU1dwZkZKamxHaURvZHNEZkZXNHk4TUk3MS1IVlMtVTlKZkdaTUUxUXBTYlFWLThmRmxIQWJtc3Ewb25ualA0ZXRMbkNaSDJXS0ZCTWQ4cFAxRGRwY1NLUkxXQzlyOVpqakVpa3k?oc=5",
             "date": "2026-12-18T15:15:16+00:00",
             "importance": 4,
-            "pourquoi": "La Twingo E-Tech obtient deux étoiles seulement et Renault assume ce résultat."
+            "pourquoi": "La Twingo E-Tech n'obtient que deux étoiles et Renault assume ce résultat."
           },
           {
-            "titre": "L’expertise moteur de Renault en Formule 1 bientôt vendue aux Américains ? Cadillac voudrait racheter l’usine de Viry-Châtillon",
-            "source": "Caradisiac",
-            "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNejhUQ3pObE1rRUthVVNVWTZ1RE1ISHktbXpLOXRrb09WMmJFOVBvZWlOVENva1NuYmF6V1lVeHRUY21maWFhWllVZ2hkV1JOd3Z6LURTbFZEa20wYnFPbU1yZndQYXdJTFgtQWtaQjBHWHJoTlhHczRWUzBpZ25kRkQwbmpJMmpzRjFGaS1YcUhmeVNzYVRnaU5wVFdqS185d0E3ZWpSS0YzRWhUWFhqdGJnbTg1eWZpTEQyRVNjRi10c2I5X3NzMFNtaTJscmNiYzFCMnpYTThXTmlNb3RsSkNjNnVWdVJoTy1Ka1FZbUJVb3RQQXc?oc=5",
-            "date": "2026-12-18T06:00:00+00:00",
-            "importance": 4,
-            "pourquoi": "Cadillac voudrait racheter l'usine de Viry-Châtillon, siège de l'expertise moteur de Renault en F1."
-          },
-          {
-            "titre": "BYD ajoute le Royaume-Uni à son déploiement européen de bornes de recharge ultrarapide",
+            "titre": "L'usine Renault de Douai se porte très bien, avec une cadence en hausse",
             "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUJEbjRjdFIxVC1KdWNXZnlvb3JNN0h1cWtrb3N0aVZfajZURGh3bk1Cb0EwTnl3Q2xlUXAwQUJMZkFXVkZTeE5SclFLNEV5eEFpYnpvZExOX3lQSkdLNWc5N240MDBiQ0wxNTZTa3JENm51eEFvd1l4ZDlDb2xSZg?oc=5",
-            "date": "2026-12-18T07:00:20+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMUtqV2VFTU5yYTdtWWdzRjNOdDdKblhlVk5KcDVub1lhMFhsMDFCTXNxWWNKTExrR0s0ZWplX2xfWDRwdTNDYVV3djdaZWtJVVZ5NmlZSmYxMDdJX2hza194eHZTaGduZ1pQUEVacjBfX1JDcW5xNUdJMFpKSVZJcXdaLUdGdDJTZVU0LU83bU1TZUJDRkVmZDZQRURxV2U4ZklTLU1kejdWaC1ENVNydlFBcC1VZ0E?oc=5",
+            "date": "2026-12-18T11:00:27+00:00",
             "importance": 3,
-            "pourquoi": "BYD ajoute le Royaume-Uni à son déploiement européen de bornes de recharge ultrarapide."
+            "pourquoi": "L'usine de Douai, site de production Renault, augmente sa cadence."
+          },
+          {
+            "titre": "Le groupe Maurin en passe de devenir le premier distributeur BYD en France",
+            "source": "Le Journal de l'Auto",
+            "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbElIN0lnMUwxaDhhZkJudURNRkZlWFBDRFotQktMbGptS3RBOUVTUVMzS0l3TEQ5RFdpX3dEQzE0eHlvTnFGbmsxSHFRSHEyZEdhVmFia2FTdkVhdmp0MEhycEdjLTN6elZ2dU5weEtCZW5UdzF5UmFVN0RIUHFKMngzVG1jc1lnalBYYnBuOWFYdDNLa1BOLXVSTTZPUFA1YXdEcXI0UVVtYzRPVHgxdU5B?oc=5",
+            "date": "2026-12-18T14:32:40+00:00",
+            "importance": 3,
+            "pourquoi": "Le groupe Maurin devrait devenir le premier distributeur BYD en France, ce qui renforce le réseau de la marque."
           },
           {
             "titre": "Le groupe Renault, acteur majeur du boom de l’industrie automobile marocaine",
             "source": "L'argus",
             "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ0lyaDRTQUUyeGt3aW9vN0xlOUVfX3ByMWVnekdCM2Q3OGFId1lvcFB1ZkxBMkF5cXVBQWREV0xka2dNM1pTVTNoVlBKVXZidm9BbUlZRzlvVkpfckNHQXJ3OVRsNkpmZ3NKNUtpLWxhX0ZZZzYtNmJfZ1Y1RlFqZnZIamw0TU9DNnhIcG1xSTRUY3hyYjZJa2F1UFFkTng4ZzB2SDlmNHgydmhYR2Mxa0RPMVFwY1dRWXdrbE5nV2RfQU9tamxmWDA2RFp1UHRwOGc?oc=5",
             "date": "2026-12-18T14:45:00+00:00",
-            "importance": 3,
-            "pourquoi": "Le groupe Renault est un acteur majeur de la croissance de l'industrie automobile marocaine."
+            "importance": 2,
+            "pourquoi": "Renault pèse dans l'essor de l'industrie automobile marocaine, un enjeu pour sa stratégie industrielle."
           }
         ]
       },
       {
         "id": "f1",
         "nom": "Formule 1",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Alpine a mené un shakedown à Silverstone avec une monoplace 2023. Pierre Gasly décrit une sensation « très bonne » au volant.",
+        "actus": [
+          {
+            "titre": "Gasly describes ‘very good’ feeling as Alpine conduct Silverstone shakedown with 2023 F1 car",
+            "source": "Formula 1",
+            "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSm9HWmF5YnR2Qy1JS2hjRE1oWUNUbE92NHpXNTJwYzBTNWlIWHI3VDRLSHRVMnlZX3lzYllnVEFVWTRXbDFCY0RiQ2hFdDh0Zl9YQjJZRnVGN3F1cTJCR2g5THFvcVo3OTg0ejh4Q3lOU2JlQXdCcUdIcDlEcFVHQTZrcWhMcWFnYm5kNUVrQ3Y0Zjh1OHFLVVBEUjYtX2pQdXdMbGpuRXFJMHdDV3pxLVZzZXVfZ3ZkZWtPWS1IR0xEb2xkbW9rMEVUaXRJWUZYMHJIR0ZOQ0VYUQ?oc=5",
+            "date": "2026-12-19T03:26:22+00:00",
+            "importance": 3,
+            "pourquoi": "Premier retour concret sur la monoplace Alpine 2023, avec le ressenti de Gasly."
+          }
+        ]
       },
       {
         "id": "padel",
         "nom": "Padel",
-        "resume": "Padel Magazine se demande jusqu'où les joueurs amateurs doivent s'inspirer du jeu de Coello et Tapia, deux des meilleurs joueurs du circuit.",
-        "actus": [
-          {
-            "titre": "Copier Coello et Tapia : jusqu’où les amateurs doivent-ils s’inspirer des meilleurs ?",
-            "source": "Padel Magazine",
-            "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjhhcElaRjBqbzlUUHM0cVVGc2FyRWtEQ1UtY0JOTzVqcDBBekxwcE1vM19zUy1WVTNfNFQ0X1hETld5aVFMbEtBNGw5d2ExZ1pwWnlFNUxZWS02MVJOSWFmWEd1Z3JYQVkxa2xDRlVrak9lenk0ZkRnaVp2T3VSY1o2ZmwwQUF4bUFtNTVkVGNtRlA3ZUpFQUxicl9sMENCMGpBaVhKelo?oc=5",
-            "date": "2026-12-18T07:09:00+00:00",
-            "importance": 2,
-            "pourquoi": "Article de fond sur Coello et Tapia, mais sans lien direct avec l'actualité du circuit ou des tournois."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "wec",
@@ -108,7 +108,7 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "Les prévisions de la Banque de France, jugées sombres, laissent entrevoir une absence de gains de pouvoir d'achat avant 2028.",
+        "resume": "La Banque de France prévoit que le pouvoir d'achat des ménages ne progressera pas avant 2028, un horizon qui pèse sur les perspectives budgétaires des Français.",
         "actus": [
           {
             "titre": "Pouvoir d'achat : pas de gains avant 2028 ? Les sombres prévisions de la Banque de France pour votre budget",
@@ -116,7 +116,7 @@
             "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV0dZemdTQXFjajhaQWV1SzZBRW1jOFdtUk5iS29kX25nUHFwT29QZXAyUTBTMlI2b183M0lTX1JmWDFvczl3UXlLMUJycExUMjh3b3ZfY2taUjVZcU43UE5hYWM5N0g1WjJVWnpyQTdVRUFUWTVyeElscWVNRHd6YWlOMm5ISkstRnROOHM4Tmx3eE1DSkNxWjdjMmw5REVNYV9vWGRhdWVWQ2syaDdpdDFJc0x1T255amNUR2x1ZkJzLWlobmdySVgwZGRUVDB6R215MGJ6cGxBUm9hUmRTN05vTnRRdndY?oc=5",
             "date": "2026-12-18T11:40:35+00:00",
             "importance": 4,
-            "pourquoi": "Les projections de la Banque de France donnent un horizon à 2028 pour une amélioration du pouvoir d'achat des ménages."
+            "pourquoi": "Une projection de la Banque de France sur l'évolution du pouvoir d'achat des ménages, sans gain attendu avant 2028."
           }
         ]
       }
@@ -129,7 +129,7 @@
       "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMnY0Q0R5Q2xtaHo1VFFTUXlrVWN1WmRMRzEtejY0YTlVVVNydXRqRmZ0M3Nyem9scjFEYmotX2VtNkp4SlhIelNKSmtXQllRWFZ4S3NyeWlLeU1oQlRiSU1UYW05M2JqVGQ5RFktMkIxODlRQVZfNHNMVGxYakhLdHNoczJ4Z2RzQ3RnV1EyUDRlNFAydE5BVFV0TU8yZklDTi0zX0xTbEFjbTFPYmd2VTJjNTRZazZVTFV3SmVxM3BHYVFta2NiajNELVh0VW1JOU56RjhqTWxWaGlhTlI4aHVuYw?oc=5",
       "date": "2026-12-18T15:45:25+00:00",
       "importance": 4,
-      "pourquoi": "Stellantis vaut désormais moins que Renault en Bourse, ce qui éclaire le rapport de force entre constructeurs.",
+      "pourquoi": "Renault vaut plus que Stellantis en Bourse, un signal fort sur le rapport de force entre constructeurs.",
       "sujet": "Automobile (autres segments)",
       "rubrique": "auto_sport"
     },
@@ -140,9 +140,19 @@
         "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV0dZemdTQXFjajhaQWV1SzZBRW1jOFdtUk5iS29kX25nUHFwT29QZXAyUTBTMlI2b183M0lTX1JmWDFvczl3UXlLMUJycExUMjh3b3ZfY2taUjVZcU43UE5hYWM5N0g1WjJVWnpyQTdVRUFUWTVyeElscWVNRHd6YWlOMm5ISkstRnROOHM4Tmx3eE1DSkNxWjdjMmw5REVNYV9vWGRhdWVWQ2syaDdpdDFJc0x1T255amNUR2x1ZkJzLWlobmdySVgwZGRUVDB6R215MGJ6cGxBUm9hUmRTN05vTnRRdndY?oc=5",
         "date": "2026-12-18T11:40:35+00:00",
         "importance": 4,
-        "pourquoi": "Les projections de la Banque de France donnent un horizon à 2028 pour une amélioration du pouvoir d'achat des ménages.",
+        "pourquoi": "Une projection de la Banque de France sur l'évolution du pouvoir d'achat des ménages, sans gain attendu avant 2028.",
         "sujet": "Pouvoir d'achat des Français",
         "rubrique": "finance"
+      },
+      {
+        "titre": "Gasly describes ‘very good’ feeling as Alpine conduct Silverstone shakedown with 2023 F1 car",
+        "source": "Formula 1",
+        "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSm9HWmF5YnR2Qy1JS2hjRE1oWUNUbE92NHpXNTJwYzBTNWlIWHI3VDRLSHRVMnlZX3lzYllnVEFVWTRXbDFCY0RiQ2hFdDh0Zl9YQjJZRnVGN3F1cTJCR2g5THFvcVo3OTg0ejh4Q3lOU2JlQXdCcUdIcDlEcFVHQTZrcWhMcWFnYm5kNUVrQ3Y0Zjh1OHFLVVBEUjYtX2pQdXdMbGpuRXFJMHdDV3pxLVZzZXVfZ3ZkZWtPWS1IR0xEb2xkbW9rMEVUaXRJWUZYMHJIR0ZOQ0VYUQ?oc=5",
+        "date": "2026-12-19T03:26:22+00:00",
+        "importance": 3,
+        "pourquoi": "Premier retour concret sur la monoplace Alpine 2023, avec le ressenti de Gasly.",
+        "sujet": "Formule 1",
+        "rubrique": "auto_sport"
       },
       {
         "titre": "Porsche transforme la 911 GT3 Cup en voiture de rallye avec 75 modifications",
@@ -150,18 +160,8 @@
         "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56TkJETUJ0XzU2V0hXdS1vZkRxc3FINlpRZ3NYWjhYRWxfaGxsNERINDhXNTlRcUZzOVZRQjJPMVZSenluTDM3LXZYYVpNYkU1RnhOalJTMmhQc1VSSHVkejZlN3RjYTQ4WDhkdzJR?oc=5",
         "date": "2026-12-18T10:08:00+00:00",
         "importance": 3,
-        "pourquoi": "Porsche décline sa 911 GT3 Cup en version rallye, une évolution de sa gamme compétition.",
+        "pourquoi": "Porsche décline sa 911 GT3 Cup en version rallye, avec 75 modifications.",
         "sujet": "Automobile premium",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Copier Coello et Tapia : jusqu’où les amateurs doivent-ils s’inspirer des meilleurs ?",
-        "source": "Padel Magazine",
-        "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjhhcElaRjBqbzlUUHM0cVVGc2FyRWtEQ1UtY0JOTzVqcDBBekxwcE1vM19zUy1WVTNfNFQ0X1hETld5aVFMbEtBNGw5d2ExZ1pwWnlFNUxZWS02MVJOSWFmWEd1Z3JYQVkxa2xDRlVrak9lenk0ZkRnaVp2T3VSY1o2ZmwwQUF4bUFtNTVkVGNtRlA3ZUpFQUxicl9sMENCMGpBaVhKelo?oc=5",
-        "date": "2026-12-18T07:09:00+00:00",
-        "importance": 2,
-        "pourquoi": "Article de fond sur Coello et Tapia, mais sans lien direct avec l'actualité du circuit ou des tournois.",
-        "sujet": "Padel",
         "rubrique": "auto_sport"
       },
       {
@@ -170,17 +170,17 @@
         "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUhIelJEZ1U5c2o5QVFDLWJ0M2NkUTRPcDVrVHl5NERCM3lwblczZnc2RmxnY1lZVXFTY0tXUG91eTluTjZfbmVLQnQ2ZE9GeHZmcXFuUUFhV1c4Z3h4X0ZrLWJ4XzRlU1dwZkZKamxHaURvZHNEZkZXNHk4TUk3MS1IVlMtVTlKZkdaTUUxUXBTYlFWLThmRmxIQWJtc3Ewb25ualA0ZXRMbkNaSDJXS0ZCTWQ4cFAxRGRwY1NLUkxXQzlyOVpqakVpa3k?oc=5",
         "date": "2026-12-18T15:15:16+00:00",
         "importance": 4,
-        "pourquoi": "La Twingo E-Tech obtient deux étoiles seulement et Renault assume ce résultat.",
+        "pourquoi": "La Twingo E-Tech n'obtient que deux étoiles et Renault assume ce résultat.",
         "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "L’expertise moteur de Renault en Formule 1 bientôt vendue aux Américains ? Cadillac voudrait racheter l’usine de Viry-Châtillon",
-        "source": "Caradisiac",
-        "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNejhUQ3pObE1rRUthVVNVWTZ1RE1ISHktbXpLOXRrb09WMmJFOVBvZWlOVENva1NuYmF6V1lVeHRUY21maWFhWllVZ2hkV1JOd3Z6LURTbFZEa20wYnFPbU1yZndQYXdJTFgtQWtaQjBHWHJoTlhHczRWUzBpZ25kRkQwbmpJMmpzRjFGaS1YcUhmeVNzYVRnaU5wVFdqS185d0E3ZWpSS0YzRWhUWFhqdGJnbTg1eWZpTEQyRVNjRi10c2I5X3NzMFNtaTJscmNiYzFCMnpYTThXTmlNb3RsSkNjNnVWdVJoTy1Ka1FZbUJVb3RQQXc?oc=5",
-        "date": "2026-12-18T06:00:00+00:00",
-        "importance": 4,
-        "pourquoi": "Cadillac voudrait racheter l'usine de Viry-Châtillon, siège de l'expertise moteur de Renault en F1.",
+        "titre": "Le groupe Maurin en passe de devenir le premier distributeur BYD en France",
+        "source": "Le Journal de l'Auto",
+        "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbElIN0lnMUwxaDhhZkJudURNRkZlWFBDRFotQktMbGptS3RBOUVTUVMzS0l3TEQ5RFdpX3dEQzE0eHlvTnFGbmsxSHFRSHEyZEdhVmFia2FTdkVhdmp0MEhycEdjLTN6elZ2dU5weEtCZW5UdzF5UmFVN0RIUHFKMngzVG1jc1lnalBYYnBuOWFYdDNLa1BOLXVSTTZPUFA1YXdEcXI0UVVtYzRPVHgxdU5B?oc=5",
+        "date": "2026-12-18T14:32:40+00:00",
+        "importance": 3,
+        "pourquoi": "Le groupe Maurin devrait devenir le premier distributeur BYD en France, ce qui renforce le réseau de la marque.",
         "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       }
