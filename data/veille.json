@@ -1,83 +1,82 @@
 {
-  "genere_le": "2026-12-19T07:25:52.470467+00:00",
+  "genere_le": "2026-12-20T07:29:04.465131+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Porsche transforme la 911 GT3 Cup en voiture de rallye, avec 75 modifications.",
+        "resume": "Porsche lance les Taycan GTS et Sport Turismo, s'allie à Xpeng pour éviter les amendes CO2 de l'UE et voit son record de la Nordschleife battu par la Denza Z de BYD. Côté supercars, l'ancien concepteur de la Ferrari Enzo dévoile sa propre supercar V12.",
         "actus": [
           {
-            "titre": "Porsche transforme la 911 GT3 Cup en voiture de rallye avec 75 modifications",
+            "titre": "Porsche s’allie à Xpeng pour éviter les amendes CO2 de l’UE",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56TkJETUJ0XzU2V0hXdS1vZkRxc3FINlpRZ3NYWjhYRWxfaGxsNERINDhXNTlRcUZzOVZRQjJPMVZSenluTDM3LXZYYVpNYkU1RnhOalJTMmhQc1VSSHVkejZlN3RjYTQ4WDhkdzJR?oc=5",
-            "date": "2026-12-18T10:08:00+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcGlId3FGWGhfMjhsRTdvcE01Z21FNkNmVUdtM1pNeW9YRC1nQWlOZURuemM0VHoyVWhXS196N1BxRUtqZTRZZmJ0dUstMnJOblhXV05CYWhOUXRtQ1dvcUN6Y2U1VWMyVmxkajNtekc?oc=5",
+            "date": "2026-12-19T09:24:20+00:00",
+            "importance": 5,
+            "pourquoi": "Alliance stratégique de Porsche avec Xpeng pour répondre aux contraintes CO2 de l'UE."
+          },
+          {
+            "titre": "Porsche lance les nouvelles Taycan GTS et Sport Turismo",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KNW5Ec0IwR05YbllCUW5WVEl5cUlDM3lwd2JrdkRoYWZCUk5LenpKRkJoOTVpdWxtdVFQZkZYVDNyUGl0T3BpRThDZENCZ2RIWUVYRmVQZ1NqNWgzaG5RcEtvSHMyYjdGMGZSNUZoeHdnMGVOSnc?oc=5",
+            "date": "2026-12-19T12:54:43+00:00",
+            "importance": 4,
+            "pourquoi": "Lancement de nouvelles versions de la Taycan, GTS et Sport Turismo, chez Porsche."
+          },
+          {
+            "titre": "La Denza Z de BYD bas le record de Porsche sur la Nordschleife",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wN0pvaGNqMWtyaHNGd3JRelE4eDlFZzFyNzVHdGl0QVpGdVZTN0JKTklaeldCSmdlZ2xwNnM2aGl1enBZNmpvaTgyeGRhUk9UZHBfQjJlYWhfcEFHUVJaLVgyWUNNZjhLTHhycFVPZWo?oc=5",
+            "date": "2026-12-19T19:44:00+00:00",
+            "importance": 4,
+            "pourquoi": "La Denza Z de BYD bat le record de Porsche sur la Nordschleife, signe de la concurrence chinoise sur le haut de gamme."
+          },
+          {
+            "titre": "L'homme qui a conçu la Ferrari Enzo vient de créer sa propre supercar V12",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lQzlrT2huUGtyT0xmUmdxb3lMODB2UDNPaVdHRmY0X2Eyb2NWTFRtZ0IyNlljTkozT3dYekMzOEhjQXdPQ2ZCQWFOdjFpN3VtdFA5R3VjdklwYm55bWJsNmwwNTU0c3NMX2IyYV9EZGdUYzZzbmFpY055QmY?oc=5",
+            "date": "2026-12-19T13:39:37+00:00",
             "importance": 3,
-            "pourquoi": "Porsche décline sa 911 GT3 Cup en version rallye, avec 75 modifications."
+            "pourquoi": "Le concepteur de la Ferrari Enzo crée sa propre supercar V12."
+          },
+          {
+            "titre": "La dernière création unique de Porsche est un véritable hommage à l’Australie",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02YjlmaTd4R3U3eDFfVEkzUGliN09Qa2FtRTBwbk5SOU5SQTFsN25wZlVIMTlqOFVZeEVLVWgzb0NqaFllT1NqMGxRbjVqb09UaHZtam5KQTNkUHF3R251WWFIWGw4MlNGM1VLRzR3OHlhVmo5QlE?oc=5",
+            "date": "2026-12-19T13:40:37+00:00",
+            "importance": 2,
+            "pourquoi": "Porsche dévoile une création unique en hommage à l'Australie."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "Renault est au centre de l'actualité : sa valeur en Bourse dépasse celle de Stellantis, la Twingo E-Tech obtient deux étoiles et Renault assume, et l'usine de Douai augmente sa cadence. Le groupe est aussi un acteur majeur de l'essor de l'industrie automobile marocaine, tandis que le groupe Maurin est en passe de devenir le premier distributeur BYD en France.",
+        "resume": "BYD est au centre de l'actualité : sa Seagull est évoquée à moins de 10 000 euros, un niveau de prix qui interroge le marché des citadines, et le constructeur chinois prépare plusieurs nouveautés pour 2027.",
         "actus": [
           {
-            "titre": "Stellantis vaut moins que Renault en Bourse, et doit jurer qu'il n'appellera pas les actionnaires à l'aide",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMnY0Q0R5Q2xtaHo1VFFTUXlrVWN1WmRMRzEtejY0YTlVVVNydXRqRmZ0M3Nyem9scjFEYmotX2VtNkp4SlhIelNKSmtXQllRWFZ4S3NyeWlLeU1oQlRiSU1UYW05M2JqVGQ5RFktMkIxODlRQVZfNHNMVGxYakhLdHNoczJ4Z2RzQ3RnV1EyUDRlNFAydE5BVFV0TU8yZklDTi0zX0xTbEFjbTFPYmd2VTJjNTRZazZVTFV3SmVxM3BHYVFta2NiajNELVh0VW1JOU56RjhqTWxWaGlhTlI4aHVuYw?oc=5",
-            "date": "2026-12-18T15:45:25+00:00",
+            "titre": "BYD Seagull a moins de 10000 euros, ca change quoi pour les autres citadines ?",
+            "source": "Forum Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aU3JGZ1JwbkIwRHhobG15cGprczEyMnhHUDZld1J6S2F5N3FIS2c0Z3h5RXpMc0N4RVpaRHEta1MtbWdwSVBhQTQ5dXhWV1JxTHl3ZWlIUUFwOHdPQml3QTUzaFE2azg?oc=5",
+            "date": "2026-12-19T21:14:18+00:00",
             "importance": 4,
-            "pourquoi": "Renault vaut plus que Stellantis en Bourse, un signal fort sur le rapport de force entre constructeurs."
+            "pourquoi": "Une BYD Seagull sous les 10 000 euros pourrait bousculer le positionnement et les prix des citadines concurrentes."
           },
           {
-            "titre": "Deux étoiles seulement pour la Twingo E-Tech, et Renault assume",
+            "titre": "Calendrier secret de BYD : toutes les nouveautés que le constructeur chinois prépare pour 2027",
             "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUhIelJEZ1U5c2o5QVFDLWJ0M2NkUTRPcDVrVHl5NERCM3lwblczZnc2RmxnY1lZVXFTY0tXUG91eTluTjZfbmVLQnQ2ZE9GeHZmcXFuUUFhV1c4Z3h4X0ZrLWJ4XzRlU1dwZkZKamxHaURvZHNEZkZXNHk4TUk3MS1IVlMtVTlKZkdaTUUxUXBTYlFWLThmRmxIQWJtc3Ewb25ualA0ZXRMbkNaSDJXS0ZCTWQ4cFAxRGRwY1NLUkxXQzlyOVpqakVpa3k?oc=5",
-            "date": "2026-12-18T15:15:16+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGFfT0V6dUozZ1lXRUs1emxKN1h6ZW1LZUprX1VMM3ktY01QaW8wejNMUFZCT1YwT2dmZFVOck9XTFZucVRsNlowZXd4am9sVFNxM0Vhdk1mU29IcG1lbWpBRTNGeUFncEJ0cHZDcWdkR0tCQkxOOHI1ZXdTRHo1QU9aWWRtNkN4T19oTmRYSElmdk9nYmc0TkZ3Ql9fN0tEQjBrSjh1UjZSSEMzU2xDVl9TNXM5WndfR1FFUFF6M01OS3N5MFpvM2FIZ3h4QkRTNldFcEFn?oc=5",
+            "date": "2026-12-19T15:30:00+00:00",
             "importance": 4,
-            "pourquoi": "La Twingo E-Tech n'obtient que deux étoiles et Renault assume ce résultat."
-          },
-          {
-            "titre": "L'usine Renault de Douai se porte très bien, avec une cadence en hausse",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMUtqV2VFTU5yYTdtWWdzRjNOdDdKblhlVk5KcDVub1lhMFhsMDFCTXNxWWNKTExrR0s0ZWplX2xfWDRwdTNDYVV3djdaZWtJVVZ5NmlZSmYxMDdJX2hza194eHZTaGduZ1pQUEVacjBfX1JDcW5xNUdJMFpKSVZJcXdaLUdGdDJTZVU0LU83bU1TZUJDRkVmZDZQRURxV2U4ZklTLU1kejdWaC1ENVNydlFBcC1VZ0E?oc=5",
-            "date": "2026-12-18T11:00:27+00:00",
-            "importance": 3,
-            "pourquoi": "L'usine de Douai, site de production Renault, augmente sa cadence."
-          },
-          {
-            "titre": "Le groupe Maurin en passe de devenir le premier distributeur BYD en France",
-            "source": "Le Journal de l'Auto",
-            "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbElIN0lnMUwxaDhhZkJudURNRkZlWFBDRFotQktMbGptS3RBOUVTUVMzS0l3TEQ5RFdpX3dEQzE0eHlvTnFGbmsxSHFRSHEyZEdhVmFia2FTdkVhdmp0MEhycEdjLTN6elZ2dU5weEtCZW5UdzF5UmFVN0RIUHFKMngzVG1jc1lnalBYYnBuOWFYdDNLa1BOLXVSTTZPUFA1YXdEcXI0UVVtYzRPVHgxdU5B?oc=5",
-            "date": "2026-12-18T14:32:40+00:00",
-            "importance": 3,
-            "pourquoi": "Le groupe Maurin devrait devenir le premier distributeur BYD en France, ce qui renforce le réseau de la marque."
-          },
-          {
-            "titre": "Le groupe Renault, acteur majeur du boom de l’industrie automobile marocaine",
-            "source": "L'argus",
-            "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ0lyaDRTQUUyeGt3aW9vN0xlOUVfX3ByMWVnekdCM2Q3OGFId1lvcFB1ZkxBMkF5cXVBQWREV0xka2dNM1pTVTNoVlBKVXZidm9BbUlZRzlvVkpfckNHQXJ3OVRsNkpmZ3NKNUtpLWxhX0ZZZzYtNmJfZ1Y1RlFqZnZIamw0TU9DNnhIcG1xSTRUY3hyYjZJa2F1UFFkTng4ZzB2SDlmNHgydmhYR2Mxa0RPMVFwY1dRWXdrbE5nV2RfQU9tamxmWDA2RFp1UHRwOGc?oc=5",
-            "date": "2026-12-18T14:45:00+00:00",
-            "importance": 2,
-            "pourquoi": "Renault pèse dans l'essor de l'industrie automobile marocaine, un enjeu pour sa stratégie industrielle."
+            "pourquoi": "Le calendrier des nouveautés BYD pour 2027 éclaire la stratégie produit du constructeur chinois."
           }
         ]
       },
       {
         "id": "f1",
         "nom": "Formule 1",
-        "resume": "Alpine a mené un shakedown à Silverstone avec une monoplace 2023. Pierre Gasly décrit une sensation « très bonne » au volant.",
-        "actus": [
-          {
-            "titre": "Gasly describes ‘very good’ feeling as Alpine conduct Silverstone shakedown with 2023 F1 car",
-            "source": "Formula 1",
-            "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSm9HWmF5YnR2Qy1JS2hjRE1oWUNUbE92NHpXNTJwYzBTNWlIWHI3VDRLSHRVMnlZX3lzYllnVEFVWTRXbDFCY0RiQ2hFdDh0Zl9YQjJZRnVGN3F1cTJCR2g5THFvcVo3OTg0ejh4Q3lOU2JlQXdCcUdIcDlEcFVHQTZrcWhMcWFnYm5kNUVrQ3Y0Zjh1OHFLVVBEUjYtX2pQdXdMbGpuRXFJMHdDV3pxLVZzZXVfZ3ZkZWtPWS1IR0xEb2xkbW9rMEVUaXRJWUZYMHJIR0ZOQ0VYUQ?oc=5",
-            "date": "2026-12-19T03:26:22+00:00",
-            "importance": 3,
-            "pourquoi": "Premier retour concret sur la monoplace Alpine 2023, avec le ressenti de Gasly."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "padel",
@@ -108,80 +107,71 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "La Banque de France prévoit que le pouvoir d'achat des ménages ne progressera pas avant 2028, un horizon qui pèse sur les perspectives budgétaires des Français.",
-        "actus": [
-          {
-            "titre": "Pouvoir d'achat : pas de gains avant 2028 ? Les sombres prévisions de la Banque de France pour votre budget",
-            "source": "Capital.fr",
-            "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV0dZemdTQXFjajhaQWV1SzZBRW1jOFdtUk5iS29kX25nUHFwT29QZXAyUTBTMlI2b183M0lTX1JmWDFvczl3UXlLMUJycExUMjh3b3ZfY2taUjVZcU43UE5hYWM5N0g1WjJVWnpyQTdVRUFUWTVyeElscWVNRHd6YWlOMm5ISkstRnROOHM4Tmx3eE1DSkNxWjdjMmw5REVNYV9vWGRhdWVWQ2syaDdpdDFJc0x1T255amNUR2x1ZkJzLWlobmdySVgwZGRUVDB6R215MGJ6cGxBUm9hUmRTN05vTnRRdndY?oc=5",
-            "date": "2026-12-18T11:40:35+00:00",
-            "importance": 4,
-            "pourquoi": "Une projection de la Banque de France sur l'évolution du pouvoir d'achat des ménages, sans gain attendu avant 2028."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       }
     ]
   },
   "accueil": {
     "une": {
-      "titre": "Stellantis vaut moins que Renault en Bourse, et doit jurer qu'il n'appellera pas les actionnaires à l'aide",
-      "source": "Auto Plus",
-      "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMnY0Q0R5Q2xtaHo1VFFTUXlrVWN1WmRMRzEtejY0YTlVVVNydXRqRmZ0M3Nyem9scjFEYmotX2VtNkp4SlhIelNKSmtXQllRWFZ4S3NyeWlLeU1oQlRiSU1UYW05M2JqVGQ5RFktMkIxODlRQVZfNHNMVGxYakhLdHNoczJ4Z2RzQ3RnV1EyUDRlNFAydE5BVFV0TU8yZklDTi0zX0xTbEFjbTFPYmd2VTJjNTRZazZVTFV3SmVxM3BHYVFta2NiajNELVh0VW1JOU56RjhqTWxWaGlhTlI4aHVuYw?oc=5",
-      "date": "2026-12-18T15:45:25+00:00",
-      "importance": 4,
-      "pourquoi": "Renault vaut plus que Stellantis en Bourse, un signal fort sur le rapport de force entre constructeurs.",
-      "sujet": "Automobile (autres segments)",
+      "titre": "Porsche s’allie à Xpeng pour éviter les amendes CO2 de l’UE",
+      "source": "Motor1.com France",
+      "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcGlId3FGWGhfMjhsRTdvcE01Z21FNkNmVUdtM1pNeW9YRC1nQWlOZURuemM0VHoyVWhXS196N1BxRUtqZTRZZmJ0dUstMnJOblhXV05CYWhOUXRtQ1dvcUN6Y2U1VWMyVmxkajNtekc?oc=5",
+      "date": "2026-12-19T09:24:20+00:00",
+      "importance": 5,
+      "pourquoi": "Alliance stratégique de Porsche avec Xpeng pour répondre aux contraintes CO2 de l'UE.",
+      "sujet": "Automobile premium",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "Pouvoir d'achat : pas de gains avant 2028 ? Les sombres prévisions de la Banque de France pour votre budget",
-        "source": "Capital.fr",
-        "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV0dZemdTQXFjajhaQWV1SzZBRW1jOFdtUk5iS29kX25nUHFwT29QZXAyUTBTMlI2b183M0lTX1JmWDFvczl3UXlLMUJycExUMjh3b3ZfY2taUjVZcU43UE5hYWM5N0g1WjJVWnpyQTdVRUFUWTVyeElscWVNRHd6YWlOMm5ISkstRnROOHM4Tmx3eE1DSkNxWjdjMmw5REVNYV9vWGRhdWVWQ2syaDdpdDFJc0x1T255amNUR2x1ZkJzLWlobmdySVgwZGRUVDB6R215MGJ6cGxBUm9hUmRTN05vTnRRdndY?oc=5",
-        "date": "2026-12-18T11:40:35+00:00",
+        "titre": "BYD Seagull a moins de 10000 euros, ca change quoi pour les autres citadines ?",
+        "source": "Forum Auto Plus",
+        "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aU3JGZ1JwbkIwRHhobG15cGprczEyMnhHUDZld1J6S2F5N3FIS2c0Z3h5RXpMc0N4RVpaRHEta1MtbWdwSVBhQTQ5dXhWV1JxTHl3ZWlIUUFwOHdPQml3QTUzaFE2azg?oc=5",
+        "date": "2026-12-19T21:14:18+00:00",
         "importance": 4,
-        "pourquoi": "Une projection de la Banque de France sur l'évolution du pouvoir d'achat des ménages, sans gain attendu avant 2028.",
-        "sujet": "Pouvoir d'achat des Français",
-        "rubrique": "finance"
-      },
-      {
-        "titre": "Gasly describes ‘very good’ feeling as Alpine conduct Silverstone shakedown with 2023 F1 car",
-        "source": "Formula 1",
-        "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSm9HWmF5YnR2Qy1JS2hjRE1oWUNUbE92NHpXNTJwYzBTNWlIWHI3VDRLSHRVMnlZX3lzYllnVEFVWTRXbDFCY0RiQ2hFdDh0Zl9YQjJZRnVGN3F1cTJCR2g5THFvcVo3OTg0ejh4Q3lOU2JlQXdCcUdIcDlEcFVHQTZrcWhMcWFnYm5kNUVrQ3Y0Zjh1OHFLVVBEUjYtX2pQdXdMbGpuRXFJMHdDV3pxLVZzZXVfZ3ZkZWtPWS1IR0xEb2xkbW9rMEVUaXRJWUZYMHJIR0ZOQ0VYUQ?oc=5",
-        "date": "2026-12-19T03:26:22+00:00",
-        "importance": 3,
-        "pourquoi": "Premier retour concret sur la monoplace Alpine 2023, avec le ressenti de Gasly.",
-        "sujet": "Formule 1",
+        "pourquoi": "Une BYD Seagull sous les 10 000 euros pourrait bousculer le positionnement et les prix des citadines concurrentes.",
+        "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Porsche transforme la 911 GT3 Cup en voiture de rallye avec 75 modifications",
+        "titre": "La Denza Z de BYD bas le record de Porsche sur la Nordschleife",
         "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56TkJETUJ0XzU2V0hXdS1vZkRxc3FINlpRZ3NYWjhYRWxfaGxsNERINDhXNTlRcUZzOVZRQjJPMVZSenluTDM3LXZYYVpNYkU1RnhOalJTMmhQc1VSSHVkejZlN3RjYTQ4WDhkdzJR?oc=5",
-        "date": "2026-12-18T10:08:00+00:00",
-        "importance": 3,
-        "pourquoi": "Porsche décline sa 911 GT3 Cup en version rallye, avec 75 modifications.",
+        "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wN0pvaGNqMWtyaHNGd3JRelE4eDlFZzFyNzVHdGl0QVpGdVZTN0JKTklaeldCSmdlZ2xwNnM2aGl1enBZNmpvaTgyeGRhUk9UZHBfQjJlYWhfcEFHUVJaLVgyWUNNZjhLTHhycFVPZWo?oc=5",
+        "date": "2026-12-19T19:44:00+00:00",
+        "importance": 4,
+        "pourquoi": "La Denza Z de BYD bat le record de Porsche sur la Nordschleife, signe de la concurrence chinoise sur le haut de gamme.",
         "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Deux étoiles seulement pour la Twingo E-Tech, et Renault assume",
+        "titre": "Calendrier secret de BYD : toutes les nouveautés que le constructeur chinois prépare pour 2027",
         "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUhIelJEZ1U5c2o5QVFDLWJ0M2NkUTRPcDVrVHl5NERCM3lwblczZnc2RmxnY1lZVXFTY0tXUG91eTluTjZfbmVLQnQ2ZE9GeHZmcXFuUUFhV1c4Z3h4X0ZrLWJ4XzRlU1dwZkZKamxHaURvZHNEZkZXNHk4TUk3MS1IVlMtVTlKZkdaTUUxUXBTYlFWLThmRmxIQWJtc3Ewb25ualA0ZXRMbkNaSDJXS0ZCTWQ4cFAxRGRwY1NLUkxXQzlyOVpqakVpa3k?oc=5",
-        "date": "2026-12-18T15:15:16+00:00",
+        "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeGFfT0V6dUozZ1lXRUs1emxKN1h6ZW1LZUprX1VMM3ktY01QaW8wejNMUFZCT1YwT2dmZFVOck9XTFZucVRsNlowZXd4am9sVFNxM0Vhdk1mU29IcG1lbWpBRTNGeUFncEJ0cHZDcWdkR0tCQkxOOHI1ZXdTRHo1QU9aWWRtNkN4T19oTmRYSElmdk9nYmc0TkZ3Ql9fN0tEQjBrSjh1UjZSSEMzU2xDVl9TNXM5WndfR1FFUFF6M01OS3N5MFpvM2FIZ3h4QkRTNldFcEFn?oc=5",
+        "date": "2026-12-19T15:30:00+00:00",
         "importance": 4,
-        "pourquoi": "La Twingo E-Tech n'obtient que deux étoiles et Renault assume ce résultat.",
+        "pourquoi": "Le calendrier des nouveautés BYD pour 2027 éclaire la stratégie produit du constructeur chinois.",
         "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Le groupe Maurin en passe de devenir le premier distributeur BYD en France",
-        "source": "Le Journal de l'Auto",
-        "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbElIN0lnMUwxaDhhZkJudURNRkZlWFBDRFotQktMbGptS3RBOUVTUVMzS0l3TEQ5RFdpX3dEQzE0eHlvTnFGbmsxSHFRSHEyZEdhVmFia2FTdkVhdmp0MEhycEdjLTN6elZ2dU5weEtCZW5UdzF5UmFVN0RIUHFKMngzVG1jc1lnalBYYnBuOWFYdDNLa1BOLXVSTTZPUFA1YXdEcXI0UVVtYzRPVHgxdU5B?oc=5",
-        "date": "2026-12-18T14:32:40+00:00",
+        "titre": "Porsche lance les nouvelles Taycan GTS et Sport Turismo",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KNW5Ec0IwR05YbllCUW5WVEl5cUlDM3lwd2JrdkRoYWZCUk5LenpKRkJoOTVpdWxtdVFQZkZYVDNyUGl0T3BpRThDZENCZ2RIWUVYRmVQZ1NqNWgzaG5RcEtvSHMyYjdGMGZSNUZoeHdnMGVOSnc?oc=5",
+        "date": "2026-12-19T12:54:43+00:00",
+        "importance": 4,
+        "pourquoi": "Lancement de nouvelles versions de la Taycan, GTS et Sport Turismo, chez Porsche.",
+        "sujet": "Automobile premium",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "L'homme qui a conçu la Ferrari Enzo vient de créer sa propre supercar V12",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lQzlrT2huUGtyT0xmUmdxb3lMODB2UDNPaVdHRmY0X2Eyb2NWTFRtZ0IyNlljTkozT3dYekMzOEhjQXdPQ2ZCQWFOdjFpN3VtdFA5R3VjdklwYm55bWJsNmwwNTU0c3NMX2IyYV9EZGdUYzZzbmFpY055QmY?oc=5",
+        "date": "2026-12-19T13:39:37+00:00",
         "importance": 3,
-        "pourquoi": "Le groupe Maurin devrait devenir le premier distributeur BYD en France, ce qui renforce le réseau de la marque.",
-        "sujet": "Automobile (autres segments)",
+        "pourquoi": "Le concepteur de la Ferrari Enzo crée sa propre supercar V12.",
+        "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       }
     ]
