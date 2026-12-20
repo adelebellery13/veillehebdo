@@ -115,11 +115,20 @@ def normaliser(t):
     return re.sub(r"[^a-z0-9 ]", "", t.lower())
 
 
+def annee_perimee(titre):
+    """Vrai si le titre cite une année révolue qui sent l'article ancien (ex. 2021 à 2024 en 2026).
+    Les années plus anciennes (voitures de collection) et les années proches ou futures sont acceptées."""
+    an = datetime.now(timezone.utc).year
+    return any(an - 5 <= int(y) <= an - 2 for y in re.findall(r"\b(20\d{2})\b", titre))
+
+
 def garder(a, sujet, cfg, limite):
     """Applique la liste blanche, la fenêtre de temps et les règles du sujet."""
     if a["date"] < limite or not domaine_autorise(a["domaine"], domaines(sujet)):
         return False
     if domaine_autorise(a["domaine"], cfg.get("domaines_exclus", [])):
+        return False
+    if annee_perimee(a["titre"]):
         return False
     t = a["titre"].lower()
     exclus = cfg.get("defauts_proposes_a_valider", {}).get("a_exclure", [])
@@ -191,6 +200,10 @@ def synthetiser(client, sujet, arts):
         for i, a in enumerate(arts)
     )
     consigne = (
+        f"Nous sommes le {datetime.now(timezone.utc).astimezone().strftime('%d/%m/%Y')}. "
+        "Les dates fournies par Google sont parfois fausses (articles anciens remis à jour) : "
+        "écarte tout article dont le titre évoque un événement, une saison, une personne en poste "
+        "ou un contexte qui ne correspondent plus à aujourd'hui.\n"
         f"Sujet : {sujet['nom']}.\n"
         f"Ce qui intéresse la lectrice : {sujet.get('focus', sujet['nom'])}\n\n"
         f"Titres collectés aujourd'hui :\n{lignes}\n\n"

@@ -75,9 +75,24 @@ function esc(s){return String(s == null ? "" : s).replace(/[&<>"']/g, function(c
 function lien(u){return /^https?:\/\//i.test(u || "") ? u : "#"}
 function quand(iso){
   var d = new Date(iso); if (isNaN(d)) return "";
-  var p = {}; new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"numeric", month:"short", hour:"2-digit", minute:"2-digit", hour12:false})
+  var p = {}; new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"numeric", month:"short", year:"numeric", hour:"2-digit", minute:"2-digit", hour12:false})
     .formatToParts(d).forEach(function(x){p[x.type] = x.value});
-  return p.day + " " + p.month + " · " + p.hour + " h " + p.minute;
+  var an = new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", year:"numeric"}).format(new Date());
+  return p.day + " " + p.month + (p.year !== an ? " " + p.year : "") + " · " + p.hour + " h " + p.minute;
+}
+function jourParts(d){
+  var p = {}; new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", day:"numeric", month:"long", year:"numeric"})
+    .formatToParts(d).forEach(function(x){p[x.type] = x.value});
+  return p;
+}
+function periode(arts){
+  var ds = arts.map(function(a){return new Date(a.date)}).filter(function(d){return !isNaN(d)}).sort(function(x, y){return x - y});
+  if (!ds.length) return "Aucune actualité à afficher";
+  var a = jourParts(ds[0]), b = jourParts(ds[ds.length - 1]), an = jourParts(new Date()).year;
+  var suf = function(p){return p.year !== an ? " " + p.year : ""};
+  if (a.day === b.day && a.month === b.month && a.year === b.year) return "Actus du " + a.day + " " + a.month + suf(a);
+  if (a.month === b.month && a.year === b.year) return "Actus du " + a.day + " au " + b.day + " " + b.month + suf(b);
+  return "Actus du " + a.day + " " + a.month + suf(a) + " au " + b.day + " " + b.month + suf(b);
 }
 function art(a){
   return '<a class="art" href="' + esc(lien(a.lien)) + '" target="_blank" rel="noopener"><b>' + esc(a.titre) + '</b><span>' +
@@ -87,6 +102,10 @@ function render(){
   var h = "", main = document.getElementById("contenu");
   document.documentElement.style.setProperty("--accent", "var(--" + (tab === "home" ? "home" : COULEUR[tab]) + ")");
   if (!DATA) { main.innerHTML = '<div class="msg">Impossible de charger la veille. Vérifie ta connexion puis rouvre l’application.</div>'; return; }
+  var liste = tab === "home"
+    ? [DATA.accueil && DATA.accueil.une].concat((DATA.accueil && DATA.accueil.autres) || []).filter(Boolean)
+    : [].concat.apply([], ((DATA.rubriques || {})[tab] || []).map(function(t){return t.actus || []}));
+  document.getElementById("meta").textContent = periode(liste);
   if (tab === "home") {
     var u = DATA.accueil && DATA.accueil.une;
     if (!u) h = '<div class="msg">Aucune information importante aujourd’hui.</div>';
@@ -119,8 +138,6 @@ function charger(){
     .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function(j){
       DATA = j;
-      var d = new Date(j.genere_le), jr = new Intl.DateTimeFormat("fr-FR", {timeZone:"Europe/Paris", weekday:"long", day:"numeric", month:"long", hour:"2-digit", minute:"2-digit", hour12:false}).format(d);
-      document.getElementById("meta").textContent = "Mise à jour " + jr.replace(":", " h ");
       render();
     })
     .catch(function(){ DATA = null; document.getElementById("meta").textContent = "Veille indisponible"; render(); });
