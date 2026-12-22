@@ -1,58 +1,49 @@
 {
-  "genere_le": "2026-12-21T07:54:20.337226+00:00",
+  "genere_le": "2026-12-22T07:42:48.687580+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Porsche concentre l'actualité avec la 911 GT3 Edition pour les 100 ans du Nürburgring, la 911 Challenge 2027 destinée à l'initiation à la compétition et une 911 de 830 ch produite à 30 exemplaires. Motor1 présente aussi la 911 comme la référence des sportives.",
-        "actus": [
-          {
-            "titre": "Porsche célèbre les 100 ans du Nürburgring avec la 911 GT3 Edition",
-            "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVUVPaUFCS1Jnd1E4V2J2MTRYWWZ0aDA5MFVSWWdfakQ0aUJiWjEwVjlnSHRBUm5xVUZGc1hZWkZIc3ZwcU8zMTJCWnYzNkpMVUE4aXhSaEFpSW5Hb1puWlF3Z3hjcy1hd1k2ek5GVUpCd3hwV3IzV0h6UWViTVlhZENCZW11YnYyMXdBOEhDYw?oc=5",
-            "date": "2026-12-20T13:04:40+00:00",
-            "importance": 4,
-            "pourquoi": "Nouvelle édition spéciale 911 GT3 lancée par Porsche pour les 100 ans du Nürburgring."
-          },
-          {
-            "titre": "Porsche 911 Challenge (2027) : le sport auto pour débuter",
-            "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2SjRmbDQ4OF9wWlJRb0hUV29ieWEzX3p6WVdvempFYzAxNUdpUzUtQlpPZ1ZJd2pXcE5renY4NC1VU3ZRVVJvZHNMZ1dTSU5DWlFta3FsTlVnQl9CSWZ3elNtMmZqZ3lURWc4TlFn?oc=5",
-            "date": "2026-12-20T12:29:33+00:00",
-            "importance": 3,
-            "pourquoi": "La 911 Challenge 2027 élargit l'offre sport auto de Porsche aux débutants."
-          },
-          {
-            "titre": "Cette Porsche 911 de 830 ch renaît sous la forme d'un monstre GT de 30 exemplaires",
-            "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QLTBrbVYtbjlfZTBHNXdzMmZ6dWF6WFNUcTdRRWo1OF9UbzNycUZjTFhjUWY5Q0FaaVZWaHBBUVhmdFhiNzluN1FyNnZPclAyRm5zNEdScDgyR0RkaVdmcmZTLWt2c0UxSGszZXd3?oc=5",
-            "date": "2026-12-20T08:43:19+00:00",
-            "importance": 2,
-            "pourquoi": "Une 911 de 830 ch en série limitée à 30 exemplaires illustre le marché des préparations GT haut de gamme."
-          },
-          {
-            "titre": "La Porsche 911 continue d’être la reine incontestée des sportives",
-            "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZNZWhXa1E4YXBHZ00yWjYteXRRTHY2TUpweUhPeEVrWGhjbnhzREtnQURJYi1XUXM0VDVVNC1pbGhjdTB3Q3dyU3lFVXA5NmtWYnN3MjVqVzFrWjVTTXlKeDVhUjc1ZEJiTXlNajFrcEpBWUhMdjVpOWZSMy1ocGdyaHZxV2JPem1WMGZIRDVhZw?oc=5",
-            "date": "2026-12-20T16:43:17+00:00",
-            "importance": 2,
-            "pourquoi": "Positionnement de la 911 comme référence des sportives, utile pour suivre l'image de la marque."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "Deux autres marques chinoises préparent de nouveaux SUV pour 2027, après BYD et MG, ce qui renforce la pression concurrentielle sur le marché européen.",
+        "resume": "Renault écarte Alexandre Malval de la direction du design et hausse le ton face à son fournisseur français de batteries, dont elle attend encore les livraisons. Côté concurrence, une tempête a détruit 320 hybrides rechargeables BYD et 4 150 autres modèles inquiètent, tandis que l'Alpine A390 divise à Dieppe.",
         "actus": [
           {
-            "titre": "Après BYD et MG, deux autres marques chinoises préparent de nouveaux SUV pour 2027",
+            "titre": "Renault : Alexandre Malval écarté de la direction du design",
+            "source": "Le Journal de l'Automobile",
+            "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVZRVmtnTzN5U1htSDNuaUNackxESllKVWxHZmNUNXdQdXJaamhROUg4M0dkaWhETFRLc21IMjdoNmZoZGd0V2M4Mk4yLTFLQ0ZvZ1BBS296N1JNVzE2aWxaT3pzbnhwQXZHV1o0Y09xME1Ya1B5czJ2TGtDaE5OR01adDBKWkFKbEUzYjJkZmFmakRZMXpWamdIZDM?oc=5",
+            "date": "2026-12-21T21:20:17+00:00",
+            "importance": 5,
+            "pourquoi": "Changement à la tête du design de Renault, signal stratégique majeur pour la marque."
+          },
+          {
+            "titre": "« J'attends mes batteries » : Renault hausse le ton face à son fournisseur français",
             "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObndyb2hvUWQtdkNlRnNJVmctVmRJemJYUWtuU0VmNzJVMzZ5Y2k3MnNwcmNnNlUtc0lkUGRaUjRYeEFObFFSU25UdHo2YzlWeDlmWnEtYlAtaURkY0g5R3I3d3BCZ3BqWEtiLURnOHh4dEJWdnNTTFdqb3c0emdSazVUQXZOZWVCUGRTd1pfWGNXMEVYOF9QTlA1WDZzV3Z2ZWpwbExPbGJaTUtHVnUwa1BZWVY4eEp5b1NadllBMm9jUHNSZlkw?oc=5",
-            "date": "2026-12-20T15:30:04+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFU5NXdXank1TWo1YlNnNUNodldkT19vSlpKSzJ2NzU1WnFIMGhjTjFDZjhhSnhYbmRpa0dXci1iWk9QRHZkZWJ3UElkLVI5R1EycV8yQWVzbzh1LUdlLTVxaGpMc2hTNEpnNFNmcHUyekFKZ1RjVHp4VUJLbTFlRU9WdzdUUzlHMThjdDlXVnRRYWVpV2dRUWJnZ3E0NHhVVHdQWjktNGVNQ3gzZU5fUkUyMUxsczkzOGpPMjUzamRUVU5RbXc?oc=5",
+            "date": "2026-12-21T16:30:47+00:00",
+            "importance": 4,
+            "pourquoi": "Renault met la pression sur son fournisseur français de batteries, avec un risque pour ses lancements."
+          },
+          {
+            "titre": "320 hybrides rechargeables BYD détruites par une tempête : pourquoi les 4 150 modèles restants inquiètent",
+            "source": "Caradisiac",
+            "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVhIMHJnSlhfMkFXRXBrRWZueFVoeEFWaWlOWUN0akxpRklRMmJHUFc0SFFuSzU1cEgtSE80VWZkdmpqUk1Yak5WaGlmdTA0dXc1dDVmc3dyMUM5VGczY0NQa0w5OVUyMTdXSHVHWjQ2R1VHZGIzNDlQLWdjLXJsSFY2LW5XWWJXd3VUN0VHMEswSHNRZzVhb3BxOEhzY3dYVnNYRHNCSDFwMjFCUUZtbTlDWU80QVZyYktMVDQ0dklldEl6YjQyUk9vRjMyUQ?oc=5",
+            "date": "2026-12-21T17:30:00+00:00",
             "importance": 3,
-            "pourquoi": "Signale l'arrivée de nouveaux SUV de marques chinoises en 2027, dans le sillage de BYD et MG, donc une concurrence accrue pour les constructeurs généralistes."
+            "pourquoi": "Des hybrides rechargeables BYD sont détruits par une tempête et 4 150 modèles restants suscitent des inquiétudes."
+          },
+          {
+            "titre": "Commentaires - A Dieppe, l’Alpine A390 fait la fierté du maire communiste et ses opposants le critiquent",
+            "source": "Caradisiac",
+            "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVlNGSm1rTU5ZWllQc0VyVFdpTDRQTmFTWlJEV2kzSjJjOXBSbDF6djVkSzA1dmNBZ3hOLTBEZU82YkctZDZiNEIxXzVjZnA2alBuMU0tV2R2anMxcWRmWm5wdEtPcmNiZjFYbDltQ0xKUlJsc1VBdXhLNUhCckZmTzZrWnZza3prSnhnNmZtWHpOMzl0OEJTR0Q2YXNaTjFvWnAtT2dZVkdDVEpkS0RzcnhpVTFBZVp0c3AtcDQzNTVNUFNaNUUxdWdkalZQQUF2NTZ1MGtB?oc=5",
+            "date": "2026-12-21T10:00:00+00:00",
+            "importance": 2,
+            "pourquoi": "L'Alpine A390, produite à Dieppe, suscite un débat politique local."
           }
         ]
       },
@@ -65,8 +56,17 @@
       {
         "id": "padel",
         "nom": "Padel",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Arturo Coello affirme qu'il ne se voit pas jouer encore de nombreuses années, une déclaration à suivre pour l'avenir du joueur sur le circuit Premier Padel.",
+        "actus": [
+          {
+            "titre": "Arturo Coello : « Je ne me vois pas jouer encore de nombreuses années »",
+            "source": "Padel Magazine",
+            "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNelhOWWFHVXV4ZV9oV0JzeWE1ZjQxQzUtMnBFVFZGODR4MThWVENyUm8xVkpKWDk2Ujh4UVpGRGdCU1UyeWEySUI4Yko4ME1EYXJNQ0tiS1p4MDhlS0EyTVp6WEtLX3lRSU1FMkRDcUlRQ2RTSnZXbmZUb1AtTUgxcWd6bURPX2dmWmRRYzNqb0JiNGlxcFE?oc=5",
+            "date": "2026-12-21T12:00:00+00:00",
+            "importance": 3,
+            "pourquoi": "Entretien daté d'hier dans lequel Arturo Coello, joueur suivi par la lectrice, évoque la durée de sa carrière."
+          }
+        ]
       },
       {
         "id": "wec",
@@ -79,8 +79,17 @@
       {
         "id": "credit",
         "nom": "Crédit",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "BNP Paribas cède Cetelem Portugal, sa filiale portugaise de crédit à la consommation, à CaixaBank. L'opération ne concerne pas directement le marché français.",
+        "actus": [
+          {
+            "titre": "CaixaBank va racheter Cetelem Portugal à BNP Paribas",
+            "source": "Boursorama",
+            "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMXM3LUdRaUkwdlFCQWJrdmh5THBKV1RBTnk5dEI1VUdzeUdqZWMzbFFTZ0FRVDhPMGs5TFJPQzdKLWE2WDVKdkp2d2pXeUE1cnQtU3NCQkp3WC1tQkx6aVQ2bmNkOHRxZGZyV0RwRlVUOVhKN1Z4aVNnVThLQkY1NV9ZLW5TMWEyNXRUV0x5Z3phQ1k4RVFQMWFrOU9HNnp2dmNHS2FENmYySlQ0NFFoSEk5Z25mV0hYSENEXzdmTUtvdmFYdDZvUnV30gHPAUFVX3lxTE04UnVpb3hTbURiNExVNU9NOElJbC1YcWV1cHBoX1VpN1BtcVhFU3ctYW9qanU2QW9hVFJyVGl0VWZaUnBNNlBWN2RBOXdkaGFseWdMbjBkakh4Mi05cDBoLWYtU1dsRWRrTlVNQXdLLTBzWkxKY1lWQmtBSFF6WU1qTmpnMWhENlZKeENsaC0zdTgtWnptRDBLNUI2WWlOdVIwZHIyNExKRXQ2SmtZdWJ1YWltVzQxQ3llTWZFdjk3VXk0elhSWmdOVGtLMGFkUQ?oc=5",
+            "date": "2026-12-21T10:15:00+00:00",
+            "importance": 2,
+            "pourquoi": "Cession d'une filiale étrangère de Cetelem, un acteur suivi du crédit à la consommation, qui touche le périmètre international du groupe BNP Paribas."
+          }
+        ]
       },
       {
         "id": "neobanques",
@@ -98,54 +107,64 @@
   },
   "accueil": {
     "une": {
-      "titre": "Porsche célèbre les 100 ans du Nürburgring avec la 911 GT3 Edition",
-      "source": "Motor1.com France",
-      "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVUVPaUFCS1Jnd1E4V2J2MTRYWWZ0aDA5MFVSWWdfakQ0aUJiWjEwVjlnSHRBUm5xVUZGc1hZWkZIc3ZwcU8zMTJCWnYzNkpMVUE4aXhSaEFpSW5Hb1puWlF3Z3hjcy1hd1k2ek5GVUpCd3hwV3IzV0h6UWViTVlhZENCZW11YnYyMXdBOEhDYw?oc=5",
-      "date": "2026-12-20T13:04:40+00:00",
-      "importance": 4,
-      "pourquoi": "Nouvelle édition spéciale 911 GT3 lancée par Porsche pour les 100 ans du Nürburgring.",
-      "sujet": "Automobile premium",
+      "titre": "Renault : Alexandre Malval écarté de la direction du design",
+      "source": "Le Journal de l'Automobile",
+      "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMVZRVmtnTzN5U1htSDNuaUNackxESllKVWxHZmNUNXdQdXJaamhROUg4M0dkaWhETFRLc21IMjdoNmZoZGd0V2M4Mk4yLTFLQ0ZvZ1BBS296N1JNVzE2aWxaT3pzbnhwQXZHV1o0Y09xME1Ya1B5czJ2TGtDaE5OR01adDBKWkFKbEUzYjJkZmFmakRZMXpWamdIZDM?oc=5",
+      "date": "2026-12-21T21:20:17+00:00",
+      "importance": 5,
+      "pourquoi": "Changement à la tête du design de Renault, signal stratégique majeur pour la marque.",
+      "sujet": "Automobile (autres segments)",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "Après BYD et MG, deux autres marques chinoises préparent de nouveaux SUV pour 2027",
-        "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObndyb2hvUWQtdkNlRnNJVmctVmRJemJYUWtuU0VmNzJVMzZ5Y2k3MnNwcmNnNlUtc0lkUGRaUjRYeEFObFFSU25UdHo2YzlWeDlmWnEtYlAtaURkY0g5R3I3d3BCZ3BqWEtiLURnOHh4dEJWdnNTTFdqb3c0emdSazVUQXZOZWVCUGRTd1pfWGNXMEVYOF9QTlA1WDZzV3Z2ZWpwbExPbGJaTUtHVnUwa1BZWVY4eEp5b1NadllBMm9jUHNSZlkw?oc=5",
-        "date": "2026-12-20T15:30:04+00:00",
+        "titre": "Arturo Coello : « Je ne me vois pas jouer encore de nombreuses années »",
+        "source": "Padel Magazine",
+        "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNelhOWWFHVXV4ZV9oV0JzeWE1ZjQxQzUtMnBFVFZGODR4MThWVENyUm8xVkpKWDk2Ujh4UVpGRGdCU1UyeWEySUI4Yko4ME1EYXJNQ0tiS1p4MDhlS0EyTVp6WEtLX3lRSU1FMkRDcUlRQ2RTSnZXbmZUb1AtTUgxcWd6bURPX2dmWmRRYzNqb0JiNGlxcFE?oc=5",
+        "date": "2026-12-21T12:00:00+00:00",
         "importance": 3,
-        "pourquoi": "Signale l'arrivée de nouveaux SUV de marques chinoises en 2027, dans le sillage de BYD et MG, donc une concurrence accrue pour les constructeurs généralistes.",
+        "pourquoi": "Entretien daté d'hier dans lequel Arturo Coello, joueur suivi par la lectrice, évoque la durée de sa carrière.",
+        "sujet": "Padel",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "CaixaBank va racheter Cetelem Portugal à BNP Paribas",
+        "source": "Boursorama",
+        "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMXM3LUdRaUkwdlFCQWJrdmh5THBKV1RBTnk5dEI1VUdzeUdqZWMzbFFTZ0FRVDhPMGs5TFJPQzdKLWE2WDVKdkp2d2pXeUE1cnQtU3NCQkp3WC1tQkx6aVQ2bmNkOHRxZGZyV0RwRlVUOVhKN1Z4aVNnVThLQkY1NV9ZLW5TMWEyNXRUV0x5Z3phQ1k4RVFQMWFrOU9HNnp2dmNHS2FENmYySlQ0NFFoSEk5Z25mV0hYSENEXzdmTUtvdmFYdDZvUnV30gHPAUFVX3lxTE04UnVpb3hTbURiNExVNU9NOElJbC1YcWV1cHBoX1VpN1BtcVhFU3ctYW9qanU2QW9hVFJyVGl0VWZaUnBNNlBWN2RBOXdkaGFseWdMbjBkakh4Mi05cDBoLWYtU1dsRWRrTlVNQXdLLTBzWkxKY1lWQmtBSFF6WU1qTmpnMWhENlZKeENsaC0zdTgtWnptRDBLNUI2WWlOdVIwZHIyNExKRXQ2SmtZdWJ1YWltVzQxQ3llTWZFdjk3VXk0elhSWmdOVGtLMGFkUQ?oc=5",
+        "date": "2026-12-21T10:15:00+00:00",
+        "importance": 2,
+        "pourquoi": "Cession d'une filiale étrangère de Cetelem, un acteur suivi du crédit à la consommation, qui touche le périmètre international du groupe BNP Paribas.",
+        "sujet": "Crédit",
+        "rubrique": "finance"
+      },
+      {
+        "titre": "« J'attends mes batteries » : Renault hausse le ton face à son fournisseur français",
+        "source": "Auto Plus",
+        "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFU5NXdXank1TWo1YlNnNUNodldkT19vSlpKSzJ2NzU1WnFIMGhjTjFDZjhhSnhYbmRpa0dXci1iWk9QRHZkZWJ3UElkLVI5R1EycV8yQWVzbzh1LUdlLTVxaGpMc2hTNEpnNFNmcHUyekFKZ1RjVHp4VUJLbTFlRU9WdzdUUzlHMThjdDlXVnRRYWVpV2dRUWJnZ3E0NHhVVHdQWjktNGVNQ3gzZU5fUkUyMUxsczkzOGpPMjUzamRUVU5RbXc?oc=5",
+        "date": "2026-12-21T16:30:47+00:00",
+        "importance": 4,
+        "pourquoi": "Renault met la pression sur son fournisseur français de batteries, avec un risque pour ses lancements.",
         "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Porsche 911 Challenge (2027) : le sport auto pour débuter",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2SjRmbDQ4OF9wWlJRb0hUV29ieWEzX3p6WVdvempFYzAxNUdpUzUtQlpPZ1ZJd2pXcE5renY4NC1VU3ZRVVJvZHNMZ1dTSU5DWlFta3FsTlVnQl9CSWZ3elNtMmZqZ3lURWc4TlFn?oc=5",
-        "date": "2026-12-20T12:29:33+00:00",
+        "titre": "320 hybrides rechargeables BYD détruites par une tempête : pourquoi les 4 150 modèles restants inquiètent",
+        "source": "Caradisiac",
+        "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVhIMHJnSlhfMkFXRXBrRWZueFVoeEFWaWlOWUN0akxpRklRMmJHUFc0SFFuSzU1cEgtSE80VWZkdmpqUk1Yak5WaGlmdTA0dXc1dDVmc3dyMUM5VGczY0NQa0w5OVUyMTdXSHVHWjQ2R1VHZGIzNDlQLWdjLXJsSFY2LW5XWWJXd3VUN0VHMEswSHNRZzVhb3BxOEhzY3dYVnNYRHNCSDFwMjFCUUZtbTlDWU80QVZyYktMVDQ0dklldEl6YjQyUk9vRjMyUQ?oc=5",
+        "date": "2026-12-21T17:30:00+00:00",
         "importance": 3,
-        "pourquoi": "La 911 Challenge 2027 élargit l'offre sport auto de Porsche aux débutants.",
-        "sujet": "Automobile premium",
+        "pourquoi": "Des hybrides rechargeables BYD sont détruits par une tempête et 4 150 modèles restants suscitent des inquiétudes.",
+        "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "La Porsche 911 continue d’être la reine incontestée des sportives",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZNZWhXa1E4YXBHZ00yWjYteXRRTHY2TUpweUhPeEVrWGhjbnhzREtnQURJYi1XUXM0VDVVNC1pbGhjdTB3Q3dyU3lFVXA5NmtWYnN3MjVqVzFrWjVTTXlKeDVhUjc1ZEJiTXlNajFrcEpBWUhMdjVpOWZSMy1ocGdyaHZxV2JPem1WMGZIRDVhZw?oc=5",
-        "date": "2026-12-20T16:43:17+00:00",
+        "titre": "Commentaires - A Dieppe, l’Alpine A390 fait la fierté du maire communiste et ses opposants le critiquent",
+        "source": "Caradisiac",
+        "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVlNGSm1rTU5ZWllQc0VyVFdpTDRQTmFTWlJEV2kzSjJjOXBSbDF6djVkSzA1dmNBZ3hOLTBEZU82YkctZDZiNEIxXzVjZnA2alBuMU0tV2R2anMxcWRmWm5wdEtPcmNiZjFYbDltQ0xKUlJsc1VBdXhLNUhCckZmTzZrWnZza3prSnhnNmZtWHpOMzl0OEJTR0Q2YXNaTjFvWnAtT2dZVkdDVEpkS0RzcnhpVTFBZVp0c3AtcDQzNTVNUFNaNUUxdWdkalZQQUF2NTZ1MGtB?oc=5",
+        "date": "2026-12-21T10:00:00+00:00",
         "importance": 2,
-        "pourquoi": "Positionnement de la 911 comme référence des sportives, utile pour suivre l'image de la marque.",
-        "sujet": "Automobile premium",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Cette Porsche 911 de 830 ch renaît sous la forme d'un monstre GT de 30 exemplaires",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QLTBrbVYtbjlfZTBHNXdzMmZ6dWF6WFNUcTdRRWo1OF9UbzNycUZjTFhjUWY5Q0FaaVZWaHBBUVhmdFhiNzluN1FyNnZPclAyRm5zNEdScDgyR0RkaVdmcmZTLWt2c0UxSGszZXd3?oc=5",
-        "date": "2026-12-20T08:43:19+00:00",
-        "importance": 2,
-        "pourquoi": "Une 911 de 830 ch en série limitée à 30 exemplaires illustre le marché des préparations GT haut de gamme.",
-        "sujet": "Automobile premium",
+        "pourquoi": "L'Alpine A390, produite à Dieppe, suscite un débat politique local.",
+        "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       }
     ]
