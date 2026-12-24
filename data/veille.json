@@ -1,82 +1,82 @@
 {
-  "genere_le": "2026-12-23T07:42:39.331308+00:00",
+  "genere_le": "2026-12-24T07:43:17.580987+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Porsche dévoile une image de son futur cabriolet électrique, appelé « 718 GTS ». Une Geely en approche vise la Porsche 911 sur son segment, et la Taycan dotée du système E-Shift fait l'objet d'un essai.",
+        "resume": "Porsche s'allie à Xpeng pour éviter les amendes CO2 de l'UE, et son PDG américain défend la boîte manuelle comme « le choix des passionnés ». Une Ferrari Luce a été vendue 40 millions de dollars aux enchères, et la Porsche la plus légère jamais construite embarque une pièce en titane.",
         "actus": [
           {
-            "titre": "Porsche dévoile une image riche en informations sur son nouveau cabriolet électrique, appelé « 718 GTS »",
-            "source": "Caradisiac",
-            "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdGJQMnVsTnlFUkc4TzFZS3RGOEJNejdiQXd3UXNCUUVPTXRjN0NLLXlBTEVuNVV2U2w4QmFhTEtBR3FtR1ZLTmdxcHBaa3pFS2pmZnJiUnRnOWtfQ3pzSldLRTVsUEJYUW9ROXZjcUtjcjNHQWtYcjkxQ0U4dmVBQzVGa1Rock5HYkhLQXJpLUFfWWxWQmU5RVFRUHk2bmFjZWVHUUJ5V0NuS01UMXh2Q1dSdnN4TGxBdFBOZHl1anZBSmV3c2pFTUdSeWxNWUhsS2Nj?oc=5",
-            "date": "2026-12-22T11:30:00+00:00",
+            "titre": "Porsche s’allie à Xpeng pour éviter les amendes CO2 de l’UE",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcGlId3FGWGhfMjhsRTdvcE01Z21FNkNmVUdtM1pNeW9YRC1nQWlOZURuemM0VHoyVWhXS196N1BxRUtqZTRZZmJ0dUstMnJOblhXV05CYWhOUXRtQ1dvcUN6Y2U1VWMyVmxkajNtekc?oc=5",
+            "date": "2026-12-23T10:17:34+00:00",
             "importance": 5,
-            "pourquoi": "Porsche dévoile une image de son nouveau cabriolet électrique « 718 GTS », un lancement clé pour sa gamme sportive électrique."
+            "pourquoi": "Alliance stratégique de Porsche avec Xpeng pour contourner les amendes CO2 européennes."
           },
           {
-            "titre": "Ce n'est pas une Porsche 911, mais cette Geely en approche pourrait faire mal",
-            "source": "Caradisiac",
-            "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFRCZ0kwcmRLdUtIMnJmek5mb21NVHVaVjUxaVZIeFNFQzA2ZmZETGtwQnN0SDZtTlBaM0o0NGs1TEN6YUpFc1ZKZ3dlVjNCNHVNX0FRNWh2bDN4OE1yUHg0S1JRYlMtWm9rZWJLV055RkM4LUpWOUV0LWViekJMYk9RM3JicXIyS0lSMlFUcnc5NE5EOERTY1dlZDZ4ZlhEVHJZQk9zT29mX3NpaFFyXzBra3lQZVNGVzNwaWw1S2pPdw?oc=5",
-            "date": "2026-12-22T16:30:00+00:00",
+            "titre": "« C'est le choix des passionnés » : le PDG américain de Porsche sur la boîte manuelle et l'avenir",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUnBFYTROTlVoVm1KR3RvNFNYdW85dkF0MW9hQWNkaXBFN2lFZUF2U0xYREVlX0hhOFhOXzRwM1FGdnlLeDROUWRjOGFjSzZzWWNTRHRtLTFnbGRJbHFJVXl2dHpzTDg5a0luVHgyYTNGSmpmYjMteHRlNS1zMmJmSkt4QkdNdzJhQVpGMm15SDkwMFRPWm5j?oc=5",
+            "date": "2026-12-23T14:37:55+00:00",
             "importance": 3,
-            "pourquoi": "Une Geely se positionne face à la Porsche 911, ce qui montre la montée de la concurrence sur le segment des sportives."
+            "pourquoi": "Le PDG américain de Porsche précise la position de la marque sur la boîte manuelle et l'avenir."
           },
           {
-            "titre": "Avec son système E-Shift, la Porsche Taycan donne t-elle des frissons ?",
+            "titre": "Une Ferrari Luce vendue 40 millions de dollars aux enchères",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVU3aEtGQjBrNU9GSGpVSmoxX2tJNzJQWEZZSFhCam9NdkVKQmZ4OE1BVU1MRG9hMFJ3SVZBOVJrNG9zTEdTMTNvOWFBeVF2dVhWYzBtbWJBSjFvZ1lKMUlGcWEwcUZ0SWc1cHVPamdkMWZrMDRxWUtKRk8ydU1oV0pLb25SMWRENk15M0pCUEs?oc=5",
+            "date": "2026-12-23T08:25:55+00:00",
+            "importance": 3,
+            "pourquoi": "Une Ferrari Luce à 40 millions de dollars aux enchères : signal fort sur la valeur des modèles Ferrari."
+          },
+          {
+            "titre": "Une \"boule de Noël\" en titane: le secret le plus fou de la Porsche la plus légère jamais construite",
             "source": "Caradisiac",
-            "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3MwbFRBVnowOTdlZ0phektCMlJMNWxPVDNvaVFHOFd6WE15SDJrMlQzYTQyUjgzNDlQM1k1eVZuRVFDLUgtUng3R0pJaGJ4QXdjQW1oMGdwX3N5WFBtT2s0b2x5UFgzVXhWMTZ6bWdoNndqVnYtUDhyVE9oVDh0blZ1Ylo?oc=5",
-            "date": "2026-12-22T16:00:00+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHdmZkI1RWhjVTdZOWhJRks2NEF3TjlOQ0RMd2pMRzBOWDdSTVRKQXdubFpxUm4yU1NXd0VmVWtYQ2VJdlBDbzB0VDVaUWNueDZnVW4zby1GVDBuTzV5ekVFaHN1bUhDN2hrWlNickVDcGZaM1pqTmhaMXNhN3Vya2FVZDRzazhxdERQLVpmSVctVVVVN0F2RGpxMy14b0YzOWVDamRoSlVISWJhbGc?oc=5",
+            "date": "2026-12-24T07:00:00+00:00",
             "importance": 2,
-            "pourquoi": "Essai de la Porsche Taycan équipée du système E-Shift, utile pour suivre l'offre électrique de la marque."
+            "pourquoi": "Détail technique en titane sur la Porsche la plus légère jamais construite."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "Le marché automobile européen progresse (+7,3) alors que Renault, Stellantis et Volkswagen sont en repli. Renault doit aussi rappeler deux fois le Master le même jour et fait face à une situation délicate en Turquie, tandis que Cupra prépare le Raval Delta, un petit SUV électrique premium et sportif.",
+        "resume": "BYD prépare en Europe l'arrivée d'un nouveau modèle face aux Peugeot E-308 et Renault Megane E-Tech, tandis que l'après-vente des marques chinoises (BYD, Geely, Chery) fait l'objet d'un examen. Côté Renault, le futur Espace pourrait partager davantage avec le Trafic qu'avec l'Austral.",
         "actus": [
           {
-            "titre": "Renault, Stellantis et Volkswagen en repli dans un marché automobile européen en hausse de 7,3",
-            "source": "L'argus",
-            "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcXZLQ1g2eXlKTVdKZW44elhFQjJobmhwSUdwZU1mX1VTOUlKeFZHRlEzZmd6WHhiMDZqX0tMd081czdCbFFObjVVTmhFeU9WTjVnUVNzamF4b1pkdFg5OWlQaDQ3TDF2UkdubW5tOGhybjY0R0lybWdLZjQ2dGhvb0E3QUhHZFFtbXZ4VTlMaGQ5OVo2OGtqeEtPenMyeDVzWVA5bG1UNFRyUU5fQkVSMzJiVG41ZjZFVVJVOWpCXzFUckZqZHg2c01qbVJ2NXZKazg1Ni10YUFwdEZzb2ZicUlMQ2kzbHprbGc?oc=5",
-            "date": "2026-12-22T14:45:00+00:00",
+            "titre": "BYD prépare l'arrivée en Europe d'une nouvelle concurrente des Peugeot E-308 et Renault Megane E-Tech",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVUhHeklTdmlPZ2RJUUpJMEVvNTNGMEU0aWFUaUZZeDhXcU5YZ2hpeTFQM1dNR19qRVlBcXJYNWU0NnFleWRURjl2TGxjNFpVeC1xNVVvNUZFems2d1VsaGpVT0YtTkpTM05aS3p4cWRYMVZ6akp4ZzJiNU5YMk5pMGV0MFpsbFlHMkdoZkNHeDZYU3F0SGR1akhWSjJxZ09DcU9BcWt4eVFaTjFkTDdzTmRJRUx6dnhBS1ZBem01Ny1MRXpfbzExOFFKc2xOXzNKOERKXzJJLWlLTVdKVVpjMHdrajE?oc=5",
+            "date": "2026-12-23T16:30:05+00:00",
             "importance": 5,
-            "pourquoi": "Photographie du marché européen en hausse, avec un repli de Renault, Stellantis et Volkswagen."
+            "pourquoi": "BYD vise directement les compactes électriques européennes, dont la Renault Megane E-Tech, avec un nouveau modèle."
           },
           {
-            "titre": "Renault pourrait-il être pris à son propre piège en Turquie ?",
+            "titre": "Le futur Renault Espace pourrait avoir bien plus en commun avec le Trafic qu'avec l'Austral",
             "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa0ZtaFg3S1ZWLThMM3RZVXByYlpWbkRfQWhMVkdJMThlSDBtUVZHakt2SkNVSl9YQjc3Qm85clVOUTRWUDR3ZTk2OEFDVVJHNUl6V2JMR0ZYblhiY084ejlNTUUwYkVpYnlwazllOWh2cDA0NTNnUTBpdzFRLXlUbXlOa1prQkw1OXRxSnNUZnp3VUVfVkd4d2JmN2RCUXdaZGtkQUY2SHVaUQ?oc=5",
-            "date": "2026-12-22T09:19:37+00:00",
-            "importance": 3,
-            "pourquoi": "Enjeu stratégique pour Renault sur le marché turc."
+            "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTdaeUtGZnRQUUJ1clRUNldTNWE0M3hxVzBfTDQtQjFkWnh1bXVYR3EwaDlDanVLeXVZaUxqTU9xY051c0RVaGJXVXZTTHdoaG4zZlVnMUw0RlYxNW5LNHpoeEIzY2hhYWlwbjFDR09ZdElUb0NucC02ZHQyQ2tMemlCc2x0QQ?oc=5",
+            "date": "2026-12-23T13:30:30+00:00",
+            "importance": 4,
+            "pourquoi": "La base technique supposée du futur Renault Espace éclaire la stratégie produit de la marque."
           },
           {
-            "titre": "Roue qui se détache, direction qui lâche, le Renault Master rappelé deux fois le même jour",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd293X0tkNXpUTnZKaFFtWHZlLTdQSzRROWpVUzVsN0FkRmJVOWRfX0xpUFRwZWdhZHhPS0JPRXNITFBwRlRyREZlbUd0bVZZUGlLQ1IxWXllRGwyeUhtcll4MEFjbF9RZGdoSDBaMFJLOVI1RjEycVFXWVp3cnU5SXl2RWFPbkpMaUdLZ2ZqdWhya2JwZHUybngtUThYQXFuQTlGYzEwM25HR0RhTEg5dFBUZDZNTDA0dzJ4MVlzQkZzY1c4c1ZZV1FzQmxlWEFjZEt6UVNfZlFDRXRaOVZ5VWVJNA?oc=5",
-            "date": "2026-12-22T18:30:25+00:00",
-            "importance": 3,
-            "pourquoi": "Double rappel du Renault Master pour des défauts de roue et de direction."
-          },
-          {
-            "titre": "Photo 2 - Scoop Cupra Raval Delta (2027). Le petit SUV électrique premium et sportif se précise",
+            "titre": "BYD, Geely, Chery… les marques chinoises au révélateur de l’après-vente",
             "source": "L'argus",
-            "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbEY4c3VQXy1VTy1aZGF5RlJ1c3lBZVZVbVpNNTVpcENva3paTjFBVnZnTGZPU3FUeDh0Z3djRk1vUVFxdXBVN2pQenlGM3lYcC13eVh0a09ma3k1RzBjSVVZVUZqS0FlbEJwWWhJNVd6X1cyTG5FU29UNVNyM25UcGdXWHpPamFGUTBTUkpyOUlnN3dEWDBDS3kzV21BLXZkQjRBZkxXeFQ1d2dfNDViU0hYRjg4VXNYamx4Qm9TcmJCU3dscHZCN3loa0lCampJNkVQSEZURzZuaDlPZ1Izb1pMUTZLSlVhMUZF?oc=5",
-            "date": "2026-12-22T16:08:00+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGlDbmNQVVFwWFBZX3RJSnh0OC00ckVEMGpJd0poQmVaQ1V4aVJpN1RDUXJyVXJLOWJzcXprTjEwdVQtaW1LUDZNZGNlcFMtUmZOcFVFaXhrVzdxb1lhZlgteTlXZTQ4bHJDMTFHOE9SVXMwRVVSc09jWGttLVVzUy1GODVPWmpXWVIxb3ZENF92c3lSVU1WaHNZUVU1OHU1OUFnWXZWWnpBcy0yMWY4WDAyZ3JrM0dWWTJMV3NHbTI5MWtYZWZEbA?oc=5",
+            "date": "2026-12-23T14:03:00+00:00",
             "importance": 3,
-            "pourquoi": "Nouveau SUV électrique premium Cupra Raval Delta (2027) dont les contours se précisent."
+            "pourquoi": "L'après-vente est un point clé pour la crédibilité des marques chinoises en Europe."
           },
           {
-            "titre": "Renault dévoile les détails cachés par ses designers dans les Twingo, Renault 5, Renault 4 et Rafale",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDUwUkpiRXFLMHpGVnNpQW1SSDBZR2pNNlRybndmaEFGMjF3Y2lBR2kwaTJuVmhVblhJZHg5c3RMSEpGQ19od3Z0aGdKMUtOb2VqUmhFQW44M2R3N09xVW92eGVubTRvTm9ucWhWZGhBTGpmVW9HTldnb2U3RGpTS3V3dmFsVTk0ekp3X3MtRlYwM0k1N29XbFJhbw?oc=5",
-            "date": "2026-12-23T07:00:12+00:00",
-            "importance": 2,
-            "pourquoi": "Détails de design dans les Twingo, Renault 5, Renault 4 et Rafale, utiles pour suivre la gamme Renault."
+            "titre": "Renault. Les nouveaux modèles regorgent de détails cachés",
+            "source": "L'argus",
+            "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFdlSENBdmt3d2JCOWttOWVleFFNM05EWXNqS2RuQXF0bjM0UV9kalBCaWs4SE1RZzFwc1hKUkRfNFZvRi1zYXpXQlhWQmlPcUJwRkZrcVNSNlFLd2Z6Nm80WDZvNWdRZDJ2czdCMkd5M3A2OTl0Yll2MlBqM2hLenpJT1VWVDRiaDh6RkZkaXhtamVZc0pRTlRieGFOV1lYNFhldFRxb3gxMzdRZVJjLWE3aw?oc=5",
+            "date": "2026-12-23T12:47:00+00:00",
+            "importance": 1,
+            "pourquoi": "Détails de conception des nouveaux modèles Renault, intérêt secondaire."
           }
         ]
       },
@@ -89,14 +89,32 @@
       {
         "id": "padel",
         "nom": "Padel",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Padel Magazine retrace le parcours d'Arturo Coello, devenu numéro un mondial, des débuts avec Alberto Rea jusqu'à son association avec Agustín Tapia.",
+        "actus": [
+          {
+            "titre": "D’Alberto Rea à Agustín Tapia : avec qui Arturo Coello s’est construit pour devenir numéro un mondial",
+            "source": "Padel Magazine",
+            "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2ozYnlXZzFvQWJmU1lyZkJ5eVE0RlRmOHhDUEJIa25FajYyQnFmcFc5cGhEWkVGUGd0ZGYyM0djaUl0eHBKWVdfV2F6TU1qMXNlNkU2dXo2Z2huS0dZdG0zRUJhQzd4dUNaV3hJOUc5UDNHOGF6ZTNPOTB3SmQ0cXVtQl85ZlY3S2hUOWdDZUhOdll4R0I1ckhKYzZGQXBTdEJvbXlpSmxHckd6UmJkZFZ4Umt3dW5kWG1zTkRZYlA?oc=5",
+            "date": "2026-12-23T10:07:00+00:00",
+            "importance": 2,
+            "pourquoi": "Portrait d'Arturo Coello, numéro un mondial, et des partenaires qui ont marqué sa progression."
+          }
+        ]
       },
       {
         "id": "wec",
         "nom": "Endurance (WEC)",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Mathys Jaubert tire les enseignements de sa première saison en Hypercar chez Genesis.",
+        "actus": [
+          {
+            "titre": "Mathys Jaubert, une première saison en Hypercar riche en enseignements chez Genesis",
+            "source": "Endurance Info",
+            "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzBvX1VyNk1SQ25uT0NobzBwWVY1YVZMQTBIMzhRbjZ4QThkUHB1ZzZ0T2xVRU1VOWg2ZU9rbHI0X04zdDZQbFlOVmhZb1NJS3VRaGprRVptSUtmN3FYNE80T2hWZzZic1VleFZWRk1VdmFab01MOWlTaHlOV3Vnb2llQXd1U2l1Ry1EZWVmWU92STF4VEo0MDgzdk43QTVUODNXNDhTZTl6aHg2RDlnLVVDOXlGQWI1ZURZSi1LNFNvTU0?oc=5",
+            "date": "2026-12-23T12:00:00+00:00",
+            "importance": 2,
+            "pourquoi": "Bilan d'un pilote de Genesis après une première saison en Hypercar, utile pour suivre ce constructeur en WEC."
+          }
+        ]
       }
     ],
     "finance": [
@@ -115,70 +133,79 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Serge Papin, ministre du Pouvoir d'achat, annonce une augmentation du prix des courses et en précise l'ampleur.",
+        "actus": [
+          {
+            "titre": "«Il y aura une augmentation» : Serge Papin, ministre du Pouvoir d'achat, dit de combien vos courses vont grimper",
+            "source": "Capital.fr",
+            "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS19QMWkxUU15UlU1d2JXXzFtTnpoVVQ1S2wxV3hkVDNGTkFVbGpMUG9lR1pCbWJWT0E1YkdPaDIybC1lQ2oyTXVrY3JQWnFiM1lsTVJDaUR4Q21CMzRxQkY2RzZFOTdWdEpmd0hwTVc3bVJ0WUduOWxvYUJXcVVCOEVWaVdoRUVZeWgtcXctNzhjSmowRDUzYWNLWEZMaU10Wm4wLTR4YlhWd0t0aWNpdnhiXzhJWndROU5CWEJEVmJCSFl2WExoaThEVUtkNGxHdXV2VmppaUU2VDQ?oc=5",
+            "date": "2026-12-23T20:04:06+00:00",
+            "importance": 3,
+            "pourquoi": "Le ministre du Pouvoir d'achat annonce une hausse des prix alimentaires, ce qui touche directement le budget courses des ménages."
+          }
+        ]
       }
     ]
   },
   "accueil": {
     "une": {
-      "titre": "Renault, Stellantis et Volkswagen en repli dans un marché automobile européen en hausse de 7,3",
-      "source": "L'argus",
-      "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcXZLQ1g2eXlKTVdKZW44elhFQjJobmhwSUdwZU1mX1VTOUlKeFZHRlEzZmd6WHhiMDZqX0tMd081czdCbFFObjVVTmhFeU9WTjVnUVNzamF4b1pkdFg5OWlQaDQ3TDF2UkdubW5tOGhybjY0R0lybWdLZjQ2dGhvb0E3QUhHZFFtbXZ4VTlMaGQ5OVo2OGtqeEtPenMyeDVzWVA5bG1UNFRyUU5fQkVSMzJiVG41ZjZFVVJVOWpCXzFUckZqZHg2c01qbVJ2NXZKazg1Ni10YUFwdEZzb2ZicUlMQ2kzbHprbGc?oc=5",
-      "date": "2026-12-22T14:45:00+00:00",
+      "titre": "BYD prépare l'arrivée en Europe d'une nouvelle concurrente des Peugeot E-308 et Renault Megane E-Tech",
+      "source": "Auto Plus",
+      "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVUhHeklTdmlPZ2RJUUpJMEVvNTNGMEU0aWFUaUZZeDhXcU5YZ2hpeTFQM1dNR19qRVlBcXJYNWU0NnFleWRURjl2TGxjNFpVeC1xNVVvNUZFems2d1VsaGpVT0YtTkpTM05aS3p4cWRYMVZ6akp4ZzJiNU5YMk5pMGV0MFpsbFlHMkdoZkNHeDZYU3F0SGR1akhWSjJxZ09DcU9BcWt4eVFaTjFkTDdzTmRJRUx6dnhBS1ZBem01Ny1MRXpfbzExOFFKc2xOXzNKOERKXzJJLWlLTVdKVVpjMHdrajE?oc=5",
+      "date": "2026-12-23T16:30:05+00:00",
       "importance": 5,
-      "pourquoi": "Photographie du marché européen en hausse, avec un repli de Renault, Stellantis et Volkswagen.",
+      "pourquoi": "BYD vise directement les compactes électriques européennes, dont la Renault Megane E-Tech, avec un nouveau modèle.",
       "sujet": "Automobile (autres segments)",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "Porsche dévoile une image riche en informations sur son nouveau cabriolet électrique, appelé « 718 GTS »",
-        "source": "Caradisiac",
-        "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdGJQMnVsTnlFUkc4TzFZS3RGOEJNejdiQXd3UXNCUUVPTXRjN0NLLXlBTEVuNVV2U2w4QmFhTEtBR3FtR1ZLTmdxcHBaa3pFS2pmZnJiUnRnOWtfQ3pzSldLRTVsUEJYUW9ROXZjcUtjcjNHQWtYcjkxQ0U4dmVBQzVGa1Rock5HYkhLQXJpLUFfWWxWQmU5RVFRUHk2bmFjZWVHUUJ5V0NuS01UMXh2Q1dSdnN4TGxBdFBOZHl1anZBSmV3c2pFTUdSeWxNWUhsS2Nj?oc=5",
-        "date": "2026-12-22T11:30:00+00:00",
+        "titre": "Porsche s’allie à Xpeng pour éviter les amendes CO2 de l’UE",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcGlId3FGWGhfMjhsRTdvcE01Z21FNkNmVUdtM1pNeW9YRC1nQWlOZURuemM0VHoyVWhXS196N1BxRUtqZTRZZmJ0dUstMnJOblhXV05CYWhOUXRtQ1dvcUN6Y2U1VWMyVmxkajNtekc?oc=5",
+        "date": "2026-12-23T10:17:34+00:00",
         "importance": 5,
-        "pourquoi": "Porsche dévoile une image de son nouveau cabriolet électrique « 718 GTS », un lancement clé pour sa gamme sportive électrique.",
+        "pourquoi": "Alliance stratégique de Porsche avec Xpeng pour contourner les amendes CO2 européennes.",
         "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Roue qui se détache, direction qui lâche, le Renault Master rappelé deux fois le même jour",
+        "titre": "«Il y aura une augmentation» : Serge Papin, ministre du Pouvoir d'achat, dit de combien vos courses vont grimper",
+        "source": "Capital.fr",
+        "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS19QMWkxUU15UlU1d2JXXzFtTnpoVVQ1S2wxV3hkVDNGTkFVbGpMUG9lR1pCbWJWT0E1YkdPaDIybC1lQ2oyTXVrY3JQWnFiM1lsTVJDaUR4Q21CMzRxQkY2RzZFOTdWdEpmd0hwTVc3bVJ0WUduOWxvYUJXcVVCOEVWaVdoRUVZeWgtcXctNzhjSmowRDUzYWNLWEZMaU10Wm4wLTR4YlhWd0t0aWNpdnhiXzhJWndROU5CWEJEVmJCSFl2WExoaThEVUtkNGxHdXV2VmppaUU2VDQ?oc=5",
+        "date": "2026-12-23T20:04:06+00:00",
+        "importance": 3,
+        "pourquoi": "Le ministre du Pouvoir d'achat annonce une hausse des prix alimentaires, ce qui touche directement le budget courses des ménages.",
+        "sujet": "Pouvoir d'achat des Français",
+        "rubrique": "finance"
+      },
+      {
+        "titre": "Mathys Jaubert, une première saison en Hypercar riche en enseignements chez Genesis",
+        "source": "Endurance Info",
+        "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzBvX1VyNk1SQ25uT0NobzBwWVY1YVZMQTBIMzhRbjZ4QThkUHB1ZzZ0T2xVRU1VOWg2ZU9rbHI0X04zdDZQbFlOVmhZb1NJS3VRaGprRVptSUtmN3FYNE80T2hWZzZic1VleFZWRk1VdmFab01MOWlTaHlOV3Vnb2llQXd1U2l1Ry1EZWVmWU92STF4VEo0MDgzdk43QTVUODNXNDhTZTl6aHg2RDlnLVVDOXlGQWI1ZURZSi1LNFNvTU0?oc=5",
+        "date": "2026-12-23T12:00:00+00:00",
+        "importance": 2,
+        "pourquoi": "Bilan d'un pilote de Genesis après une première saison en Hypercar, utile pour suivre ce constructeur en WEC.",
+        "sujet": "Endurance (WEC)",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "D’Alberto Rea à Agustín Tapia : avec qui Arturo Coello s’est construit pour devenir numéro un mondial",
+        "source": "Padel Magazine",
+        "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2ozYnlXZzFvQWJmU1lyZkJ5eVE0RlRmOHhDUEJIa25FajYyQnFmcFc5cGhEWkVGUGd0ZGYyM0djaUl0eHBKWVdfV2F6TU1qMXNlNkU2dXo2Z2huS0dZdG0zRUJhQzd4dUNaV3hJOUc5UDNHOGF6ZTNPOTB3SmQ0cXVtQl85ZlY3S2hUOWdDZUhOdll4R0I1ckhKYzZGQXBTdEJvbXlpSmxHckd6UmJkZFZ4Umt3dW5kWG1zTkRZYlA?oc=5",
+        "date": "2026-12-23T10:07:00+00:00",
+        "importance": 2,
+        "pourquoi": "Portrait d'Arturo Coello, numéro un mondial, et des partenaires qui ont marqué sa progression.",
+        "sujet": "Padel",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "Le futur Renault Espace pourrait avoir bien plus en commun avec le Trafic qu'avec l'Austral",
         "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd293X0tkNXpUTnZKaFFtWHZlLTdQSzRROWpVUzVsN0FkRmJVOWRfX0xpUFRwZWdhZHhPS0JPRXNITFBwRlRyREZlbUd0bVZZUGlLQ1IxWXllRGwyeUhtcll4MEFjbF9RZGdoSDBaMFJLOVI1RjEycVFXWVp3cnU5SXl2RWFPbkpMaUdLZ2ZqdWhya2JwZHUybngtUThYQXFuQTlGYzEwM25HR0RhTEg5dFBUZDZNTDA0dzJ4MVlzQkZzY1c4c1ZZV1FzQmxlWEFjZEt6UVNfZlFDRXRaOVZ5VWVJNA?oc=5",
-        "date": "2026-12-22T18:30:25+00:00",
-        "importance": 3,
-        "pourquoi": "Double rappel du Renault Master pour des défauts de roue et de direction.",
-        "sujet": "Automobile (autres segments)",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Ce n'est pas une Porsche 911, mais cette Geely en approche pourrait faire mal",
-        "source": "Caradisiac",
-        "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFRCZ0kwcmRLdUtIMnJmek5mb21NVHVaVjUxaVZIeFNFQzA2ZmZETGtwQnN0SDZtTlBaM0o0NGs1TEN6YUpFc1ZKZ3dlVjNCNHVNX0FRNWh2bDN4OE1yUHg0S1JRYlMtWm9rZWJLV055RkM4LUpWOUV0LWViekJMYk9RM3JicXIyS0lSMlFUcnc5NE5EOERTY1dlZDZ4ZlhEVHJZQk9zT29mX3NpaFFyXzBra3lQZVNGVzNwaWw1S2pPdw?oc=5",
-        "date": "2026-12-22T16:30:00+00:00",
-        "importance": 3,
-        "pourquoi": "Une Geely se positionne face à la Porsche 911, ce qui montre la montée de la concurrence sur le segment des sportives.",
-        "sujet": "Automobile premium",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Photo 2 - Scoop Cupra Raval Delta (2027). Le petit SUV électrique premium et sportif se précise",
-        "source": "L'argus",
-        "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbEY4c3VQXy1VTy1aZGF5RlJ1c3lBZVZVbVpNNTVpcENva3paTjFBVnZnTGZPU3FUeDh0Z3djRk1vUVFxdXBVN2pQenlGM3lYcC13eVh0a09ma3k1RzBjSVVZVUZqS0FlbEJwWWhJNVd6X1cyTG5FU29UNVNyM25UcGdXWHpPamFGUTBTUkpyOUlnN3dEWDBDS3kzV21BLXZkQjRBZkxXeFQ1d2dfNDViU0hYRjg4VXNYamx4Qm9TcmJCU3dscHZCN3loa0lCampJNkVQSEZURzZuaDlPZ1Izb1pMUTZLSlVhMUZF?oc=5",
-        "date": "2026-12-22T16:08:00+00:00",
-        "importance": 3,
-        "pourquoi": "Nouveau SUV électrique premium Cupra Raval Delta (2027) dont les contours se précisent.",
-        "sujet": "Automobile (autres segments)",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Renault pourrait-il être pris à son propre piège en Turquie ?",
-        "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa0ZtaFg3S1ZWLThMM3RZVXByYlpWbkRfQWhMVkdJMThlSDBtUVZHakt2SkNVSl9YQjc3Qm85clVOUTRWUDR3ZTk2OEFDVVJHNUl6V2JMR0ZYblhiY084ejlNTUUwYkVpYnlwazllOWh2cDA0NTNnUTBpdzFRLXlUbXlOa1prQkw1OXRxSnNUZnp3VUVfVkd4d2JmN2RCUXdaZGtkQUY2SHVaUQ?oc=5",
-        "date": "2026-12-22T09:19:37+00:00",
-        "importance": 3,
-        "pourquoi": "Enjeu stratégique pour Renault sur le marché turc.",
+        "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTdaeUtGZnRQUUJ1clRUNldTNWE0M3hxVzBfTDQtQjFkWnh1bXVYR3EwaDlDanVLeXVZaUxqTU9xY051c0RVaGJXVXZTTHdoaG4zZlVnMUw0RlYxNW5LNHpoeEIzY2hhYWlwbjFDR09ZdElUb0NucC02ZHQyQ2tMemlCc2x0QQ?oc=5",
+        "date": "2026-12-23T13:30:30+00:00",
+        "importance": 4,
+        "pourquoi": "La base technique supposée du futur Renault Espace éclaire la stratégie produit de la marque.",
         "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       }
