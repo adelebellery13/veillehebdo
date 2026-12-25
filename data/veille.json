@@ -1,120 +1,54 @@
 {
-  "genere_le": "2026-12-24T07:43:17.580987+00:00",
+  "genere_le": "2026-12-25T07:42:12.241119+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Porsche s'allie à Xpeng pour éviter les amendes CO2 de l'UE, et son PDG américain défend la boîte manuelle comme « le choix des passionnés ». Une Ferrari Luce a été vendue 40 millions de dollars aux enchères, et la Porsche la plus légère jamais construite embarque une pièce en titane.",
+        "resume": "Le PDG de Porsche confirme que la 718 électrique est toujours prévue au programme de la marque.",
         "actus": [
           {
-            "titre": "Porsche s’allie à Xpeng pour éviter les amendes CO2 de l’UE",
+            "titre": "Le PDG de Porsche confirme que la 718 électrique est toujours prévue",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcGlId3FGWGhfMjhsRTdvcE01Z21FNkNmVUdtM1pNeW9YRC1nQWlOZURuemM0VHoyVWhXS196N1BxRUtqZTRZZmJ0dUstMnJOblhXV05CYWhOUXRtQ1dvcUN6Y2U1VWMyVmxkajNtekc?oc=5",
-            "date": "2026-12-23T10:17:34+00:00",
-            "importance": 5,
-            "pourquoi": "Alliance stratégique de Porsche avec Xpeng pour contourner les amendes CO2 européennes."
-          },
-          {
-            "titre": "« C'est le choix des passionnés » : le PDG américain de Porsche sur la boîte manuelle et l'avenir",
-            "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUnBFYTROTlVoVm1KR3RvNFNYdW85dkF0MW9hQWNkaXBFN2lFZUF2U0xYREVlX0hhOFhOXzRwM1FGdnlLeDROUWRjOGFjSzZzWWNTRHRtLTFnbGRJbHFJVXl2dHpzTDg5a0luVHgyYTNGSmpmYjMteHRlNS1zMmJmSkt4QkdNdzJhQVpGMm15SDkwMFRPWm5j?oc=5",
-            "date": "2026-12-23T14:37:55+00:00",
-            "importance": 3,
-            "pourquoi": "Le PDG américain de Porsche précise la position de la marque sur la boîte manuelle et l'avenir."
-          },
-          {
-            "titre": "Une Ferrari Luce vendue 40 millions de dollars aux enchères",
-            "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVU3aEtGQjBrNU9GSGpVSmoxX2tJNzJQWEZZSFhCam9NdkVKQmZ4OE1BVU1MRG9hMFJ3SVZBOVJrNG9zTEdTMTNvOWFBeVF2dVhWYzBtbWJBSjFvZ1lKMUlGcWEwcUZ0SWc1cHVPamdkMWZrMDRxWUtKRk8ydU1oV0pLb25SMWRENk15M0pCUEs?oc=5",
-            "date": "2026-12-23T08:25:55+00:00",
-            "importance": 3,
-            "pourquoi": "Une Ferrari Luce à 40 millions de dollars aux enchères : signal fort sur la valeur des modèles Ferrari."
-          },
-          {
-            "titre": "Une \"boule de Noël\" en titane: le secret le plus fou de la Porsche la plus légère jamais construite",
-            "source": "Caradisiac",
-            "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHdmZkI1RWhjVTdZOWhJRks2NEF3TjlOQ0RMd2pMRzBOWDdSTVRKQXdubFpxUm4yU1NXd0VmVWtYQ2VJdlBDbzB0VDVaUWNueDZnVW4zby1GVDBuTzV5ekVFaHN1bUhDN2hrWlNickVDcGZaM1pqTmhaMXNhN3Vya2FVZDRzazhxdERQLVpmSVctVVVVN0F2RGpxMy14b0YzOWVDamRoSlVISWJhbGc?oc=5",
-            "date": "2026-12-24T07:00:00+00:00",
-            "importance": 2,
-            "pourquoi": "Détail technique en titane sur la Porsche la plus légère jamais construite."
+            "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzT09ncUstWjVGRElRWGg1WkcwVmpBbXVYT0h4YWhwQzhFbkhVaGduOEYybU5DaFJ6OHMxaXdUVVAyRkxfdFItMllNbjk1U0c1cW5xbXFVeVVIR2c1RjZ0eUczallpMy1PcTBWNFhtajR4WG4wTWxHT2Zn?oc=5",
+            "date": "2026-12-24T12:32:29+00:00",
+            "importance": 4,
+            "pourquoi": "Confirmation par la direction de Porsche du maintien du projet de 718 électrique, qui éclaire la stratégie de gamme de la marque."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "BYD prépare en Europe l'arrivée d'un nouveau modèle face aux Peugeot E-308 et Renault Megane E-Tech, tandis que l'après-vente des marques chinoises (BYD, Geely, Chery) fait l'objet d'un examen. Côté Renault, le futur Espace pourrait partager davantage avec le Trafic qu'avec l'Austral.",
-        "actus": [
-          {
-            "titre": "BYD prépare l'arrivée en Europe d'une nouvelle concurrente des Peugeot E-308 et Renault Megane E-Tech",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVUhHeklTdmlPZ2RJUUpJMEVvNTNGMEU0aWFUaUZZeDhXcU5YZ2hpeTFQM1dNR19qRVlBcXJYNWU0NnFleWRURjl2TGxjNFpVeC1xNVVvNUZFems2d1VsaGpVT0YtTkpTM05aS3p4cWRYMVZ6akp4ZzJiNU5YMk5pMGV0MFpsbFlHMkdoZkNHeDZYU3F0SGR1akhWSjJxZ09DcU9BcWt4eVFaTjFkTDdzTmRJRUx6dnhBS1ZBem01Ny1MRXpfbzExOFFKc2xOXzNKOERKXzJJLWlLTVdKVVpjMHdrajE?oc=5",
-            "date": "2026-12-23T16:30:05+00:00",
-            "importance": 5,
-            "pourquoi": "BYD vise directement les compactes électriques européennes, dont la Renault Megane E-Tech, avec un nouveau modèle."
-          },
-          {
-            "titre": "Le futur Renault Espace pourrait avoir bien plus en commun avec le Trafic qu'avec l'Austral",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTdaeUtGZnRQUUJ1clRUNldTNWE0M3hxVzBfTDQtQjFkWnh1bXVYR3EwaDlDanVLeXVZaUxqTU9xY051c0RVaGJXVXZTTHdoaG4zZlVnMUw0RlYxNW5LNHpoeEIzY2hhYWlwbjFDR09ZdElUb0NucC02ZHQyQ2tMemlCc2x0QQ?oc=5",
-            "date": "2026-12-23T13:30:30+00:00",
-            "importance": 4,
-            "pourquoi": "La base technique supposée du futur Renault Espace éclaire la stratégie produit de la marque."
-          },
-          {
-            "titre": "BYD, Geely, Chery… les marques chinoises au révélateur de l’après-vente",
-            "source": "L'argus",
-            "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGlDbmNQVVFwWFBZX3RJSnh0OC00ckVEMGpJd0poQmVaQ1V4aVJpN1RDUXJyVXJLOWJzcXprTjEwdVQtaW1LUDZNZGNlcFMtUmZOcFVFaXhrVzdxb1lhZlgteTlXZTQ4bHJDMTFHOE9SVXMwRVVSc09jWGttLVVzUy1GODVPWmpXWVIxb3ZENF92c3lSVU1WaHNZUVU1OHU1OUFnWXZWWnpBcy0yMWY4WDAyZ3JrM0dWWTJMV3NHbTI5MWtYZWZEbA?oc=5",
-            "date": "2026-12-23T14:03:00+00:00",
-            "importance": 3,
-            "pourquoi": "L'après-vente est un point clé pour la crédibilité des marques chinoises en Europe."
-          },
-          {
-            "titre": "Renault. Les nouveaux modèles regorgent de détails cachés",
-            "source": "L'argus",
-            "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFdlSENBdmt3d2JCOWttOWVleFFNM05EWXNqS2RuQXF0bjM0UV9kalBCaWs4SE1RZzFwc1hKUkRfNFZvRi1zYXpXQlhWQmlPcUJwRkZrcVNSNlFLd2Z6Nm80WDZvNWdRZDJ2czdCMkd5M3A2OTl0Yll2MlBqM2hLenpJT1VWVDRiaDh6RkZkaXhtamVZc0pRTlRieGFOV1lYNFhldFRxb3gxMzdRZVJjLWE3aw?oc=5",
-            "date": "2026-12-23T12:47:00+00:00",
-            "importance": 1,
-            "pourquoi": "Détails de conception des nouveaux modèles Renault, intérêt secondaire."
-          }
-        ]
-      },
-      {
-        "id": "f1",
-        "nom": "Formule 1",
         "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
         "actus": []
       },
       {
-        "id": "padel",
-        "nom": "Padel",
-        "resume": "Padel Magazine retrace le parcours d'Arturo Coello, devenu numéro un mondial, des débuts avec Alberto Rea jusqu'à son association avec Agustín Tapia.",
+        "id": "f1",
+        "nom": "Formule 1",
+        "resume": "Selon la presse italienne, Christian Horner et Massimo Rivola seraient les mieux placés pour succéder à Frédéric Vasseur à la tête de Ferrari.",
         "actus": [
           {
-            "titre": "D’Alberto Rea à Agustín Tapia : avec qui Arturo Coello s’est construit pour devenir numéro un mondial",
-            "source": "Padel Magazine",
-            "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2ozYnlXZzFvQWJmU1lyZkJ5eVE0RlRmOHhDUEJIa25FajYyQnFmcFc5cGhEWkVGUGd0ZGYyM0djaUl0eHBKWVdfV2F6TU1qMXNlNkU2dXo2Z2huS0dZdG0zRUJhQzd4dUNaV3hJOUc5UDNHOGF6ZTNPOTB3SmQ0cXVtQl85ZlY3S2hUOWdDZUhOdll4R0I1ckhKYzZGQXBTdEJvbXlpSmxHckd6UmJkZFZ4Umt3dW5kWG1zTkRZYlA?oc=5",
-            "date": "2026-12-23T10:07:00+00:00",
-            "importance": 2,
-            "pourquoi": "Portrait d'Arturo Coello, numéro un mondial, et des partenaires qui ont marqué sa progression."
+            "titre": "Selon la presse italienne, Christian Horner et Massimo Rivola seraient les mieux placés pour remplacer Frédéric Vasseur à la tête de Ferrari",
+            "source": "L'Équipe",
+            "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNUTJfLUdvUS1lR05HM2U4a1RteXRMbi0xUHhaTzZBYmpXYnhLZjM2Vm1wTXpkc0ZJeGVRUExLQXNKdENaVUVHcFhHbXc0d2hoV2ZKWmp4Y3oyMmxOOEZvN1hvSktCNXNNeUpoUy1abnRtbExOUGhmVUEwWkNLUEp0QXdEaEJTVmFocnBfNlQ1a0N2VWM0SFJJU3NWbjVnbHQtTDB6OHVnXzRLQl94c0VSSmxmWEVMS2FWQ0ZpbUcwbkEwdjJtdDJ6blNvYnpQazJCbmh1TmRyN2tFOE5mUkl5am50d0FEN0RoM2JDWjdSTndLbmxWUGdBX0U4NGtvZjM4M1llc0x5amxuUWxZaFltN0pfWlhmcExxNjJJ?oc=5",
+            "date": "2026-12-24T16:48:59+00:00",
+            "importance": 3,
+            "pourquoi": "Une éventuelle succession de Frédéric Vasseur à la tête de Ferrari concerne directement l'écurie que vous suivez."
           }
         ]
       },
       {
+        "id": "padel",
+        "nom": "Padel",
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
+      },
+      {
         "id": "wec",
         "nom": "Endurance (WEC)",
-        "resume": "Mathys Jaubert tire les enseignements de sa première saison en Hypercar chez Genesis.",
-        "actus": [
-          {
-            "titre": "Mathys Jaubert, une première saison en Hypercar riche en enseignements chez Genesis",
-            "source": "Endurance Info",
-            "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzBvX1VyNk1SQ25uT0NobzBwWVY1YVZMQTBIMzhRbjZ4QThkUHB1ZzZ0T2xVRU1VOWg2ZU9rbHI0X04zdDZQbFlOVmhZb1NJS3VRaGprRVptSUtmN3FYNE80T2hWZzZic1VleFZWRk1VdmFab01MOWlTaHlOV3Vnb2llQXd1U2l1Ry1EZWVmWU92STF4VEo0MDgzdk43QTVUODNXNDhTZTl6aHg2RDlnLVVDOXlGQWI1ZURZSi1LNFNvTU0?oc=5",
-            "date": "2026-12-23T12:00:00+00:00",
-            "importance": 2,
-            "pourquoi": "Bilan d'un pilote de Genesis après une première saison en Hypercar, utile pour suivre ce constructeur en WEC."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       }
     ],
     "finance": [
@@ -133,80 +67,31 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "Serge Papin, ministre du Pouvoir d'achat, annonce une augmentation du prix des courses et en précise l'ampleur.",
-        "actus": [
-          {
-            "titre": "«Il y aura une augmentation» : Serge Papin, ministre du Pouvoir d'achat, dit de combien vos courses vont grimper",
-            "source": "Capital.fr",
-            "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS19QMWkxUU15UlU1d2JXXzFtTnpoVVQ1S2wxV3hkVDNGTkFVbGpMUG9lR1pCbWJWT0E1YkdPaDIybC1lQ2oyTXVrY3JQWnFiM1lsTVJDaUR4Q21CMzRxQkY2RzZFOTdWdEpmd0hwTVc3bVJ0WUduOWxvYUJXcVVCOEVWaVdoRUVZeWgtcXctNzhjSmowRDUzYWNLWEZMaU10Wm4wLTR4YlhWd0t0aWNpdnhiXzhJWndROU5CWEJEVmJCSFl2WExoaThEVUtkNGxHdXV2VmppaUU2VDQ?oc=5",
-            "date": "2026-12-23T20:04:06+00:00",
-            "importance": 3,
-            "pourquoi": "Le ministre du Pouvoir d'achat annonce une hausse des prix alimentaires, ce qui touche directement le budget courses des ménages."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       }
     ]
   },
   "accueil": {
     "une": {
-      "titre": "BYD prépare l'arrivée en Europe d'une nouvelle concurrente des Peugeot E-308 et Renault Megane E-Tech",
-      "source": "Auto Plus",
-      "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVUhHeklTdmlPZ2RJUUpJMEVvNTNGMEU0aWFUaUZZeDhXcU5YZ2hpeTFQM1dNR19qRVlBcXJYNWU0NnFleWRURjl2TGxjNFpVeC1xNVVvNUZFems2d1VsaGpVT0YtTkpTM05aS3p4cWRYMVZ6akp4ZzJiNU5YMk5pMGV0MFpsbFlHMkdoZkNHeDZYU3F0SGR1akhWSjJxZ09DcU9BcWt4eVFaTjFkTDdzTmRJRUx6dnhBS1ZBem01Ny1MRXpfbzExOFFKc2xOXzNKOERKXzJJLWlLTVdKVVpjMHdrajE?oc=5",
-      "date": "2026-12-23T16:30:05+00:00",
-      "importance": 5,
-      "pourquoi": "BYD vise directement les compactes électriques européennes, dont la Renault Megane E-Tech, avec un nouveau modèle.",
-      "sujet": "Automobile (autres segments)",
+      "titre": "Le PDG de Porsche confirme que la 718 électrique est toujours prévue",
+      "source": "Motor1.com France",
+      "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzT09ncUstWjVGRElRWGg1WkcwVmpBbXVYT0h4YWhwQzhFbkhVaGduOEYybU5DaFJ6OHMxaXdUVVAyRkxfdFItMllNbjk1U0c1cW5xbXFVeVVIR2c1RjZ0eUczallpMy1PcTBWNFhtajR4WG4wTWxHT2Zn?oc=5",
+      "date": "2026-12-24T12:32:29+00:00",
+      "importance": 4,
+      "pourquoi": "Confirmation par la direction de Porsche du maintien du projet de 718 électrique, qui éclaire la stratégie de gamme de la marque.",
+      "sujet": "Automobile premium",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "Porsche s’allie à Xpeng pour éviter les amendes CO2 de l’UE",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcGlId3FGWGhfMjhsRTdvcE01Z21FNkNmVUdtM1pNeW9YRC1nQWlOZURuemM0VHoyVWhXS196N1BxRUtqZTRZZmJ0dUstMnJOblhXV05CYWhOUXRtQ1dvcUN6Y2U1VWMyVmxkajNtekc?oc=5",
-        "date": "2026-12-23T10:17:34+00:00",
-        "importance": 5,
-        "pourquoi": "Alliance stratégique de Porsche avec Xpeng pour contourner les amendes CO2 européennes.",
-        "sujet": "Automobile premium",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "«Il y aura une augmentation» : Serge Papin, ministre du Pouvoir d'achat, dit de combien vos courses vont grimper",
-        "source": "Capital.fr",
-        "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS19QMWkxUU15UlU1d2JXXzFtTnpoVVQ1S2wxV3hkVDNGTkFVbGpMUG9lR1pCbWJWT0E1YkdPaDIybC1lQ2oyTXVrY3JQWnFiM1lsTVJDaUR4Q21CMzRxQkY2RzZFOTdWdEpmd0hwTVc3bVJ0WUduOWxvYUJXcVVCOEVWaVdoRUVZeWgtcXctNzhjSmowRDUzYWNLWEZMaU10Wm4wLTR4YlhWd0t0aWNpdnhiXzhJWndROU5CWEJEVmJCSFl2WExoaThEVUtkNGxHdXV2VmppaUU2VDQ?oc=5",
-        "date": "2026-12-23T20:04:06+00:00",
+        "titre": "Selon la presse italienne, Christian Horner et Massimo Rivola seraient les mieux placés pour remplacer Frédéric Vasseur à la tête de Ferrari",
+        "source": "L'Équipe",
+        "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNUTJfLUdvUS1lR05HM2U4a1RteXRMbi0xUHhaTzZBYmpXYnhLZjM2Vm1wTXpkc0ZJeGVRUExLQXNKdENaVUVHcFhHbXc0d2hoV2ZKWmp4Y3oyMmxOOEZvN1hvSktCNXNNeUpoUy1abnRtbExOUGhmVUEwWkNLUEp0QXdEaEJTVmFocnBfNlQ1a0N2VWM0SFJJU3NWbjVnbHQtTDB6OHVnXzRLQl94c0VSSmxmWEVMS2FWQ0ZpbUcwbkEwdjJtdDJ6blNvYnpQazJCbmh1TmRyN2tFOE5mUkl5am50d0FEN0RoM2JDWjdSTndLbmxWUGdBX0U4NGtvZjM4M1llc0x5amxuUWxZaFltN0pfWlhmcExxNjJJ?oc=5",
+        "date": "2026-12-24T16:48:59+00:00",
         "importance": 3,
-        "pourquoi": "Le ministre du Pouvoir d'achat annonce une hausse des prix alimentaires, ce qui touche directement le budget courses des ménages.",
-        "sujet": "Pouvoir d'achat des Français",
-        "rubrique": "finance"
-      },
-      {
-        "titre": "Mathys Jaubert, une première saison en Hypercar riche en enseignements chez Genesis",
-        "source": "Endurance Info",
-        "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTzBvX1VyNk1SQ25uT0NobzBwWVY1YVZMQTBIMzhRbjZ4QThkUHB1ZzZ0T2xVRU1VOWg2ZU9rbHI0X04zdDZQbFlOVmhZb1NJS3VRaGprRVptSUtmN3FYNE80T2hWZzZic1VleFZWRk1VdmFab01MOWlTaHlOV3Vnb2llQXd1U2l1Ry1EZWVmWU92STF4VEo0MDgzdk43QTVUODNXNDhTZTl6aHg2RDlnLVVDOXlGQWI1ZURZSi1LNFNvTU0?oc=5",
-        "date": "2026-12-23T12:00:00+00:00",
-        "importance": 2,
-        "pourquoi": "Bilan d'un pilote de Genesis après une première saison en Hypercar, utile pour suivre ce constructeur en WEC.",
-        "sujet": "Endurance (WEC)",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "D’Alberto Rea à Agustín Tapia : avec qui Arturo Coello s’est construit pour devenir numéro un mondial",
-        "source": "Padel Magazine",
-        "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2ozYnlXZzFvQWJmU1lyZkJ5eVE0RlRmOHhDUEJIa25FajYyQnFmcFc5cGhEWkVGUGd0ZGYyM0djaUl0eHBKWVdfV2F6TU1qMXNlNkU2dXo2Z2huS0dZdG0zRUJhQzd4dUNaV3hJOUc5UDNHOGF6ZTNPOTB3SmQ0cXVtQl85ZlY3S2hUOWdDZUhOdll4R0I1ckhKYzZGQXBTdEJvbXlpSmxHckd6UmJkZFZ4Umt3dW5kWG1zTkRZYlA?oc=5",
-        "date": "2026-12-23T10:07:00+00:00",
-        "importance": 2,
-        "pourquoi": "Portrait d'Arturo Coello, numéro un mondial, et des partenaires qui ont marqué sa progression.",
-        "sujet": "Padel",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Le futur Renault Espace pourrait avoir bien plus en commun avec le Trafic qu'avec l'Austral",
-        "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTdaeUtGZnRQUUJ1clRUNldTNWE0M3hxVzBfTDQtQjFkWnh1bXVYR3EwaDlDanVLeXVZaUxqTU9xY051c0RVaGJXVXZTTHdoaG4zZlVnMUw0RlYxNW5LNHpoeEIzY2hhYWlwbjFDR09ZdElUb0NucC02ZHQyQ2tMemlCc2x0QQ?oc=5",
-        "date": "2026-12-23T13:30:30+00:00",
-        "importance": 4,
-        "pourquoi": "La base technique supposée du futur Renault Espace éclaire la stratégie produit de la marque.",
-        "sujet": "Automobile (autres segments)",
+        "pourquoi": "Une éventuelle succession de Frédéric Vasseur à la tête de Ferrari concerne directement l'écurie que vous suivez.",
+        "sujet": "Formule 1",
         "rubrique": "auto_sport"
       }
     ]
