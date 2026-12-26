@@ -1,42 +1,74 @@
 {
-  "genere_le": "2026-12-25T07:42:12.241119+00:00",
+  "genere_le": "2026-12-26T07:32:41.896242+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Le PDG de Porsche confirme que la 718 électrique est toujours prévue au programme de la marque.",
+        "resume": "Le PDG américain de Porsche défend la boîte manuelle, qu'il présente comme le choix des passionnés, et évoque l'avenir de la marque. Par ailleurs, la Ferrari 550 Maranello fait son retour dans une version sans toit.",
         "actus": [
           {
-            "titre": "Le PDG de Porsche confirme que la 718 électrique est toujours prévue",
+            "titre": "« C'est le choix des passionnés » : le PDG américain de Porsche sur la boîte manuelle et l'avenir",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzT09ncUstWjVGRElRWGg1WkcwVmpBbXVYT0h4YWhwQzhFbkhVaGduOEYybU5DaFJ6OHMxaXdUVVAyRkxfdFItMllNbjk1U0c1cW5xbXFVeVVIR2c1RjZ0eUczallpMy1PcTBWNFhtajR4WG4wTWxHT2Zn?oc=5",
-            "date": "2026-12-24T12:32:29+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUnBFYTROTlVoVm1KR3RvNFNYdW85dkF0MW9hQWNkaXBFN2lFZUF2U0xYREVlX0hhOFhOXzRwM1FGdnlLeDROUWRjOGFjSzZzWWNTRHRtLTFnbGRJbHFJVXl2dHpzTDg5a0luVHgyYTNGSmpmYjMteHRlNS1zMmJmSkt4QkdNdzJhQVpGMm15SDkwMFRPWm5j?oc=5",
+            "date": "2026-12-25T16:33:21+00:00",
             "importance": 4,
-            "pourquoi": "Confirmation par la direction de Porsche du maintien du projet de 718 électrique, qui éclaire la stratégie de gamme de la marque."
+            "pourquoi": "Le dirigeant de Porsche en Amérique du Nord se positionne sur la boîte manuelle et l'avenir de la marque, ce qui éclaire sa stratégie produit."
+          },
+          {
+            "titre": "La Ferrari 550 Maranello est de retour (et a perdu son toit)",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yTmpKbjFlY3piQm43NDZwX0ltM3UtSFFLcHRUUzR3S3d2elh4THBCdmNrZWJhZWNFbENSUHVPdUJ3cjRBRnBLcE9BaUJubUhmV2FBaHpZY1UyVUxHNTFyOTNMdFR6UkprdGFmTkRMLXFHc3c?oc=5",
+            "date": "2026-12-25T08:03:12+00:00",
+            "importance": 3,
+            "pourquoi": "Une Ferrari 550 Maranello revient sans toit, signe d'un intérêt actuel pour les Ferrari classiques."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "BYD a dépassé Kia en Europe, après Hyundai, sans que ses voitures électriques en soient la cause. Plus de 300 BYD ont été endommagées en Espagne avant leur livraison aux concessions, et des données de clients Renault ont été volées chez un prestataire.",
+        "actus": [
+          {
+            "titre": "Après Hyundai, BYD vient de dépasser Kia en Europe et ce n'est pas grâce à ses voitures électriques",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGxzaWxCY0hmdThrcHNQNFN6cWZoWVRUdDQxWlJGWERXaWJTNGZXd2hFTFo4enhzZzJWVjVydmU1RHNSZEN5dFJmX3ZzV0NjMUxqWEJ6enZNdU03Mm42My1vVkxWNWI5emtzaUJXdjhMV0ZrWTdJMXItZlhYNURMQUlGUVRzR0RleGVKTkEwOWtEdHBQejh4SzBNd1p6X3hlN0pWdTRKMkUxU0lNR3YwcUN0bUdoOGp4a05ZbmJCd01DcHdHbTg1SC1yRHE4Wl9jdWFDLVdld0U1UEFU?oc=5",
+            "date": "2026-12-26T07:15:09+00:00",
+            "importance": 5,
+            "pourquoi": "BYD passe devant Kia sur le marché européen, après Hyundai, ce qui marque sa progression."
+          },
+          {
+            "titre": "Noms, téléphones, plaques, les données de clients Renault volées chez un prestataire",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYksxN1l4d08wRm4wX0R6TWZPUDN6RnJVZHIxTVpKaHdtQk5la2dWVXVjSnZKWkJGQklKRnRadTBNVF8tTzhYOW51am9vYm0yN3p5dko3NldLeHpIYzJKMm5BdlNxUGNOTlBWNDJBNXNKenhDZWJyRk9uREhlZHFKMzkyVUFzcmJObHdzSm1qMUNrTjJmbEJOdDNGRFJaRE45bldqcmpVZmdTMU0zb3o1RnhEUzdNaXlhaEktcnhCZlB5N3E5ZTRn?oc=5",
+            "date": "2026-12-25T16:30:44+00:00",
+            "importance": 4,
+            "pourquoi": "Des données de clients Renault (noms, téléphones, plaques) ont été volées chez un prestataire."
+          },
+          {
+            "titre": "Plus de 300 voitures BYD endommagées en Espagne avant même d'avoir rejoint les concessions",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVd4NVpUVl9TQlpHa0lnb0FMbG5IWkYtMTd4Xy1RVUo2NmFQZklrbVMxWnNMck5IOGU0UnZSclB0cEllYjFVSmFhLU5mZHlmeGI2Y0ctajhZS3k1b2RFdGhsTVNZS2lwM2JQT1EtZEhKMEFUb3JjOUJieVZmRk5fLVhTM0lKd2kxR01PSllwdmxBbHVMR3ZSY0JBcUdNVHI0czVOT3N5N2diNGExTzAtNHVraFpHcEh1MFBXdXRqYW9Zb2FBUVBIeVFBdjRzSzUySkE?oc=5",
+            "date": "2026-12-25T14:45:26+00:00",
+            "importance": 3,
+            "pourquoi": "Plus de 300 BYD ont été abîmées en Espagne avant d'arriver en concession, ce qui pèse sur la logistique de la marque."
+          },
+          {
+            "titre": "Chery défie BYD avec un pick-up Diesel hybride capable de rouler plus de 1 300 kilomètres sans s'arrêter",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeW1SWEhOMmJua25IaktRN1d5SnZONldoYkxjR3BZZlgyQWloMnZLZGlPR2NPUFVSa2tqMWJoNlBWZ2x4YnBtTkZUcGRjb0VEaDVadnlERnp4b0R4VnF4U2xVMnZlaVh0N21GVVhwaWJnYmJuQi1ZM3Q0S2J0STcyODFnOWQzMDQyWUpLY1gyeDBIODZLRVQ2VUtfdzJMZ3hDZXZDNkh5RzB6cGo3dTdEN0gyajhPZ3MzUFJ5bmd3dmF4dHJfY1dVR1RkN2c0RjZWeGUxTDVrenpya00wVTBjNEhFbXpORFM1Mnc?oc=5",
+            "date": "2026-12-25T13:00:27+00:00",
+            "importance": 2,
+            "pourquoi": "Chery lance un pick-up hybride Diesel de plus de 1 300 km d'autonomie pour concurrencer BYD."
+          }
+        ]
       },
       {
         "id": "f1",
         "nom": "Formule 1",
-        "resume": "Selon la presse italienne, Christian Horner et Massimo Rivola seraient les mieux placés pour succéder à Frédéric Vasseur à la tête de Ferrari.",
-        "actus": [
-          {
-            "titre": "Selon la presse italienne, Christian Horner et Massimo Rivola seraient les mieux placés pour remplacer Frédéric Vasseur à la tête de Ferrari",
-            "source": "L'Équipe",
-            "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNUTJfLUdvUS1lR05HM2U4a1RteXRMbi0xUHhaTzZBYmpXYnhLZjM2Vm1wTXpkc0ZJeGVRUExLQXNKdENaVUVHcFhHbXc0d2hoV2ZKWmp4Y3oyMmxOOEZvN1hvSktCNXNNeUpoUy1abnRtbExOUGhmVUEwWkNLUEp0QXdEaEJTVmFocnBfNlQ1a0N2VWM0SFJJU3NWbjVnbHQtTDB6OHVnXzRLQl94c0VSSmxmWEVMS2FWQ0ZpbUcwbkEwdjJtdDJ6blNvYnpQazJCbmh1TmRyN2tFOE5mUkl5am50d0FEN0RoM2JDWjdSTndLbmxWUGdBX0U4NGtvZjM4M1llc0x5amxuUWxZaFltN0pfWlhmcExxNjJJ?oc=5",
-            "date": "2026-12-24T16:48:59+00:00",
-            "importance": 3,
-            "pourquoi": "Une éventuelle succession de Frédéric Vasseur à la tête de Ferrari concerne directement l'écurie que vous suivez."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "padel",
@@ -67,31 +99,80 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Au lendemain de Noël, la revente des cadeaux démarre, dans un contexte de pouvoir d'achat en berne selon Boursorama.",
+        "actus": [
+          {
+            "titre": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
+            "source": "Boursorama",
+            "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLWhLY0JpRWRxN1FwOUR3N2tCT2FrMHBqTmEteHZkUGstNnB6SGI1WFM3c0JsMjdtckpBWDZxTjlfSGR4X0djT1dVakhuNHdmWEJiQlFRWTMwNVp2V2NqZVpRWm1sMnByVUotdEEyTml2eU4xZGxyaVZoSjV6UDZJOXBEVkxILUg1ZWwyaENBSTVVdkVRSk4yTzZlZ19FVXNWUUsyMnJ0dmtiUzBpQW1SSlhXejdpSkE5TUJVdGtXakpvVktmaDNadTlyZjh0d0FnNU1BWHg4TVE4MWg4bXQ1eHRoZS1kM2oydkh1aWR5WnQ2Z1BHbUHSAfsBQVVfeXFMTWJCSmRKTF9VSTVHUGRrTThvTS1kU3QyR2I5WjdBYnJUVzF5N0pnQXFJV0RmYjJnWjctV193eVRBbXRxZDNWaXlGdDloOHVkT0hJeVFIazU1STdSRDNXLXRMSnlrdFI0N1ZsNHh2S2xta3dqejl4dElNczNINlRmc3J0Wm5aVHQtNlZubVNuWFktUEJ5ZHpfWElVZW1zcFEtVmFra08zbm5ZMnc2LTA5WmR6UFJMQ3k0MV9oSU1kWURydGxlYmdEZ0NUWnRkWWRGMEh4cGxMZExBUTJHVF9KMVdMXzhiZ050TjNidnk5dEVfWU5JVE1JR1poZ28?oc=5",
+            "date": "2026-12-25T12:03:18+00:00",
+            "importance": 2,
+            "pourquoi": "Illustre un comportement de consommation des ménages après Noël, sur fond de pouvoir d'achat dégradé."
+          }
+        ]
       }
     ]
   },
   "accueil": {
     "une": {
-      "titre": "Le PDG de Porsche confirme que la 718 électrique est toujours prévue",
-      "source": "Motor1.com France",
-      "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzT09ncUstWjVGRElRWGg1WkcwVmpBbXVYT0h4YWhwQzhFbkhVaGduOEYybU5DaFJ6OHMxaXdUVVAyRkxfdFItMllNbjk1U0c1cW5xbXFVeVVIR2c1RjZ0eUczallpMy1PcTBWNFhtajR4WG4wTWxHT2Zn?oc=5",
-      "date": "2026-12-24T12:32:29+00:00",
-      "importance": 4,
-      "pourquoi": "Confirmation par la direction de Porsche du maintien du projet de 718 électrique, qui éclaire la stratégie de gamme de la marque.",
-      "sujet": "Automobile premium",
+      "titre": "Après Hyundai, BYD vient de dépasser Kia en Europe et ce n'est pas grâce à ses voitures électriques",
+      "source": "Auto Plus",
+      "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGxzaWxCY0hmdThrcHNQNFN6cWZoWVRUdDQxWlJGWERXaWJTNGZXd2hFTFo4enhzZzJWVjVydmU1RHNSZEN5dFJmX3ZzV0NjMUxqWEJ6enZNdU03Mm42My1vVkxWNWI5emtzaUJXdjhMV0ZrWTdJMXItZlhYNURMQUlGUVRzR0RleGVKTkEwOWtEdHBQejh4SzBNd1p6X3hlN0pWdTRKMkUxU0lNR3YwcUN0bUdoOGp4a05ZbmJCd01DcHdHbTg1SC1yRHE4Wl9jdWFDLVdld0U1UEFU?oc=5",
+      "date": "2026-12-26T07:15:09+00:00",
+      "importance": 5,
+      "pourquoi": "BYD passe devant Kia sur le marché européen, après Hyundai, ce qui marque sa progression.",
+      "sujet": "Automobile (autres segments)",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "Selon la presse italienne, Christian Horner et Massimo Rivola seraient les mieux placés pour remplacer Frédéric Vasseur à la tête de Ferrari",
-        "source": "L'Équipe",
-        "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNUTJfLUdvUS1lR05HM2U4a1RteXRMbi0xUHhaTzZBYmpXYnhLZjM2Vm1wTXpkc0ZJeGVRUExLQXNKdENaVUVHcFhHbXc0d2hoV2ZKWmp4Y3oyMmxOOEZvN1hvSktCNXNNeUpoUy1abnRtbExOUGhmVUEwWkNLUEp0QXdEaEJTVmFocnBfNlQ1a0N2VWM0SFJJU3NWbjVnbHQtTDB6OHVnXzRLQl94c0VSSmxmWEVMS2FWQ0ZpbUcwbkEwdjJtdDJ6blNvYnpQazJCbmh1TmRyN2tFOE5mUkl5am50d0FEN0RoM2JDWjdSTndLbmxWUGdBX0U4NGtvZjM4M1llc0x5amxuUWxZaFltN0pfWlhmcExxNjJJ?oc=5",
-        "date": "2026-12-24T16:48:59+00:00",
+        "titre": "« C'est le choix des passionnés » : le PDG américain de Porsche sur la boîte manuelle et l'avenir",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUnBFYTROTlVoVm1KR3RvNFNYdW85dkF0MW9hQWNkaXBFN2lFZUF2U0xYREVlX0hhOFhOXzRwM1FGdnlLeDROUWRjOGFjSzZzWWNTRHRtLTFnbGRJbHFJVXl2dHpzTDg5a0luVHgyYTNGSmpmYjMteHRlNS1zMmJmSkt4QkdNdzJhQVpGMm15SDkwMFRPWm5j?oc=5",
+        "date": "2026-12-25T16:33:21+00:00",
+        "importance": 4,
+        "pourquoi": "Le dirigeant de Porsche en Amérique du Nord se positionne sur la boîte manuelle et l'avenir de la marque, ce qui éclaire sa stratégie produit.",
+        "sujet": "Automobile premium",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
+        "source": "Boursorama",
+        "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLWhLY0JpRWRxN1FwOUR3N2tCT2FrMHBqTmEteHZkUGstNnB6SGI1WFM3c0JsMjdtckpBWDZxTjlfSGR4X0djT1dVakhuNHdmWEJiQlFRWTMwNVp2V2NqZVpRWm1sMnByVUotdEEyTml2eU4xZGxyaVZoSjV6UDZJOXBEVkxILUg1ZWwyaENBSTVVdkVRSk4yTzZlZ19FVXNWUUsyMnJ0dmtiUzBpQW1SSlhXejdpSkE5TUJVdGtXakpvVktmaDNadTlyZjh0d0FnNU1BWHg4TVE4MWg4bXQ1eHRoZS1kM2oydkh1aWR5WnQ2Z1BHbUHSAfsBQVVfeXFMTWJCSmRKTF9VSTVHUGRrTThvTS1kU3QyR2I5WjdBYnJUVzF5N0pnQXFJV0RmYjJnWjctV193eVRBbXRxZDNWaXlGdDloOHVkT0hJeVFIazU1STdSRDNXLXRMSnlrdFI0N1ZsNHh2S2xta3dqejl4dElNczNINlRmc3J0Wm5aVHQtNlZubVNuWFktUEJ5ZHpfWElVZW1zcFEtVmFra08zbm5ZMnc2LTA5WmR6UFJMQ3k0MV9oSU1kWURydGxlYmdEZ0NUWnRkWWRGMEh4cGxMZExBUTJHVF9KMVdMXzhiZ050TjNidnk5dEVfWU5JVE1JR1poZ28?oc=5",
+        "date": "2026-12-25T12:03:18+00:00",
+        "importance": 2,
+        "pourquoi": "Illustre un comportement de consommation des ménages après Noël, sur fond de pouvoir d'achat dégradé.",
+        "sujet": "Pouvoir d'achat des Français",
+        "rubrique": "finance"
+      },
+      {
+        "titre": "Noms, téléphones, plaques, les données de clients Renault volées chez un prestataire",
+        "source": "Auto Plus",
+        "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYksxN1l4d08wRm4wX0R6TWZPUDN6RnJVZHIxTVpKaHdtQk5la2dWVXVjSnZKWkJGQklKRnRadTBNVF8tTzhYOW51am9vYm0yN3p5dko3NldLeHpIYzJKMm5BdlNxUGNOTlBWNDJBNXNKenhDZWJyRk9uREhlZHFKMzkyVUFzcmJObHdzSm1qMUNrTjJmbEJOdDNGRFJaRE45bldqcmpVZmdTMU0zb3o1RnhEUzdNaXlhaEktcnhCZlB5N3E5ZTRn?oc=5",
+        "date": "2026-12-25T16:30:44+00:00",
+        "importance": 4,
+        "pourquoi": "Des données de clients Renault (noms, téléphones, plaques) ont été volées chez un prestataire.",
+        "sujet": "Automobile (autres segments)",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "Plus de 300 voitures BYD endommagées en Espagne avant même d'avoir rejoint les concessions",
+        "source": "Auto Plus",
+        "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVd4NVpUVl9TQlpHa0lnb0FMbG5IWkYtMTd4Xy1RVUo2NmFQZklrbVMxWnNMck5IOGU0UnZSclB0cEllYjFVSmFhLU5mZHlmeGI2Y0ctajhZS3k1b2RFdGhsTVNZS2lwM2JQT1EtZEhKMEFUb3JjOUJieVZmRk5fLVhTM0lKd2kxR01PSllwdmxBbHVMR3ZSY0JBcUdNVHI0czVOT3N5N2diNGExTzAtNHVraFpHcEh1MFBXdXRqYW9Zb2FBUVBIeVFBdjRzSzUySkE?oc=5",
+        "date": "2026-12-25T14:45:26+00:00",
         "importance": 3,
-        "pourquoi": "Une éventuelle succession de Frédéric Vasseur à la tête de Ferrari concerne directement l'écurie que vous suivez.",
-        "sujet": "Formule 1",
+        "pourquoi": "Plus de 300 BYD ont été abîmées en Espagne avant d'arriver en concession, ce qui pèse sur la logistique de la marque.",
+        "sujet": "Automobile (autres segments)",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "La Ferrari 550 Maranello est de retour (et a perdu son toit)",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yTmpKbjFlY3piQm43NDZwX0ltM3UtSFFLcHRUUzR3S3d2elh4THBCdmNrZWJhZWNFbENSUHVPdUJ3cjRBRnBLcE9BaUJubUhmV2FBaHpZY1UyVUxHNTFyOTNMdFR6UkprdGFmTkRMLXFHc3c?oc=5",
+        "date": "2026-12-25T08:03:12+00:00",
+        "importance": 3,
+        "pourquoi": "Une Ferrari 550 Maranello revient sans toit, signe d'un intérêt actuel pour les Ferrari classiques.",
+        "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       }
     ]
