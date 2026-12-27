@@ -1,68 +1,43 @@
 {
-  "genere_le": "2026-12-26T07:32:41.896242+00:00",
+  "genere_le": "2026-12-27T07:32:22.668178+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Le PDG américain de Porsche défend la boîte manuelle, qu'il présente comme le choix des passionnés, et évoque l'avenir de la marque. Par ailleurs, la Ferrari 550 Maranello fait son retour dans une version sans toit.",
+        "resume": "Une Ferrari Luce a été vendue 40 millions de dollars aux enchères. Porsche enrichit la Taycan de nouvelles fonctionnalités et de nouvelles couleurs, tandis que la 911 reste présentée comme la référence des sportives.",
         "actus": [
           {
-            "titre": "« C'est le choix des passionnés » : le PDG américain de Porsche sur la boîte manuelle et l'avenir",
+            "titre": "Une Ferrari Luce vendue 40 millions de dollars aux enchères",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUnBFYTROTlVoVm1KR3RvNFNYdW85dkF0MW9hQWNkaXBFN2lFZUF2U0xYREVlX0hhOFhOXzRwM1FGdnlLeDROUWRjOGFjSzZzWWNTRHRtLTFnbGRJbHFJVXl2dHpzTDg5a0luVHgyYTNGSmpmYjMteHRlNS1zMmJmSkt4QkdNdzJhQVpGMm15SDkwMFRPWm5j?oc=5",
-            "date": "2026-12-25T16:33:21+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVU3aEtGQjBrNU9GSGpVSmoxX2tJNzJQWEZZSFhCam9NdkVKQmZ4OE1BVU1MRG9hMFJ3SVZBOVJrNG9zTEdTMTNvOWFBeVF2dVhWYzBtbWJBSjFvZ1lKMUlGcWEwcUZ0SWc1cHVPamdkMWZrMDRxWUtKRk8ydU1oV0pLb25SMWRENk15M0pCUEs?oc=5",
+            "date": "2026-12-26T12:26:14+00:00",
             "importance": 4,
-            "pourquoi": "Le dirigeant de Porsche en Amérique du Nord se positionne sur la boîte manuelle et l'avenir de la marque, ce qui éclaire sa stratégie produit."
+            "pourquoi": "Une Ferrari Luce atteint 40 millions de dollars aux enchères, un signal fort pour l'image et la valeur de la marque."
           },
           {
-            "titre": "La Ferrari 550 Maranello est de retour (et a perdu son toit)",
+            "titre": "Porsche Taycan - Nouvelles fonctionnalités et nouvelles couleurs",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yTmpKbjFlY3piQm43NDZwX0ltM3UtSFFLcHRUUzR3S3d2elh4THBCdmNrZWJhZWNFbENSUHVPdUJ3cjRBRnBLcE9BaUJubUhmV2FBaHpZY1UyVUxHNTFyOTNMdFR6UkprdGFmTkRMLXFHc3c?oc=5",
-            "date": "2026-12-25T08:03:12+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOFVtQVA5RTdVeHVZZUdsck5vVi0zd0ZGZGQ1NWJVcG1kcWNjZm5WU0g4Nm5Gd25NTlpfbjh3SVBqYmswTzVtQnlzUU02T1RXQlRtLS1vaTJ1cG1TTFRUVF82TkotdVVjSDRUYXk5RHJnY2NhV2kwdm9wTUw0UGlDcg?oc=5",
+            "date": "2026-12-26T08:15:38+00:00",
+            "importance": 4,
+            "pourquoi": "Porsche met à jour la Taycan avec de nouvelles fonctionnalités et couleurs, ce qui concerne son offre électrique."
+          },
+          {
+            "titre": "La Porsche 911 continue d’être la reine incontestée des sportives",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZNZWhXa1E4YXBHZ00yWjYteXRRTHY2TUpweUhPeEVrWGhjbnhzREtnQURJYi1XUXM0VDVVNC1pbGhjdTB3Q3dyU3lFVXA5NmtWYnN3MjVqVzFrWjVTTXlKeDVhUjc1ZEJiTXlNajFrcEpBWUhMdjVpOWZSMy1ocGdyaHZxV2JPem1WMGZIRDVhZw?oc=5",
+            "date": "2026-12-26T13:09:21+00:00",
             "importance": 3,
-            "pourquoi": "Une Ferrari 550 Maranello revient sans toit, signe d'un intérêt actuel pour les Ferrari classiques."
+            "pourquoi": "La Porsche 911 conserve sa position de référence parmi les sportives."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "BYD a dépassé Kia en Europe, après Hyundai, sans que ses voitures électriques en soient la cause. Plus de 300 BYD ont été endommagées en Espagne avant leur livraison aux concessions, et des données de clients Renault ont été volées chez un prestataire.",
-        "actus": [
-          {
-            "titre": "Après Hyundai, BYD vient de dépasser Kia en Europe et ce n'est pas grâce à ses voitures électriques",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGxzaWxCY0hmdThrcHNQNFN6cWZoWVRUdDQxWlJGWERXaWJTNGZXd2hFTFo4enhzZzJWVjVydmU1RHNSZEN5dFJmX3ZzV0NjMUxqWEJ6enZNdU03Mm42My1vVkxWNWI5emtzaUJXdjhMV0ZrWTdJMXItZlhYNURMQUlGUVRzR0RleGVKTkEwOWtEdHBQejh4SzBNd1p6X3hlN0pWdTRKMkUxU0lNR3YwcUN0bUdoOGp4a05ZbmJCd01DcHdHbTg1SC1yRHE4Wl9jdWFDLVdld0U1UEFU?oc=5",
-            "date": "2026-12-26T07:15:09+00:00",
-            "importance": 5,
-            "pourquoi": "BYD passe devant Kia sur le marché européen, après Hyundai, ce qui marque sa progression."
-          },
-          {
-            "titre": "Noms, téléphones, plaques, les données de clients Renault volées chez un prestataire",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYksxN1l4d08wRm4wX0R6TWZPUDN6RnJVZHIxTVpKaHdtQk5la2dWVXVjSnZKWkJGQklKRnRadTBNVF8tTzhYOW51am9vYm0yN3p5dko3NldLeHpIYzJKMm5BdlNxUGNOTlBWNDJBNXNKenhDZWJyRk9uREhlZHFKMzkyVUFzcmJObHdzSm1qMUNrTjJmbEJOdDNGRFJaRE45bldqcmpVZmdTMU0zb3o1RnhEUzdNaXlhaEktcnhCZlB5N3E5ZTRn?oc=5",
-            "date": "2026-12-25T16:30:44+00:00",
-            "importance": 4,
-            "pourquoi": "Des données de clients Renault (noms, téléphones, plaques) ont été volées chez un prestataire."
-          },
-          {
-            "titre": "Plus de 300 voitures BYD endommagées en Espagne avant même d'avoir rejoint les concessions",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVd4NVpUVl9TQlpHa0lnb0FMbG5IWkYtMTd4Xy1RVUo2NmFQZklrbVMxWnNMck5IOGU0UnZSclB0cEllYjFVSmFhLU5mZHlmeGI2Y0ctajhZS3k1b2RFdGhsTVNZS2lwM2JQT1EtZEhKMEFUb3JjOUJieVZmRk5fLVhTM0lKd2kxR01PSllwdmxBbHVMR3ZSY0JBcUdNVHI0czVOT3N5N2diNGExTzAtNHVraFpHcEh1MFBXdXRqYW9Zb2FBUVBIeVFBdjRzSzUySkE?oc=5",
-            "date": "2026-12-25T14:45:26+00:00",
-            "importance": 3,
-            "pourquoi": "Plus de 300 BYD ont été abîmées en Espagne avant d'arriver en concession, ce qui pèse sur la logistique de la marque."
-          },
-          {
-            "titre": "Chery défie BYD avec un pick-up Diesel hybride capable de rouler plus de 1 300 kilomètres sans s'arrêter",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeW1SWEhOMmJua25IaktRN1d5SnZONldoYkxjR3BZZlgyQWloMnZLZGlPR2NPUFVSa2tqMWJoNlBWZ2x4YnBtTkZUcGRjb0VEaDVadnlERnp4b0R4VnF4U2xVMnZlaVh0N21GVVhwaWJnYmJuQi1ZM3Q0S2J0STcyODFnOWQzMDQyWUpLY1gyeDBIODZLRVQ2VUtfdzJMZ3hDZXZDNkh5RzB6cGo3dTdEN0gyajhPZ3MzUFJ5bmd3dmF4dHJfY1dVR1RkN2c0RjZWeGUxTDVrenpya00wVTBjNEhFbXpORFM1Mnc?oc=5",
-            "date": "2026-12-25T13:00:27+00:00",
-            "importance": 2,
-            "pourquoi": "Chery lance un pick-up hybride Diesel de plus de 1 300 km d'autonomie pour concurrencer BYD."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "f1",
@@ -73,8 +48,17 @@
       {
         "id": "padel",
         "nom": "Padel",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Selon Padel Magazine, le joueur le plus efficace au smash en 2026 est un Brésilien, devant Tapia, Coello et Galán.",
+        "actus": [
+          {
+            "titre": "Ni Tapia, ni Coello, ni Galán, le joueur le plus efficace au smash en 2026 est brésilien !",
+            "source": "Padel Magazine",
+            "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWRYRFhlbXByaDEtRUExSldKYVBWVHRzMklOZ3NYYUpBbkh6S3RGMUxEb2VhbzkyNDlLUF8yczd5T19FOWt1cl94UEpibFZTOVJrZWVfZnVqMjczTXloTTVKQmVMZnFHLUtlbWlMcUlhc2ZXQ0hpcXNCLTJOdUpyNE5hZE9DLUU?oc=5",
+            "date": "2026-12-27T06:16:00+00:00",
+            "importance": 3,
+            "pourquoi": "Statistique de la saison 2026 sur le smash, qui place un Brésilien devant Coello, Tapia et Galán."
+          }
+        ]
       },
       {
         "id": "wec",
@@ -99,15 +83,15 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "Au lendemain de Noël, la revente des cadeaux démarre, dans un contexte de pouvoir d'achat en berne selon Boursorama.",
+        "resume": "La revente des cadeaux de Noël démarre, dans un contexte de pouvoir d'achat en berne. Ce comportement de consommation après les fêtes reflète la pression qui pèse sur le budget des ménages.",
         "actus": [
           {
             "titre": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
             "source": "Boursorama",
             "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLWhLY0JpRWRxN1FwOUR3N2tCT2FrMHBqTmEteHZkUGstNnB6SGI1WFM3c0JsMjdtckpBWDZxTjlfSGR4X0djT1dVakhuNHdmWEJiQlFRWTMwNVp2V2NqZVpRWm1sMnByVUotdEEyTml2eU4xZGxyaVZoSjV6UDZJOXBEVkxILUg1ZWwyaENBSTVVdkVRSk4yTzZlZ19FVXNWUUsyMnJ0dmtiUzBpQW1SSlhXejdpSkE5TUJVdGtXakpvVktmaDNadTlyZjh0d0FnNU1BWHg4TVE4MWg4bXQ1eHRoZS1kM2oydkh1aWR5WnQ2Z1BHbUHSAfsBQVVfeXFMTWJCSmRKTF9VSTVHUGRrTThvTS1kU3QyR2I5WjdBYnJUVzF5N0pnQXFJV0RmYjJnWjctV193eVRBbXRxZDNWaXlGdDloOHVkT0hJeVFIazU1STdSRDNXLXRMSnlrdFI0N1ZsNHh2S2xta3dqejl4dElNczNINlRmc3J0Wm5aVHQtNlZubVNuWFktUEJ5ZHpfWElVZW1zcFEtVmFra08zbm5ZMnc2LTA5WmR6UFJMQ3k0MV9oSU1kWURydGxlYmdEZ0NUWnRkWWRGMEh4cGxMZExBUTJHVF9KMVdMXzhiZ050TjNidnk5dEVfWU5JVE1JR1poZ28?oc=5",
-            "date": "2026-12-25T12:03:18+00:00",
+            "date": "2026-12-26T08:52:00+00:00",
             "importance": 2,
-            "pourquoi": "Illustre un comportement de consommation des ménages après Noël, sur fond de pouvoir d'achat dégradé."
+            "pourquoi": "Elle illustre un effet concret du pouvoir d'achat en berne sur les comportements de consommation après Noël."
           }
         ]
       }
@@ -115,63 +99,53 @@
   },
   "accueil": {
     "une": {
-      "titre": "Après Hyundai, BYD vient de dépasser Kia en Europe et ce n'est pas grâce à ses voitures électriques",
-      "source": "Auto Plus",
-      "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVGxzaWxCY0hmdThrcHNQNFN6cWZoWVRUdDQxWlJGWERXaWJTNGZXd2hFTFo4enhzZzJWVjVydmU1RHNSZEN5dFJmX3ZzV0NjMUxqWEJ6enZNdU03Mm42My1vVkxWNWI5emtzaUJXdjhMV0ZrWTdJMXItZlhYNURMQUlGUVRzR0RleGVKTkEwOWtEdHBQejh4SzBNd1p6X3hlN0pWdTRKMkUxU0lNR3YwcUN0bUdoOGp4a05ZbmJCd01DcHdHbTg1SC1yRHE4Wl9jdWFDLVdld0U1UEFU?oc=5",
-      "date": "2026-12-26T07:15:09+00:00",
-      "importance": 5,
-      "pourquoi": "BYD passe devant Kia sur le marché européen, après Hyundai, ce qui marque sa progression.",
-      "sujet": "Automobile (autres segments)",
+      "titre": "Une Ferrari Luce vendue 40 millions de dollars aux enchères",
+      "source": "Motor1.com France",
+      "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVU3aEtGQjBrNU9GSGpVSmoxX2tJNzJQWEZZSFhCam9NdkVKQmZ4OE1BVU1MRG9hMFJ3SVZBOVJrNG9zTEdTMTNvOWFBeVF2dVhWYzBtbWJBSjFvZ1lKMUlGcWEwcUZ0SWc1cHVPamdkMWZrMDRxWUtKRk8ydU1oV0pLb25SMWRENk15M0pCUEs?oc=5",
+      "date": "2026-12-26T12:26:14+00:00",
+      "importance": 4,
+      "pourquoi": "Une Ferrari Luce atteint 40 millions de dollars aux enchères, un signal fort pour l'image et la valeur de la marque.",
+      "sujet": "Automobile premium",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "« C'est le choix des passionnés » : le PDG américain de Porsche sur la boîte manuelle et l'avenir",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUnBFYTROTlVoVm1KR3RvNFNYdW85dkF0MW9hQWNkaXBFN2lFZUF2U0xYREVlX0hhOFhOXzRwM1FGdnlLeDROUWRjOGFjSzZzWWNTRHRtLTFnbGRJbHFJVXl2dHpzTDg5a0luVHgyYTNGSmpmYjMteHRlNS1zMmJmSkt4QkdNdzJhQVpGMm15SDkwMFRPWm5j?oc=5",
-        "date": "2026-12-25T16:33:21+00:00",
-        "importance": 4,
-        "pourquoi": "Le dirigeant de Porsche en Amérique du Nord se positionne sur la boîte manuelle et l'avenir de la marque, ce qui éclaire sa stratégie produit.",
-        "sujet": "Automobile premium",
+        "titre": "Ni Tapia, ni Coello, ni Galán, le joueur le plus efficace au smash en 2026 est brésilien !",
+        "source": "Padel Magazine",
+        "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWRYRFhlbXByaDEtRUExSldKYVBWVHRzMklOZ3NYYUpBbkh6S3RGMUxEb2VhbzkyNDlLUF8yczd5T19FOWt1cl94UEpibFZTOVJrZWVfZnVqMjczTXloTTVKQmVMZnFHLUtlbWlMcUlhc2ZXQ0hpcXNCLTJOdUpyNE5hZE9DLUU?oc=5",
+        "date": "2026-12-27T06:16:00+00:00",
+        "importance": 3,
+        "pourquoi": "Statistique de la saison 2026 sur le smash, qui place un Brésilien devant Coello, Tapia et Galán.",
+        "sujet": "Padel",
         "rubrique": "auto_sport"
       },
       {
         "titre": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
         "source": "Boursorama",
         "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLWhLY0JpRWRxN1FwOUR3N2tCT2FrMHBqTmEteHZkUGstNnB6SGI1WFM3c0JsMjdtckpBWDZxTjlfSGR4X0djT1dVakhuNHdmWEJiQlFRWTMwNVp2V2NqZVpRWm1sMnByVUotdEEyTml2eU4xZGxyaVZoSjV6UDZJOXBEVkxILUg1ZWwyaENBSTVVdkVRSk4yTzZlZ19FVXNWUUsyMnJ0dmtiUzBpQW1SSlhXejdpSkE5TUJVdGtXakpvVktmaDNadTlyZjh0d0FnNU1BWHg4TVE4MWg4bXQ1eHRoZS1kM2oydkh1aWR5WnQ2Z1BHbUHSAfsBQVVfeXFMTWJCSmRKTF9VSTVHUGRrTThvTS1kU3QyR2I5WjdBYnJUVzF5N0pnQXFJV0RmYjJnWjctV193eVRBbXRxZDNWaXlGdDloOHVkT0hJeVFIazU1STdSRDNXLXRMSnlrdFI0N1ZsNHh2S2xta3dqejl4dElNczNINlRmc3J0Wm5aVHQtNlZubVNuWFktUEJ5ZHpfWElVZW1zcFEtVmFra08zbm5ZMnc2LTA5WmR6UFJMQ3k0MV9oSU1kWURydGxlYmdEZ0NUWnRkWWRGMEh4cGxMZExBUTJHVF9KMVdMXzhiZ050TjNidnk5dEVfWU5JVE1JR1poZ28?oc=5",
-        "date": "2026-12-25T12:03:18+00:00",
+        "date": "2026-12-26T08:52:00+00:00",
         "importance": 2,
-        "pourquoi": "Illustre un comportement de consommation des ménages après Noël, sur fond de pouvoir d'achat dégradé.",
+        "pourquoi": "Elle illustre un effet concret du pouvoir d'achat en berne sur les comportements de consommation après Noël.",
         "sujet": "Pouvoir d'achat des Français",
         "rubrique": "finance"
       },
       {
-        "titre": "Noms, téléphones, plaques, les données de clients Renault volées chez un prestataire",
-        "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYksxN1l4d08wRm4wX0R6TWZPUDN6RnJVZHIxTVpKaHdtQk5la2dWVXVjSnZKWkJGQklKRnRadTBNVF8tTzhYOW51am9vYm0yN3p5dko3NldLeHpIYzJKMm5BdlNxUGNOTlBWNDJBNXNKenhDZWJyRk9uREhlZHFKMzkyVUFzcmJObHdzSm1qMUNrTjJmbEJOdDNGRFJaRE45bldqcmpVZmdTMU0zb3o1RnhEUzdNaXlhaEktcnhCZlB5N3E5ZTRn?oc=5",
-        "date": "2026-12-25T16:30:44+00:00",
-        "importance": 4,
-        "pourquoi": "Des données de clients Renault (noms, téléphones, plaques) ont été volées chez un prestataire.",
-        "sujet": "Automobile (autres segments)",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Plus de 300 voitures BYD endommagées en Espagne avant même d'avoir rejoint les concessions",
-        "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVd4NVpUVl9TQlpHa0lnb0FMbG5IWkYtMTd4Xy1RVUo2NmFQZklrbVMxWnNMck5IOGU0UnZSclB0cEllYjFVSmFhLU5mZHlmeGI2Y0ctajhZS3k1b2RFdGhsTVNZS2lwM2JQT1EtZEhKMEFUb3JjOUJieVZmRk5fLVhTM0lKd2kxR01PSllwdmxBbHVMR3ZSY0JBcUdNVHI0czVOT3N5N2diNGExTzAtNHVraFpHcEh1MFBXdXRqYW9Zb2FBUVBIeVFBdjRzSzUySkE?oc=5",
-        "date": "2026-12-25T14:45:26+00:00",
-        "importance": 3,
-        "pourquoi": "Plus de 300 BYD ont été abîmées en Espagne avant d'arriver en concession, ce qui pèse sur la logistique de la marque.",
-        "sujet": "Automobile (autres segments)",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "La Ferrari 550 Maranello est de retour (et a perdu son toit)",
+        "titre": "Porsche Taycan - Nouvelles fonctionnalités et nouvelles couleurs",
         "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yTmpKbjFlY3piQm43NDZwX0ltM3UtSFFLcHRUUzR3S3d2elh4THBCdmNrZWJhZWNFbENSUHVPdUJ3cjRBRnBLcE9BaUJubUhmV2FBaHpZY1UyVUxHNTFyOTNMdFR6UkprdGFmTkRMLXFHc3c?oc=5",
-        "date": "2026-12-25T08:03:12+00:00",
+        "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOFVtQVA5RTdVeHVZZUdsck5vVi0zd0ZGZGQ1NWJVcG1kcWNjZm5WU0g4Nm5Gd25NTlpfbjh3SVBqYmswTzVtQnlzUU02T1RXQlRtLS1vaTJ1cG1TTFRUVF82TkotdVVjSDRUYXk5RHJnY2NhV2kwdm9wTUw0UGlDcg?oc=5",
+        "date": "2026-12-26T08:15:38+00:00",
+        "importance": 4,
+        "pourquoi": "Porsche met à jour la Taycan avec de nouvelles fonctionnalités et couleurs, ce qui concerne son offre électrique.",
+        "sujet": "Automobile premium",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "La Porsche 911 continue d’être la reine incontestée des sportives",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZNZWhXa1E4YXBHZ00yWjYteXRRTHY2TUpweUhPeEVrWGhjbnhzREtnQURJYi1XUXM0VDVVNC1pbGhjdTB3Q3dyU3lFVXA5NmtWYnN3MjVqVzFrWjVTTXlKeDVhUjc1ZEJiTXlNajFrcEpBWUhMdjVpOWZSMy1ocGdyaHZxV2JPem1WMGZIRDVhZw?oc=5",
+        "date": "2026-12-26T13:09:21+00:00",
         "importance": 3,
-        "pourquoi": "Une Ferrari 550 Maranello revient sans toit, signe d'un intérêt actuel pour les Ferrari classiques.",
+        "pourquoi": "La Porsche 911 conserve sa position de référence parmi les sportives.",
         "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       }
