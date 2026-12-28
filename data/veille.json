@@ -1,43 +1,68 @@
 {
-  "genere_le": "2026-12-27T07:32:22.668178+00:00",
+  "genere_le": "2026-12-28T07:58:07.988386+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Une Ferrari Luce a été vendue 40 millions de dollars aux enchères. Porsche enrichit la Taycan de nouvelles fonctionnalités et de nouvelles couleurs, tandis que la 911 reste présentée comme la référence des sportives.",
+        "resume": "Ferrari a ses carnets de commandes remplis jusqu'en 2027, et Porsche cède une partie de son empire au groupe Tata. Côté performance, Czinger vise le record du Nürburgring détenu par la Mercedes-AMG One, et la Lamborghini Temerario Spyder est opposée à la Ferrari 296 GTS.",
         "actus": [
           {
-            "titre": "Une Ferrari Luce vendue 40 millions de dollars aux enchères",
+            "titre": "Ferrari affiche complet jusqu'en 2027",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVU3aEtGQjBrNU9GSGpVSmoxX2tJNzJQWEZZSFhCam9NdkVKQmZ4OE1BVU1MRG9hMFJ3SVZBOVJrNG9zTEdTMTNvOWFBeVF2dVhWYzBtbWJBSjFvZ1lKMUlGcWEwcUZ0SWc1cHVPamdkMWZrMDRxWUtKRk8ydU1oV0pLb25SMWRENk15M0pCUEs?oc=5",
-            "date": "2026-12-26T12:26:14+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUEp1X01FekdlV2lJYlc4RmxjSlpBV0N2bGVOWXlnVUsyQlROSm1YY0kydFQ0NDducHBHbVFQemk3U2JWZHJUNmdUWC0yU3c2dVpIQUxETWltekFocC0wcnhHOVhrRXlubmtMWUpBeExoU0dscXN3OUxwTUM?oc=5",
+            "date": "2026-12-27T14:39:16+00:00",
             "importance": 4,
-            "pourquoi": "Une Ferrari Luce atteint 40 millions de dollars aux enchères, un signal fort pour l'image et la valeur de la marque."
+            "pourquoi": "Le carnet de commandes de Ferrari est plein jusqu'en 2027, ce qui éclaire la visibilité de la marque sur le marché."
           },
           {
-            "titre": "Porsche Taycan - Nouvelles fonctionnalités et nouvelles couleurs",
+            "titre": "Porsche vend une partie de son empire au groupe Tata",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOFVtQVA5RTdVeHVZZUdsck5vVi0zd0ZGZGQ1NWJVcG1kcWNjZm5WU0g4Nm5Gd25NTlpfbjh3SVBqYmswTzVtQnlzUU02T1RXQlRtLS1vaTJ1cG1TTFRUVF82TkotdVVjSDRUYXk5RHJnY2NhV2kwdm9wTUw0UGlDcg?oc=5",
-            "date": "2026-12-26T08:15:38+00:00",
-            "importance": 4,
-            "pourquoi": "Porsche met à jour la Taycan avec de nouvelles fonctionnalités et couleurs, ce qui concerne son offre électrique."
+            "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PaDRPcFhucEdRRVE3eTBSalY3X1F0cFJlVzE1Q04tN0p3bEpqMktkdXlROWIzclpzWmFKVVAwQzItMHVIY0hJV3pWSjFSUDlLNkpLcWEzeWIyZS1LZHpuS3JsbjBPYVNPYjhsUGVhQnRQUDA4YmptOXlFWkVKZw?oc=5",
+            "date": "2026-12-27T12:02:12+00:00",
+            "importance": 5,
+            "pourquoi": "Porsche cède une partie de son empire au groupe Tata, un mouvement stratégique majeur pour la marque."
           },
           {
-            "titre": "La Porsche 911 continue d’être la reine incontestée des sportives",
+            "titre": "Czinger veut prendre le record du Nürburgring à la Mercedes-AMG One",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZNZWhXa1E4YXBHZ00yWjYteXRRTHY2TUpweUhPeEVrWGhjbnhzREtnQURJYi1XUXM0VDVVNC1pbGhjdTB3Q3dyU3lFVXA5NmtWYnN3MjVqVzFrWjVTTXlKeDVhUjc1ZEJiTXlNajFrcEpBWUhMdjVpOWZSMy1ocGdyaHZxV2JPem1WMGZIRDVhZw?oc=5",
-            "date": "2026-12-26T13:09:21+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1dLOWVhM1k4amVadGdkeEFxTTVEU05QU1pva3U4QnRmX1l3cWhIT3h0Z3JDUEhKXzNlcFFMVUUzZFNUWlV2VjBtT2xwTkZITzk3QU9CWXNaZWgyYWNFbG0zOUhwSUp4TUM0Q1pUZkIxUzFQWEpXZDdvLTFaVDFJeDdoQjQ?oc=5",
+            "date": "2026-12-27T11:07:53+00:00",
             "importance": 3,
-            "pourquoi": "La Porsche 911 conserve sa position de référence parmi les sportives."
+            "pourquoi": "Czinger veut battre la Mercedes-AMG One au Nürburgring, signe de la concurrence sur les hypercars."
+          },
+          {
+            "titre": "L'homme qui a conçu la Ferrari Enzo vient de créer sa propre supercar V12",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lQzlrT2huUGtyT0xmUmdxb3lMODB2UDNPaVdHRmY0X2Eyb2NWTFRtZ0IyNlljTkozT3dYekMzOEhjQXdPQ2ZCQWFOdjFpN3VtdFA5R3VjdklwYm55bWJsNmwwNTU0c3NMX2IyYV9EZGdUYzZzbmFpY055QmY?oc=5",
+            "date": "2026-12-27T13:57:32+00:00",
+            "importance": 3,
+            "pourquoi": "Le concepteur de la Ferrari Enzo lance sa propre supercar V12, un nouvel entrant sur le haut de gamme."
+          },
+          {
+            "titre": "Lamborghini Temerario Spyder contre Ferrari 296 GTS, duel de supercars \"ouvertes\"",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT25oR2N2QjNlTzlOTXZrSjJubVVvdVZuU2VFb09zb21jVDQta2FrQ2dEVDZXeTNiVDA5LTRPSGY4XzRvc3k0OGFjVEFtNnVWRHI1Q0kzcWwtVzFqUHZKZlozRUNUWEM2YnRKSEpxcHZGNDR3V2xHZmdEb3BKS05pcnFORWZPQkg2Wl9NNlBucw?oc=5",
+            "date": "2026-12-28T07:20:24+00:00",
+            "importance": 2,
+            "pourquoi": "Duel entre la Lamborghini Temerario Spyder et la Ferrari 296 GTS, deux supercars découvrables concurrentes."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "L'Alpine A390 connaît des ennuis : certains propriétaires risquent de ne pas pouvoir utiliser leur véhicule pendant longtemps.",
+        "actus": [
+          {
+            "titre": "Le sort s’acharne sur l’Alpine A390, dont certains propriétaires risquent de ne pas pouvoir l'utiliser pendant longtemps",
+            "source": "Caradisiac",
+            "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYTVqRWN1bU5Rakd0ZXc4WmY4WWNvS0FsZmJDWmdhS3VnV2JqazY5NHFqcGhyTFNVMzNsRjBOX2plYWhGTXhfVXF0QURTS1dCNGg5TExIWndwOHlyMkNNXzhCREl5VHd3YzNzTk1kdGRsZHJBajZ2YV93NDV1b1g0NGxtRmN0LWNORjlGS21WT2ZNX2Z6cW9BZVZnZ3RoTTRGeGtTSWtHQWduUFZWaWZNZF9tTVUyRkhocEFrcVRDT2R5QXB6NHRsWG9JZDhfZlpFSVMzUU43Z1p3VjBUYTdsd1R4Z09kenh1VjdyRUt3?oc=5",
+            "date": "2026-12-28T06:00:00+00:00",
+            "importance": 4,
+            "pourquoi": "Des propriétaires d'Alpine A390 pourraient rester longtemps sans pouvoir utiliser leur voiture, ce qui touche directement un modèle clé de la gamme Alpine."
+          }
+        ]
       },
       {
         "id": "f1",
@@ -48,17 +73,8 @@
       {
         "id": "padel",
         "nom": "Padel",
-        "resume": "Selon Padel Magazine, le joueur le plus efficace au smash en 2026 est un Brésilien, devant Tapia, Coello et Galán.",
-        "actus": [
-          {
-            "titre": "Ni Tapia, ni Coello, ni Galán, le joueur le plus efficace au smash en 2026 est brésilien !",
-            "source": "Padel Magazine",
-            "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWRYRFhlbXByaDEtRUExSldKYVBWVHRzMklOZ3NYYUpBbkh6S3RGMUxEb2VhbzkyNDlLUF8yczd5T19FOWt1cl94UEpibFZTOVJrZWVfZnVqMjczTXloTTVKQmVMZnFHLUtlbWlMcUlhc2ZXQ0hpcXNCLTJOdUpyNE5hZE9DLUU?oc=5",
-            "date": "2026-12-27T06:16:00+00:00",
-            "importance": 3,
-            "pourquoi": "Statistique de la saison 2026 sur le smash, qui place un Brésilien devant Coello, Tapia et Galán."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "wec",
@@ -71,8 +87,17 @@
       {
         "id": "credit",
         "nom": "Crédit",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Le taux d'endettement maximal de 35 % est maintenu pour le crédit immobilier.",
+        "actus": [
+          {
+            "titre": "Crédit immobilier : le taux d’endettement maximal de 35 % maintenu",
+            "source": "Boursorama",
+            "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOGVMY0hKbjkxaGZuZjVaV1JiaGdHeFVFYnZoQXFsNk9mMlpWaUw5Y1NER3hZRTBkX1lEQzV5MEpXRHlfMnhyMVdwOThzNHVyVldKemUteE5rNGkxWHV0WEJOUHZOTVN4RTBTQXhOZW9ZMEMtelRYSzU4TTc0VDVha0VpUlppRHZfUGpNeTNwM2M5NmU1dFVTbDlZdWlyb3gwanc0a2xxUEpLQndEN2VEcnFVS1VFOWJ0MWVPRFh2Njg5ajNULXgtYzR4R3NiZEtHT3kyQkZ1dVpibW9O?oc=5",
+            "date": "2026-12-28T07:30:15+00:00",
+            "importance": 4,
+            "pourquoi": "Le maintien du plafond de 35 % fixe les conditions d'accès au crédit immobilier pour les ménages français."
+          }
+        ]
       },
       {
         "id": "neobanques",
@@ -83,69 +108,70 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "La revente des cadeaux de Noël démarre, dans un contexte de pouvoir d'achat en berne. Ce comportement de consommation après les fêtes reflète la pression qui pèse sur le budget des ménages.",
-        "actus": [
-          {
-            "titre": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
-            "source": "Boursorama",
-            "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLWhLY0JpRWRxN1FwOUR3N2tCT2FrMHBqTmEteHZkUGstNnB6SGI1WFM3c0JsMjdtckpBWDZxTjlfSGR4X0djT1dVakhuNHdmWEJiQlFRWTMwNVp2V2NqZVpRWm1sMnByVUotdEEyTml2eU4xZGxyaVZoSjV6UDZJOXBEVkxILUg1ZWwyaENBSTVVdkVRSk4yTzZlZ19FVXNWUUsyMnJ0dmtiUzBpQW1SSlhXejdpSkE5TUJVdGtXakpvVktmaDNadTlyZjh0d0FnNU1BWHg4TVE4MWg4bXQ1eHRoZS1kM2oydkh1aWR5WnQ2Z1BHbUHSAfsBQVVfeXFMTWJCSmRKTF9VSTVHUGRrTThvTS1kU3QyR2I5WjdBYnJUVzF5N0pnQXFJV0RmYjJnWjctV193eVRBbXRxZDNWaXlGdDloOHVkT0hJeVFIazU1STdSRDNXLXRMSnlrdFI0N1ZsNHh2S2xta3dqejl4dElNczNINlRmc3J0Wm5aVHQtNlZubVNuWFktUEJ5ZHpfWElVZW1zcFEtVmFra08zbm5ZMnc2LTA5WmR6UFJMQ3k0MV9oSU1kWURydGxlYmdEZ0NUWnRkWWRGMEh4cGxMZExBUTJHVF9KMVdMXzhiZ050TjNidnk5dEVfWU5JVE1JR1poZ28?oc=5",
-            "date": "2026-12-26T08:52:00+00:00",
-            "importance": 2,
-            "pourquoi": "Elle illustre un effet concret du pouvoir d'achat en berne sur les comportements de consommation après Noël."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       }
     ]
   },
   "accueil": {
     "une": {
-      "titre": "Une Ferrari Luce vendue 40 millions de dollars aux enchères",
+      "titre": "Porsche vend une partie de son empire au groupe Tata",
       "source": "Motor1.com France",
-      "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVU3aEtGQjBrNU9GSGpVSmoxX2tJNzJQWEZZSFhCam9NdkVKQmZ4OE1BVU1MRG9hMFJ3SVZBOVJrNG9zTEdTMTNvOWFBeVF2dVhWYzBtbWJBSjFvZ1lKMUlGcWEwcUZ0SWc1cHVPamdkMWZrMDRxWUtKRk8ydU1oV0pLb25SMWRENk15M0pCUEs?oc=5",
-      "date": "2026-12-26T12:26:14+00:00",
-      "importance": 4,
-      "pourquoi": "Une Ferrari Luce atteint 40 millions de dollars aux enchères, un signal fort pour l'image et la valeur de la marque.",
+      "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PaDRPcFhucEdRRVE3eTBSalY3X1F0cFJlVzE1Q04tN0p3bEpqMktkdXlROWIzclpzWmFKVVAwQzItMHVIY0hJV3pWSjFSUDlLNkpLcWEzeWIyZS1LZHpuS3JsbjBPYVNPYjhsUGVhQnRQUDA4YmptOXlFWkVKZw?oc=5",
+      "date": "2026-12-27T12:02:12+00:00",
+      "importance": 5,
+      "pourquoi": "Porsche cède une partie de son empire au groupe Tata, un mouvement stratégique majeur pour la marque.",
       "sujet": "Automobile premium",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "Ni Tapia, ni Coello, ni Galán, le joueur le plus efficace au smash en 2026 est brésilien !",
-        "source": "Padel Magazine",
-        "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWRYRFhlbXByaDEtRUExSldKYVBWVHRzMklOZ3NYYUpBbkh6S3RGMUxEb2VhbzkyNDlLUF8yczd5T19FOWt1cl94UEpibFZTOVJrZWVfZnVqMjczTXloTTVKQmVMZnFHLUtlbWlMcUlhc2ZXQ0hpcXNCLTJOdUpyNE5hZE9DLUU?oc=5",
-        "date": "2026-12-27T06:16:00+00:00",
-        "importance": 3,
-        "pourquoi": "Statistique de la saison 2026 sur le smash, qui place un Brésilien devant Coello, Tapia et Galán.",
-        "sujet": "Padel",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Cadeaux de Noël : la revente démarre, sur fond de pouvoir d'achat en berne",
+        "titre": "Crédit immobilier : le taux d’endettement maximal de 35 % maintenu",
         "source": "Boursorama",
-        "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLWhLY0JpRWRxN1FwOUR3N2tCT2FrMHBqTmEteHZkUGstNnB6SGI1WFM3c0JsMjdtckpBWDZxTjlfSGR4X0djT1dVakhuNHdmWEJiQlFRWTMwNVp2V2NqZVpRWm1sMnByVUotdEEyTml2eU4xZGxyaVZoSjV6UDZJOXBEVkxILUg1ZWwyaENBSTVVdkVRSk4yTzZlZ19FVXNWUUsyMnJ0dmtiUzBpQW1SSlhXejdpSkE5TUJVdGtXakpvVktmaDNadTlyZjh0d0FnNU1BWHg4TVE4MWg4bXQ1eHRoZS1kM2oydkh1aWR5WnQ2Z1BHbUHSAfsBQVVfeXFMTWJCSmRKTF9VSTVHUGRrTThvTS1kU3QyR2I5WjdBYnJUVzF5N0pnQXFJV0RmYjJnWjctV193eVRBbXRxZDNWaXlGdDloOHVkT0hJeVFIazU1STdSRDNXLXRMSnlrdFI0N1ZsNHh2S2xta3dqejl4dElNczNINlRmc3J0Wm5aVHQtNlZubVNuWFktUEJ5ZHpfWElVZW1zcFEtVmFra08zbm5ZMnc2LTA5WmR6UFJMQ3k0MV9oSU1kWURydGxlYmdEZ0NUWnRkWWRGMEh4cGxMZExBUTJHVF9KMVdMXzhiZ050TjNidnk5dEVfWU5JVE1JR1poZ28?oc=5",
-        "date": "2026-12-26T08:52:00+00:00",
-        "importance": 2,
-        "pourquoi": "Elle illustre un effet concret du pouvoir d'achat en berne sur les comportements de consommation après Noël.",
-        "sujet": "Pouvoir d'achat des Français",
+        "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOGVMY0hKbjkxaGZuZjVaV1JiaGdHeFVFYnZoQXFsNk9mMlpWaUw5Y1NER3hZRTBkX1lEQzV5MEpXRHlfMnhyMVdwOThzNHVyVldKemUteE5rNGkxWHV0WEJOUHZOTVN4RTBTQXhOZW9ZMEMtelRYSzU4TTc0VDVha0VpUlppRHZfUGpNeTNwM2M5NmU1dFVTbDlZdWlyb3gwanc0a2xxUEpLQndEN2VEcnFVS1VFOWJ0MWVPRFh2Njg5ajNULXgtYzR4R3NiZEtHT3kyQkZ1dVpibW9O?oc=5",
+        "date": "2026-12-28T07:30:15+00:00",
+        "importance": 4,
+        "pourquoi": "Le maintien du plafond de 35 % fixe les conditions d'accès au crédit immobilier pour les ménages français.",
+        "sujet": "Crédit",
         "rubrique": "finance"
       },
       {
-        "titre": "Porsche Taycan - Nouvelles fonctionnalités et nouvelles couleurs",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOFVtQVA5RTdVeHVZZUdsck5vVi0zd0ZGZGQ1NWJVcG1kcWNjZm5WU0g4Nm5Gd25NTlpfbjh3SVBqYmswTzVtQnlzUU02T1RXQlRtLS1vaTJ1cG1TTFRUVF82TkotdVVjSDRUYXk5RHJnY2NhV2kwdm9wTUw0UGlDcg?oc=5",
-        "date": "2026-12-26T08:15:38+00:00",
+        "titre": "Le sort s’acharne sur l’Alpine A390, dont certains propriétaires risquent de ne pas pouvoir l'utiliser pendant longtemps",
+        "source": "Caradisiac",
+        "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYTVqRWN1bU5Rakd0ZXc4WmY4WWNvS0FsZmJDWmdhS3VnV2JqazY5NHFqcGhyTFNVMzNsRjBOX2plYWhGTXhfVXF0QURTS1dCNGg5TExIWndwOHlyMkNNXzhCREl5VHd3YzNzTk1kdGRsZHJBajZ2YV93NDV1b1g0NGxtRmN0LWNORjlGS21WT2ZNX2Z6cW9BZVZnZ3RoTTRGeGtTSWtHQWduUFZWaWZNZF9tTVUyRkhocEFrcVRDT2R5QXB6NHRsWG9JZDhfZlpFSVMzUU43Z1p3VjBUYTdsd1R4Z09kenh1VjdyRUt3?oc=5",
+        "date": "2026-12-28T06:00:00+00:00",
         "importance": 4,
-        "pourquoi": "Porsche met à jour la Taycan avec de nouvelles fonctionnalités et couleurs, ce qui concerne son offre électrique.",
+        "pourquoi": "Des propriétaires d'Alpine A390 pourraient rester longtemps sans pouvoir utiliser leur voiture, ce qui touche directement un modèle clé de la gamme Alpine.",
+        "sujet": "Automobile (autres segments)",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "Ferrari affiche complet jusqu'en 2027",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUEp1X01FekdlV2lJYlc4RmxjSlpBV0N2bGVOWXlnVUsyQlROSm1YY0kydFQ0NDducHBHbVFQemk3U2JWZHJUNmdUWC0yU3c2dVpIQUxETWltekFocC0wcnhHOVhrRXlubmtMWUpBeExoU0dscXN3OUxwTUM?oc=5",
+        "date": "2026-12-27T14:39:16+00:00",
+        "importance": 4,
+        "pourquoi": "Le carnet de commandes de Ferrari est plein jusqu'en 2027, ce qui éclaire la visibilité de la marque sur le marché.",
         "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "La Porsche 911 continue d’être la reine incontestée des sportives",
+        "titre": "L'homme qui a conçu la Ferrari Enzo vient de créer sa propre supercar V12",
         "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTlZNZWhXa1E4YXBHZ00yWjYteXRRTHY2TUpweUhPeEVrWGhjbnhzREtnQURJYi1XUXM0VDVVNC1pbGhjdTB3Q3dyU3lFVXA5NmtWYnN3MjVqVzFrWjVTTXlKeDVhUjc1ZEJiTXlNajFrcEpBWUhMdjVpOWZSMy1ocGdyaHZxV2JPem1WMGZIRDVhZw?oc=5",
-        "date": "2026-12-26T13:09:21+00:00",
+        "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lQzlrT2huUGtyT0xmUmdxb3lMODB2UDNPaVdHRmY0X2Eyb2NWTFRtZ0IyNlljTkozT3dYekMzOEhjQXdPQ2ZCQWFOdjFpN3VtdFA5R3VjdklwYm55bWJsNmwwNTU0c3NMX2IyYV9EZGdUYzZzbmFpY055QmY?oc=5",
+        "date": "2026-12-27T13:57:32+00:00",
         "importance": 3,
-        "pourquoi": "La Porsche 911 conserve sa position de référence parmi les sportives.",
+        "pourquoi": "Le concepteur de la Ferrari Enzo lance sa propre supercar V12, un nouvel entrant sur le haut de gamme.",
+        "sujet": "Automobile premium",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "Czinger veut prendre le record du Nürburgring à la Mercedes-AMG One",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1dLOWVhM1k4amVadGdkeEFxTTVEU05QU1pva3U4QnRmX1l3cWhIT3h0Z3JDUEhKXzNlcFFMVUUzZFNUWlV2VjBtT2xwTkZITzk3QU9CWXNaZWgyYWNFbG0zOUhwSUp4TUM0Q1pUZkIxUzFQWEpXZDdvLTFaVDFJeDdoQjQ?oc=5",
+        "date": "2026-12-27T11:07:53+00:00",
+        "importance": 3,
+        "pourquoi": "Czinger veut battre la Mercedes-AMG One au Nürburgring, signe de la concurrence sur les hypercars.",
         "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       }
