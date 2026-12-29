@@ -1,80 +1,106 @@
 {
-  "genere_le": "2026-12-28T07:58:07.988386+00:00",
+  "genere_le": "2026-12-29T07:50:59.373216+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Ferrari a ses carnets de commandes remplis jusqu'en 2027, et Porsche cède une partie de son empire au groupe Tata. Côté performance, Czinger vise le record du Nürburgring détenu par la Mercedes-AMG One, et la Lamborghini Temerario Spyder est opposée à la Ferrari 296 GTS.",
+        "resume": "Porsche dévoile une création unique en hommage à l'Australie. Motor1.com France compare par ailleurs deux supercars décapotables, la Lamborghini Temerario Spyder et la Ferrari 296 GTS.",
         "actus": [
           {
-            "titre": "Ferrari affiche complet jusqu'en 2027",
+            "titre": "La dernière création unique de Porsche est un véritable hommage à l’Australie",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUEp1X01FekdlV2lJYlc4RmxjSlpBV0N2bGVOWXlnVUsyQlROSm1YY0kydFQ0NDducHBHbVFQemk3U2JWZHJUNmdUWC0yU3c2dVpIQUxETWltekFocC0wcnhHOVhrRXlubmtMWUpBeExoU0dscXN3OUxwTUM?oc=5",
-            "date": "2026-12-27T14:39:16+00:00",
-            "importance": 4,
-            "pourquoi": "Le carnet de commandes de Ferrari est plein jusqu'en 2027, ce qui éclaire la visibilité de la marque sur le marché."
-          },
-          {
-            "titre": "Porsche vend une partie de son empire au groupe Tata",
-            "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PaDRPcFhucEdRRVE3eTBSalY3X1F0cFJlVzE1Q04tN0p3bEpqMktkdXlROWIzclpzWmFKVVAwQzItMHVIY0hJV3pWSjFSUDlLNkpLcWEzeWIyZS1LZHpuS3JsbjBPYVNPYjhsUGVhQnRQUDA4YmptOXlFWkVKZw?oc=5",
-            "date": "2026-12-27T12:02:12+00:00",
-            "importance": 5,
-            "pourquoi": "Porsche cède une partie de son empire au groupe Tata, un mouvement stratégique majeur pour la marque."
-          },
-          {
-            "titre": "Czinger veut prendre le record du Nürburgring à la Mercedes-AMG One",
-            "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1dLOWVhM1k4amVadGdkeEFxTTVEU05QU1pva3U4QnRmX1l3cWhIT3h0Z3JDUEhKXzNlcFFMVUUzZFNUWlV2VjBtT2xwTkZITzk3QU9CWXNaZWgyYWNFbG0zOUhwSUp4TUM0Q1pUZkIxUzFQWEpXZDdvLTFaVDFJeDdoQjQ?oc=5",
-            "date": "2026-12-27T11:07:53+00:00",
-            "importance": 3,
-            "pourquoi": "Czinger veut battre la Mercedes-AMG One au Nürburgring, signe de la concurrence sur les hypercars."
-          },
-          {
-            "titre": "L'homme qui a conçu la Ferrari Enzo vient de créer sa propre supercar V12",
-            "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lQzlrT2huUGtyT0xmUmdxb3lMODB2UDNPaVdHRmY0X2Eyb2NWTFRtZ0IyNlljTkozT3dYekMzOEhjQXdPQ2ZCQWFOdjFpN3VtdFA5R3VjdklwYm55bWJsNmwwNTU0c3NMX2IyYV9EZGdUYzZzbmFpY055QmY?oc=5",
-            "date": "2026-12-27T13:57:32+00:00",
-            "importance": 3,
-            "pourquoi": "Le concepteur de la Ferrari Enzo lance sa propre supercar V12, un nouvel entrant sur le haut de gamme."
+            "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02YjlmaTd4R3U3eDFfVEkzUGliN09Qa2FtRTBwbk5SOU5SQTFsN25wZlVIMTlqOFVZeEVLVWgzb0NqaFllT1NqMGxRbjVqb09UaHZtam5KQTNkUHF3R251WWFIWGw4MlNGM1VLRzR3OHlhVmo5QlE?oc=5",
+            "date": "2026-12-28T08:38:10+00:00",
+            "importance": 2,
+            "pourquoi": "Porsche présente un modèle unique dédié à l'Australie, illustration de sa politique de personnalisation haut de gamme."
           },
           {
             "titre": "Lamborghini Temerario Spyder contre Ferrari 296 GTS, duel de supercars \"ouvertes\"",
             "source": "Motor1.com France",
             "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT25oR2N2QjNlTzlOTXZrSjJubVVvdVZuU2VFb09zb21jVDQta2FrQ2dEVDZXeTNiVDA5LTRPSGY4XzRvc3k0OGFjVEFtNnVWRHI1Q0kzcWwtVzFqUHZKZlozRUNUWEM2YnRKSEpxcHZGNDR3V2xHZmdEb3BKS05pcnFORWZPQkg2Wl9NNlBucw?oc=5",
-            "date": "2026-12-28T07:20:24+00:00",
+            "date": "2026-12-28T08:09:00+00:00",
             "importance": 2,
-            "pourquoi": "Duel entre la Lamborghini Temerario Spyder et la Ferrari 296 GTS, deux supercars découvrables concurrentes."
+            "pourquoi": "Le duel entre la Lamborghini Temerario Spyder et la Ferrari 296 GTS situe ces deux supercars l'une par rapport à l'autre sur le segment des modèles ouverts."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "L'Alpine A390 connaît des ennuis : certains propriétaires risquent de ne pas pouvoir utiliser leur véhicule pendant longtemps.",
+        "resume": "Renault rappelle près de 2 000 Alpine A390 pour un risque d'incendie. BYD fait parler de lui avec Hambach, avec la conduite assistée en ville sur ses petites voitures (pas pour l'Europe) et avec une comparaison de ses cellules de batterie à celles de Tesla. Chery prépare par ailleurs la QQ5, une électrique qui pourrait viser l'Europe face à la Renault 4.",
         "actus": [
           {
-            "titre": "Le sort s’acharne sur l’Alpine A390, dont certains propriétaires risquent de ne pas pouvoir l'utiliser pendant longtemps",
-            "source": "Caradisiac",
-            "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYTVqRWN1bU5Rakd0ZXc4WmY4WWNvS0FsZmJDWmdhS3VnV2JqazY5NHFqcGhyTFNVMzNsRjBOX2plYWhGTXhfVXF0QURTS1dCNGg5TExIWndwOHlyMkNNXzhCREl5VHd3YzNzTk1kdGRsZHJBajZ2YV93NDV1b1g0NGxtRmN0LWNORjlGS21WT2ZNX2Z6cW9BZVZnZ3RoTTRGeGtTSWtHQWduUFZWaWZNZF9tTVUyRkhocEFrcVRDT2R5QXB6NHRsWG9JZDhfZlpFSVMzUU43Z1p3VjBUYTdsd1R4Z09kenh1VjdyRUt3?oc=5",
-            "date": "2026-12-28T06:00:00+00:00",
+            "titre": "Rappel Alpine A390. Risque d’incendie sur près de 2 000 exemplaires du SUV électrique français",
+            "source": "L'argus",
+            "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVW41VGMyWEFIbnppaVFVRU5QdXJOTjI4ck5XcmNiYkFvVjB6VURGU2lUaUhQZzR6ZmhJVUZkWUhnM1J2eFRWT1NWLWNSdmt3WFlOdTVqZGdKSEREeGx0ZkJfdjQxc216cmVqZ2NtYzRTNDV2ZVE0VFNzYkE2WjBNYTAxaEZIRkFXTThqYWwxUWszTjFJbEtGaTlCWndvY2FHTFFaNGtWeDVLemg0aXV3RzMxTFJ4Y1dNSUNXcjVpUDh0dHZOZ3JXUUdiV0NwZ3VTSnVWbjV2M3BPNHhDUTE2M21TWQ?oc=5",
+            "date": "2026-12-28T16:08:00+00:00",
+            "importance": 5,
+            "pourquoi": "Rappel pour risque d'incendie sur près de 2 000 Alpine A390, un modèle clé de la gamme électrique Alpine."
+          },
+          {
+            "titre": "BYD à Hambach : quel choc pour l'industrie et l'électrique en France ?",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0N0U0o4QlI2S251NHktb3RzVmk1eGZWRHpTWTdTYVBKNmRrOXRDUGhWOE1XMFF5STM5U1FmcmRfVkFLTnVmQnZEaU12OGNPMDltN2dSUFo4eUQ2LWdjbWt0dXJteXRFNlVSN1dDbDJZOWoybHhCbFFwRnR3QW5iSklvY2oxbS1Jbk5ydksyRjNhR1BSU1JpTUU3XzZEeGw4RG5fWGFBODJCUk9GYXFJRQ?oc=5",
+            "date": "2026-12-28T10:50:47+00:00",
             "importance": 4,
-            "pourquoi": "Des propriétaires d'Alpine A390 pourraient rester longtemps sans pouvoir utiliser leur voiture, ce qui touche directement un modèle clé de la gamme Alpine."
+            "pourquoi": "BYD à Hambach : un enjeu pour l'industrie automobile et l'électrique en France."
+          },
+          {
+            "titre": "Chery QQ5 : une nouvelle électrique chinoise qui pourrait viser l’Europe et s'attaquer à la Renault 4",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZjg3ZU1Bb2JzVkFTVENpV21qdWduQjk1QUZmZ3czSmdqZ3JjN0tqRnc1SE9aZUF2VXI3Ry0zb3JBLXY2eW1SZ1lNcFBSSHdWa0lXWnRFaDJsLXRydkx4MmtNVlhVR1JLNTZWLV9Wd1psdkk3OVhtTDlEWEJ0dTM5X05HNS1mUGRENFdPc3YxbkZ5VkZjSlEySkdCN0c3dDhIVXV2TjNtbEk0aE1WaVNqSVhBaHNCbjhoYXFzODVma1A4aUppYkJqMXR5aVc5a2ttTGE3a08wWFo1MHJf?oc=5",
+            "date": "2026-12-28T09:53:50+00:00",
+            "importance": 3,
+            "pourquoi": "La Chery QQ5, électrique chinoise qui pourrait arriver en Europe, viserait directement la Renault 4."
+          },
+          {
+            "titre": "BYD offre la conduite assistée en ville à ses petites voitures, mais l’Europe attendra",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY08yeFJtTmRVaFhPMDR2YWVMWmxfa0JUd3lqXzE0Vzg4dHhXamk2QkFHNnh0OWhrdXR3bnhkb01YSFpENk5nSWV0TEk4MnJJR09KZlhJZ3FBWTY3blBfMzRSczFRTXg2S2dObnRiQkRuUjBDU1FwVVBJNUllcXBDOXFiSTJqeU5EVkhyMmt3b29ZMlpaM2NuLTVjLTlXNjI1MUt4bVZaS0NEems?oc=5",
+            "date": "2026-12-28T08:30:14+00:00",
+            "importance": 3,
+            "pourquoi": "BYD équipe ses petites voitures d'une conduite assistée en ville, mais pas pour l'Europe à ce stade."
+          },
+          {
+            "titre": "Des chercheurs allemands ont démonté des cellules de batteries Tesla et BYD et découvert ce qui les différencie vraiment",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQamxscWJIcE0zbjhYRktGQW9vMF8xelJWd00tT1h4M05haXFzY1JneHZyQm9VYVlfTF9YNkkwVkktRTFMMVNTRk9fLUFuR2lVdFdUUGZSZ2JMbXhuS2ZVQzJidjBRdkR4ejc3cDByT1lPTGpLV3FBdHVsZXdJbnZLNW5PUFhXV3o5VW9zSHFndmNIeEdsNUxOZk05UE80ejBFcnhpQVJNMURCWXJrZG9sNmotMkhHcGVRYlJfOXctRmNLSzFyRDVlQUxaa3VBak1OWTFJRUlzSzk2dmI4QW1vSzN4ckNZWmltdzhRbDA3R2RPbk1HeFE?oc=5",
+            "date": "2026-12-29T07:30:41+00:00",
+            "importance": 2,
+            "pourquoi": "Des chercheurs allemands comparent les cellules de batterie Tesla et BYD, ce qui éclaire la stratégie technologique de BYD."
           }
         ]
       },
       {
         "id": "f1",
         "nom": "Formule 1",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Pierre Gasly explique ce qui a freiné Alpine durant la saison 2026.",
+        "actus": [
+          {
+            "titre": "Pierre Gasly explique ce qui a freiné Alpine en 2026",
+            "source": "Motorsport.com France",
+            "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVndRa0ZOZXI5QWJYbTl0LUFQRTE1X002cTZWMFhabWtfTFZIM0NfcEdVM0tHOEpTaUpVN3pNUlZVVjhiNGItNFlnVXdKUHZHS25KTjRjandvbFNMbllCMFZWYWR3dmh4aWU1RzA2TlhYWEZfSF9MNUxYcW5GcEtlZWNHR2VzVkcxQm9nOUl4RGNSLUttSzQwbg?oc=5",
+            "date": "2026-12-28T16:37:30+00:00",
+            "importance": 3,
+            "pourquoi": "Gasly livre son analyse des difficultés d'Alpine en 2026."
+          }
+        ]
       },
       {
         "id": "padel",
         "nom": "Padel",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Pour 2027, Galán formera une paire avec Augsburger : l'Espagnol accepte de passer à droite pour affronter Tapia et Coello.",
+        "actus": [
+          {
+            "titre": "Galán / Augsburger en 2027 : l’Espagnol accepte de passer à droite pour défier Tapia et Coello",
+            "source": "Padel Magazine",
+            "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWpuY3V6V3RiVEx6eU1HcFFsWWxqNXJCQnNNRXRUU2RDTXc0dUszdzh2ZlFmb0xXNm5xTENjTURzUGstRlpVNFVqQ2NnYm8zWTFadVlpM0dENWNTTXZySTVubGwwbUhvbTBmRmlRcHNhT244OHdxYjhFM3N3OW9rUVpsa0xsaGhMMHByeXNXZFphSkNUVzZYcUlBWVVxWFVqaEdTQVhfU0JJdXp6cHdZTE9HYnZvQQ?oc=5",
+            "date": "2026-12-28T19:41:37+00:00",
+            "importance": 4,
+            "pourquoi": "Nouvelle paire Galán / Augsburger annoncée pour 2027, qui opposera Galán à Tapia et Coello, dont Arturo Coello, sur le circuit."
+          }
+        ]
       },
       {
         "id": "wec",
@@ -87,17 +113,8 @@
       {
         "id": "credit",
         "nom": "Crédit",
-        "resume": "Le taux d'endettement maximal de 35 % est maintenu pour le crédit immobilier.",
-        "actus": [
-          {
-            "titre": "Crédit immobilier : le taux d’endettement maximal de 35 % maintenu",
-            "source": "Boursorama",
-            "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOGVMY0hKbjkxaGZuZjVaV1JiaGdHeFVFYnZoQXFsNk9mMlpWaUw5Y1NER3hZRTBkX1lEQzV5MEpXRHlfMnhyMVdwOThzNHVyVldKemUteE5rNGkxWHV0WEJOUHZOTVN4RTBTQXhOZW9ZMEMtelRYSzU4TTc0VDVha0VpUlppRHZfUGpNeTNwM2M5NmU1dFVTbDlZdWlyb3gwanc0a2xxUEpLQndEN2VEcnFVS1VFOWJ0MWVPRFh2Njg5ajNULXgtYzR4R3NiZEtHT3kyQkZ1dVpibW9O?oc=5",
-            "date": "2026-12-28T07:30:15+00:00",
-            "importance": 4,
-            "pourquoi": "Le maintien du plafond de 35 % fixe les conditions d'accès au crédit immobilier pour les ménages français."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "neobanques",
@@ -108,71 +125,80 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Des Français renoncent à des soins dentaires faute de moyens, signe que la baisse du pouvoir d'achat pèse sur leurs arbitrages de dépenses de santé.",
+        "actus": [
+          {
+            "titre": "« Les besoins de soins dentaires sont là, mais la baisse du pouvoir d’achat guide les choix » : ces Français obligés de renoncer à soigner leurs dents",
+            "source": "Le Monde.fr",
+            "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNaFFkUGNEallyZVBBc2w3UEpFN3luRFFTcUFkVUVJY01YcnFOQ3l3XzVWbi01Z3NmcEtpbl9jcXZ2OHB2dVVpZXM2QUFuelZQVHl0dmpPdnp6cGc4bTM2cE03UTJ3LU5yYUZrSkR3VW5oN0MxVF9QeWFTano1aXN6TllBOG4xQmhPRlJQSXY3MHhvT0xiTmhfM3R1cTZPMEdIbDdxNF9ybGlwcmNDU1VpaUhHSkFHVUhQdGN1aDRnc2hSek43RF9UeHhwYXdra05MbnI1cDBHTHM4aHpPVUpybkZNRlpPSEQyZUxMNjhOWUY0OERSRTRtUzZwdTFPNUZUZW55cllOaFN2cUpmMGtkTVBIUWdZNHFMY21kQzRnVXNHTmRvZE9lempRV1A2YVJ1WHIyWHMyZw?oc=5",
+            "date": "2026-12-29T05:00:15+00:00",
+            "importance": 3,
+            "pourquoi": "Illustre l'effet concret de la baisse du pouvoir d'achat sur les choix de consommation des ménages, avec le renoncement aux soins dentaires."
+          }
+        ]
       }
     ]
   },
   "accueil": {
     "une": {
-      "titre": "Porsche vend une partie de son empire au groupe Tata",
-      "source": "Motor1.com France",
-      "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PaDRPcFhucEdRRVE3eTBSalY3X1F0cFJlVzE1Q04tN0p3bEpqMktkdXlROWIzclpzWmFKVVAwQzItMHVIY0hJV3pWSjFSUDlLNkpLcWEzeWIyZS1LZHpuS3JsbjBPYVNPYjhsUGVhQnRQUDA4YmptOXlFWkVKZw?oc=5",
-      "date": "2026-12-27T12:02:12+00:00",
+      "titre": "Rappel Alpine A390. Risque d’incendie sur près de 2 000 exemplaires du SUV électrique français",
+      "source": "L'argus",
+      "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVW41VGMyWEFIbnppaVFVRU5QdXJOTjI4ck5XcmNiYkFvVjB6VURGU2lUaUhQZzR6ZmhJVUZkWUhnM1J2eFRWT1NWLWNSdmt3WFlOdTVqZGdKSEREeGx0ZkJfdjQxc216cmVqZ2NtYzRTNDV2ZVE0VFNzYkE2WjBNYTAxaEZIRkFXTThqYWwxUWszTjFJbEtGaTlCWndvY2FHTFFaNGtWeDVLemg0aXV3RzMxTFJ4Y1dNSUNXcjVpUDh0dHZOZ3JXUUdiV0NwZ3VTSnVWbjV2M3BPNHhDUTE2M21TWQ?oc=5",
+      "date": "2026-12-28T16:08:00+00:00",
       "importance": 5,
-      "pourquoi": "Porsche cède une partie de son empire au groupe Tata, un mouvement stratégique majeur pour la marque.",
-      "sujet": "Automobile premium",
+      "pourquoi": "Rappel pour risque d'incendie sur près de 2 000 Alpine A390, un modèle clé de la gamme électrique Alpine.",
+      "sujet": "Automobile (autres segments)",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "Crédit immobilier : le taux d’endettement maximal de 35 % maintenu",
-        "source": "Boursorama",
-        "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOGVMY0hKbjkxaGZuZjVaV1JiaGdHeFVFYnZoQXFsNk9mMlpWaUw5Y1NER3hZRTBkX1lEQzV5MEpXRHlfMnhyMVdwOThzNHVyVldKemUteE5rNGkxWHV0WEJOUHZOTVN4RTBTQXhOZW9ZMEMtelRYSzU4TTc0VDVha0VpUlppRHZfUGpNeTNwM2M5NmU1dFVTbDlZdWlyb3gwanc0a2xxUEpLQndEN2VEcnFVS1VFOWJ0MWVPRFh2Njg5ajNULXgtYzR4R3NiZEtHT3kyQkZ1dVpibW9O?oc=5",
-        "date": "2026-12-28T07:30:15+00:00",
+        "titre": "Galán / Augsburger en 2027 : l’Espagnol accepte de passer à droite pour défier Tapia et Coello",
+        "source": "Padel Magazine",
+        "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcWpuY3V6V3RiVEx6eU1HcFFsWWxqNXJCQnNNRXRUU2RDTXc0dUszdzh2ZlFmb0xXNm5xTENjTURzUGstRlpVNFVqQ2NnYm8zWTFadVlpM0dENWNTTXZySTVubGwwbUhvbTBmRmlRcHNhT244OHdxYjhFM3N3OW9rUVpsa0xsaGhMMHByeXNXZFphSkNUVzZYcUlBWVVxWFVqaEdTQVhfU0JJdXp6cHdZTE9HYnZvQQ?oc=5",
+        "date": "2026-12-28T19:41:37+00:00",
         "importance": 4,
-        "pourquoi": "Le maintien du plafond de 35 % fixe les conditions d'accès au crédit immobilier pour les ménages français.",
-        "sujet": "Crédit",
+        "pourquoi": "Nouvelle paire Galán / Augsburger annoncée pour 2027, qui opposera Galán à Tapia et Coello, dont Arturo Coello, sur le circuit.",
+        "sujet": "Padel",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "« Les besoins de soins dentaires sont là, mais la baisse du pouvoir d’achat guide les choix » : ces Français obligés de renoncer à soigner leurs dents",
+        "source": "Le Monde.fr",
+        "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNaFFkUGNEallyZVBBc2w3UEpFN3luRFFTcUFkVUVJY01YcnFOQ3l3XzVWbi01Z3NmcEtpbl9jcXZ2OHB2dVVpZXM2QUFuelZQVHl0dmpPdnp6cGc4bTM2cE03UTJ3LU5yYUZrSkR3VW5oN0MxVF9QeWFTano1aXN6TllBOG4xQmhPRlJQSXY3MHhvT0xiTmhfM3R1cTZPMEdIbDdxNF9ybGlwcmNDU1VpaUhHSkFHVUhQdGN1aDRnc2hSek43RF9UeHhwYXdra05MbnI1cDBHTHM4aHpPVUpybkZNRlpPSEQyZUxMNjhOWUY0OERSRTRtUzZwdTFPNUZUZW55cllOaFN2cUpmMGtkTVBIUWdZNHFMY21kQzRnVXNHTmRvZE9lempRV1A2YVJ1WHIyWHMyZw?oc=5",
+        "date": "2026-12-29T05:00:15+00:00",
+        "importance": 3,
+        "pourquoi": "Illustre l'effet concret de la baisse du pouvoir d'achat sur les choix de consommation des ménages, avec le renoncement aux soins dentaires.",
+        "sujet": "Pouvoir d'achat des Français",
         "rubrique": "finance"
       },
       {
-        "titre": "Le sort s’acharne sur l’Alpine A390, dont certains propriétaires risquent de ne pas pouvoir l'utiliser pendant longtemps",
-        "source": "Caradisiac",
-        "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYTVqRWN1bU5Rakd0ZXc4WmY4WWNvS0FsZmJDWmdhS3VnV2JqazY5NHFqcGhyTFNVMzNsRjBOX2plYWhGTXhfVXF0QURTS1dCNGg5TExIWndwOHlyMkNNXzhCREl5VHd3YzNzTk1kdGRsZHJBajZ2YV93NDV1b1g0NGxtRmN0LWNORjlGS21WT2ZNX2Z6cW9BZVZnZ3RoTTRGeGtTSWtHQWduUFZWaWZNZF9tTVUyRkhocEFrcVRDT2R5QXB6NHRsWG9JZDhfZlpFSVMzUU43Z1p3VjBUYTdsd1R4Z09kenh1VjdyRUt3?oc=5",
-        "date": "2026-12-28T06:00:00+00:00",
+        "titre": "Pierre Gasly explique ce qui a freiné Alpine en 2026",
+        "source": "Motorsport.com France",
+        "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVndRa0ZOZXI5QWJYbTl0LUFQRTE1X002cTZWMFhabWtfTFZIM0NfcEdVM0tHOEpTaUpVN3pNUlZVVjhiNGItNFlnVXdKUHZHS25KTjRjandvbFNMbllCMFZWYWR3dmh4aWU1RzA2TlhYWEZfSF9MNUxYcW5GcEtlZWNHR2VzVkcxQm9nOUl4RGNSLUttSzQwbg?oc=5",
+        "date": "2026-12-28T16:37:30+00:00",
+        "importance": 3,
+        "pourquoi": "Gasly livre son analyse des difficultés d'Alpine en 2026.",
+        "sujet": "Formule 1",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "La dernière création unique de Porsche est un véritable hommage à l’Australie",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02YjlmaTd4R3U3eDFfVEkzUGliN09Qa2FtRTBwbk5SOU5SQTFsN25wZlVIMTlqOFVZeEVLVWgzb0NqaFllT1NqMGxRbjVqb09UaHZtam5KQTNkUHF3R251WWFIWGw4MlNGM1VLRzR3OHlhVmo5QlE?oc=5",
+        "date": "2026-12-28T08:38:10+00:00",
+        "importance": 2,
+        "pourquoi": "Porsche présente un modèle unique dédié à l'Australie, illustration de sa politique de personnalisation haut de gamme.",
+        "sujet": "Automobile premium",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "BYD à Hambach : quel choc pour l'industrie et l'électrique en France ?",
+        "source": "Auto Plus",
+        "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0N0U0o4QlI2S251NHktb3RzVmk1eGZWRHpTWTdTYVBKNmRrOXRDUGhWOE1XMFF5STM5U1FmcmRfVkFLTnVmQnZEaU12OGNPMDltN2dSUFo4eUQ2LWdjbWt0dXJteXRFNlVSN1dDbDJZOWoybHhCbFFwRnR3QW5iSklvY2oxbS1Jbk5ydksyRjNhR1BSU1JpTUU3XzZEeGw4RG5fWGFBODJCUk9GYXFJRQ?oc=5",
+        "date": "2026-12-28T10:50:47+00:00",
         "importance": 4,
-        "pourquoi": "Des propriétaires d'Alpine A390 pourraient rester longtemps sans pouvoir utiliser leur voiture, ce qui touche directement un modèle clé de la gamme Alpine.",
+        "pourquoi": "BYD à Hambach : un enjeu pour l'industrie automobile et l'électrique en France.",
         "sujet": "Automobile (autres segments)",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Ferrari affiche complet jusqu'en 2027",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fUEp1X01FekdlV2lJYlc4RmxjSlpBV0N2bGVOWXlnVUsyQlROSm1YY0kydFQ0NDducHBHbVFQemk3U2JWZHJUNmdUWC0yU3c2dVpIQUxETWltekFocC0wcnhHOVhrRXlubmtMWUpBeExoU0dscXN3OUxwTUM?oc=5",
-        "date": "2026-12-27T14:39:16+00:00",
-        "importance": 4,
-        "pourquoi": "Le carnet de commandes de Ferrari est plein jusqu'en 2027, ce qui éclaire la visibilité de la marque sur le marché.",
-        "sujet": "Automobile premium",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "L'homme qui a conçu la Ferrari Enzo vient de créer sa propre supercar V12",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lQzlrT2huUGtyT0xmUmdxb3lMODB2UDNPaVdHRmY0X2Eyb2NWTFRtZ0IyNlljTkozT3dYekMzOEhjQXdPQ2ZCQWFOdjFpN3VtdFA5R3VjdklwYm55bWJsNmwwNTU0c3NMX2IyYV9EZGdUYzZzbmFpY055QmY?oc=5",
-        "date": "2026-12-27T13:57:32+00:00",
-        "importance": 3,
-        "pourquoi": "Le concepteur de la Ferrari Enzo lance sa propre supercar V12, un nouvel entrant sur le haut de gamme.",
-        "sujet": "Automobile premium",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Czinger veut prendre le record du Nürburgring à la Mercedes-AMG One",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX1dLOWVhM1k4amVadGdkeEFxTTVEU05QU1pva3U4QnRmX1l3cWhIT3h0Z3JDUEhKXzNlcFFMVUUzZFNUWlV2VjBtT2xwTkZITzk3QU9CWXNaZWgyYWNFbG0zOUhwSUp4TUM0Q1pUZkIxUzFQWEpXZDdvLTFaVDFJeDdoQjQ?oc=5",
-        "date": "2026-12-27T11:07:53+00:00",
-        "importance": 3,
-        "pourquoi": "Czinger veut battre la Mercedes-AMG One au Nürburgring, signe de la concurrence sur les hypercars.",
-        "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       }
     ]
