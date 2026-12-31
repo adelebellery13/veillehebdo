@@ -1,64 +1,94 @@
 {
-  "genere_le": "2026-12-30T07:43:14.151853+00:00",
+  "genere_le": "2026-12-31T07:45:40.696332+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Une Ferrari 550 Maranello fait son retour, dans une version qui a perdu son toit.",
+        "actus": [
+          {
+            "titre": "La Ferrari 550 Maranello est de retour (et a perdu son toit)",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yTmpKbjFlY3piQm43NDZwX0ltM3UtSFFLcHRUUzR3S3d2elh4THBCdmNrZWJhZWNFbENSUHVPdUJ3cjRBRnBLcE9BaUJubUhmV2FBaHpZY1UyVUxHNTFyOTNMdFR6UkprdGFmTkRMLXFHc3c?oc=5",
+            "date": "2026-12-30T14:08:21+00:00",
+            "importance": 2,
+            "pourquoi": "Retour d'une Ferrari 550 Maranello sans toit, une information secondaire sur la marque."
+          }
+        ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "BYD est au centre de l'actualité : son nouveau SUV positionné sur le luxe atteint 10 000 unités produites en un mois et demi, et la marque propose de construire ses voitures aux États-Unis, où elle est bannie jusqu'en 2042. BYD propose aussi une conduite assistée en ville que Tesla fait payer.",
+        "resume": "Ford pourrait revenir sur le marché des petites sportives avec un modèle dérivé de l'Alpine A290, tandis que Renault étudie des électriques à 1000 km d'autonomie grâce à un moteur essence. Côté stratégie, la Clio conforte Renault dans sa « stratégie à deux jambes » après une première année, et BYD offre sa conduite autonome quand Tesla la fait payer.",
         "actus": [
           {
-            "titre": "10 000 unités produites en un mois et demi : BYD fait fort avec son nouveau SUV, pourtant positionné sur le segment du luxe !",
+            "titre": "Ford pourrait faire son retour sur le marché des petites voitures sportives, avec un modèle dérivé de l'Alpine A290",
             "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNek9xY3FGc0Y4WkdTcUJSZFB5cTdhaFlGcFRsM1dOX19CWklBWF9hRFo1c29XWW1BLXFsamJFTmhCQ2VLczRlaG1fSk5zbEFFZHdKX2Q3aWtuZXpJT2xTc2x3bU5ybnpNZHp2TDFDX3NONVBqeVJsR0QyRGlqYS1VMjRjTlZIV2NMVzFXVWhuQVJPaDBqWEduT2FrWF9lOVV3Ylh6cF9acEdvVzBNOTgwWXNKMWtiQXdoT1JSeVZQNzZWeGxKYy1CUktmb1V4dXRSdmRzaGRSd2FWRE9weXYwenhZVy1NWE9ySkMtVDNFSHJVNXUyRVZ4TXIwZjBpcjla?oc=5",
-            "date": "2026-12-29T17:00:39+00:00",
-            "importance": 4,
-            "pourquoi": "BYD produit 10 000 exemplaires de son nouveau SUV en un mois et demi, sur un segment luxe."
+            "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbjZkQVRkVWxfLWZfamJid2lCRFBpOV9XUnJYWHpXbExaWDZKbTNTYzRmYVI1aF81blJ6SnBCOTdxQ2lJbVpVaVlqbDF0Zm9vYVZMOENSNEp5XzhZVl9udlVoX0VMbDdQeERiazFFNXJ0WUpkM3M1VTEtWmRzVENGOFFtaDFIbE9yUHROR05yM09HMHpmbHpEOEZvUDRKQWplOFAtNlNETmhMU3huMWd6dzFDWHM2cG1lTERxQWtBOVE1cGFDdTQzaTNSOXpNUld3NFdvVGhxN0ZURUp4ZUtLMHlUcUlXczROaTFwMEhyVHR0WGRkTlVZ?oc=5",
+            "date": "2026-12-30T13:30:22+00:00",
+            "importance": 5,
+            "pourquoi": "Un modèle Ford dérivé de l'Alpine A290 ferait entrer la plateforme Alpine dans une logique de partage avec un autre constructeur."
           },
           {
-            "titre": "Banni des États-Unis jusqu’en 2042, BYD propose d’y construire ses voitures",
+            "titre": "Renault étudie des électriques à 1000 km d’autonomie grâce à un moteur essence",
             "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSEVRWjYzbEQwMVZqSXRIODZhNkw3WXlRZ19ZUXc2NUp6eE1kbzR4aHpxMGtGLVlNRG9yR0k0bzhXaG02ZkN2Z0ItY1hSelVsV0h1Z3EwT3hKRldjSVpBYk1Id1ktdFRSU1NjNTk1ZElpcmJXUzc1S05vRFdZcnhrSFB0b3p0RGc5TFB4Q2RaZG1jLTZCWXJEMmpZYXNac3lhUkxhdkp2dzNXQVcwRkh0Smgxbm5ESVZzQy1j?oc=5",
-            "date": "2026-12-29T16:00:55+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM196U0x2TGh4X0RlNTdQQXRhX1NOZzYwT2tCUmpmc3VtTEtmZnlyNFVDcTc3aEE3NS1rcVdxM05xYWIyTTd1S3FFNUNVTlkzd0ZEOEdVYUFXZVphSzFqNUpWWnhXX0Y5TVNCbERCaXE2cGJiMGxxMFF6d25idlF1UFZxUTY5RDZrOXFMbXBvbUV5NVVnVEo2bFNuOUp5OHljaUlZbER1Wm5ZVGREOU1UZ2p0eWEzRzZEY1l5bUduZU5XUQ?oc=5",
+            "date": "2026-12-30T12:00:16+00:00",
             "importance": 4,
-            "pourquoi": "BYD, banni des États-Unis jusqu'en 2042, propose d'y construire ses voitures."
+            "pourquoi": "Renault étudie des électriques à très grande autonomie grâce à un moteur essence, signe d'une piste technologique stratégique."
           },
           {
-            "titre": "Conduite assistée en ville : BYD offre ce que Tesla fait payer",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWNIRlBQVnZkRE5fNkpqeFNUd0dpNDl3UVZIMnkyWHZNR25SRXVaajVpRDJJYTFVQ3JWOHkydHcwMVFYejVyT0RkbXAyNTVGdGt4amp4N0x4RUxndGVGZno2TEpFNGd4dzRDMDZCamgxcnA0dGJ1LVZhVldLcXN2TkFacWRkS1Y5N0lXM0N5Z185VEl2c1BxMzZWcWdDS18wTkhsTHNEMEI0aUk?oc=5",
-            "date": "2026-12-29T09:49:20+00:00",
-            "importance": 2,
-            "pourquoi": "BYD offre une conduite assistée en ville que Tesla fait payer, un argument commercial face à Tesla."
+            "titre": "Renault Clio. Une première année qui conforte la marque dans sa « stratégie à deux jambes",
+            "source": "L'argus",
+            "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeE5iLV9HSUhHU1I3U0lhRU1SNS1xREFBVkIxbmdKWkF0RHk4d1VnbHdONF93TzZfSmNRd185LXFNVnJSY1IwSGtibnN3S3ZWZmpfYUNuaGRfdzZ0YTA2dFRmRk05bFN1cEVJaUpDWkh5RDJGSC1mSXNIaGlkdGN0TWpZa2lNUEg3ZEhuOFJ1aWhPNVgxbkIyLUZzeDVIQ3Y2TEpPbHJ2NFVIV1BwcVFxNTk3WWxBaW14eTEtdjRjczlTcU5oMFVvcU9EUTZLLWtkSTd1NU8xd0R2R3I3ZlJXck1R?oc=5",
+            "date": "2026-12-30T09:00:00+00:00",
+            "importance": 4,
+            "pourquoi": "Le bilan de la première année de la Clio éclaire la stratégie « à deux jambes » de Renault."
+          },
+          {
+            "titre": "Quand Tesla fait payer sa conduite autonome, BYD fait cadeau de la sienne",
+            "source": "Caradisiac",
+            "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3B2RDIzcGdPY1dkY0FqQk1aOEFpdE1ySzVnYjdrSEtLZUczMFVtWTcybFNreFNKQXhpX0lqTmhHUTBhZjRJRk1LZ0pHdXNTQ1Byai1TRFhDZ3VtV1NzVHpqMUdSb251Z3BtT1ZVbEF3MmpBNlJRYjlBR21OdFhrdkRMRTVXN3FLbWxVUzRZWllkMDFrNmtZQzNqcVZuakJfbTZRTjdWVl9sR2hfSVk4?oc=5",
+            "date": "2026-12-30T11:30:00+00:00",
+            "importance": 3,
+            "pourquoi": "BYD propose gratuitement sa conduite autonome là où Tesla la facture, ce qui révèle deux stratégies commerciales opposées."
           }
         ]
       },
       {
         "id": "f1",
         "nom": "Formule 1",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Synthèse indisponible.",
+        "actus": [
+          {
+            "titre": "Leclerc: Ferrari yet to push upgraded car | Formula 1®",
+            "source": "Formula 1",
+            "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3VnS2xnMnpaU3NueWs5OWlJbE9kbHo1cmV5OU9oZl9EdUtMNHkzTFlmYnloQkpUcEdQSEpuZmkyTXhqcGZzM21XaGhNNHA2T2NXc2M5ZTZWWkpzcXBIZGVrNTJoTzJyb1NWMVh0YzFmcHRhMjN5blBvN3VuSFEwd0hkVFd0ei1HbWVIejZTeTluRTZFR0sxdjhZb1JSblNxMUVwNlNyeUZ4bzZncEE?oc=5",
+            "date": "2026-12-30T15:31:04+00:00",
+            "importance": 1
+          },
+          {
+            "titre": "‘We’ll see tomorrow’ – Vasseur cautious despite Ferrari’s impressive Friday pace in Monaco",
+            "source": "Formula 1",
+            "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmhoRVFyQ0FMUVI3ZjYyVEd6VEVaRFhKYTJGQnJ5azJlRUdrWEI1Qmg2TUdXTnhtdEREdk5reUI4UXRMd2NOcWJtOGJ5Sll4cDlzNkszZVFVaWszajVjTDAyTVhsVTBiWWJJUTJlSmpjZDZoc3NFd0p4Y2dsdGhLaEZNdUZTTTVfT3JteE9GdDFaZm41MEZBaEV2SThPZnFrSXM4WHVVN2lQOWFUc3hDZHpMcnRIeE14MmR3RmFSa3c1MzNBZ3dMU2NWLUM2eHBqOEd2UXprNGhjTDg?oc=5",
+            "date": "2026-12-30T14:14:14+00:00",
+            "importance": 1
+          },
+          {
+            "titre": "Colapinto : \"On était au tapis, mais on s'est relevés\"",
+            "source": "Motorsport.com France",
+            "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnktbWRvYWFKMk1GQmNUUU50dWtHZnJHZlF3X0VvS01ZSkw5MDJKM0h5a1N4RGxuaFpqWTZ6amhqVWpIX01icTN4Q1dmaHFfNk9YdVZXNGwycXJMVjllTng0UkJZUHAxenM1YUZJLVNkb1hSalNuRUd0d01PQWdMbEZweFZvV2Uwb0Z5Q2RsRi1jNWtwbjBCVlB3?oc=5",
+            "date": "2026-12-30T14:12:14+00:00",
+            "importance": 1
+          }
+        ]
       },
       {
         "id": "padel",
         "nom": "Padel",
-        "resume": "Padel Magazine s'interroge sur le titre de MVP de la saison 2026 : Arturo Coello serait-il le joueur le plus décisif devant Agustín Tapia ?",
-        "actus": [
-          {
-            "titre": "Arturo Coello, véritable MVP de la saison 2026 devant Agustín Tapia ?",
-            "source": "Padel Magazine",
-            "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZURNcW9GeUZHVTRNSWZqOVk0VXcxemZkWFpidFBFS1AwaGFia044bE9QTU1vUGZpLWUxTThSUURuZ0Q2ZGpQZWkzQjNKVy1JSmRrZ2thdEM0a2Q0TEpSUW1GNlBSRGZUblZibTd0MlVVMXBYd1YzSTRoeEJxQWltcEpUc3Q4R3N3M0ItWjBfdE8zTUpDU2V3?oc=5",
-            "date": "2026-12-29T08:00:00+00:00",
-            "importance": 3,
-            "pourquoi": "Bilan de la saison 2026 du circuit centré sur Arturo Coello, comparé à Agustín Tapia pour le titre de MVP."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "wec",
@@ -83,50 +113,78 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Le Monde s'intéresse aux effets de la baisse du pouvoir d'achat sur les vacances des ménages.",
+        "actus": [
+          {
+            "titre": "Pouvoir d’achat en baisse : quels effets sur les vacances ?",
+            "source": "Le Monde.fr",
+            "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0pPT3htRndDbjdkWDNHWEJaeGtFMlQxYkpJMzk4cXRFME9LSDBISTJZVWVJMGc1dFR1bnE2U00xTmZIUzhITFV5dU5KR3RVb2lHWjlncS16V0tZby01SDNCODVVMnFvNW5rU2NjdnNBSHdFRVJSQWpCU2FwMV9GR1EweHFuTndqeU13ZFZaRm91bUtORkx5V012M2k4MXVDS1pwazNnVTFyWndqME9zTnF4WUVMbTQ1a2Fwdw?oc=5",
+            "date": "2026-12-30T21:40:36+00:00",
+            "importance": 2,
+            "pourquoi": "Il aborde l'impact de la baisse du pouvoir d'achat sur les dépenses de vacances des ménages."
+          }
+        ]
       }
     ]
   },
   "accueil": {
     "une": {
-      "titre": "10 000 unités produites en un mois et demi : BYD fait fort avec son nouveau SUV, pourtant positionné sur le segment du luxe !",
+      "titre": "Ford pourrait faire son retour sur le marché des petites voitures sportives, avec un modèle dérivé de l'Alpine A290",
       "source": "Auto Plus",
-      "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNek9xY3FGc0Y4WkdTcUJSZFB5cTdhaFlGcFRsM1dOX19CWklBWF9hRFo1c29XWW1BLXFsamJFTmhCQ2VLczRlaG1fSk5zbEFFZHdKX2Q3aWtuZXpJT2xTc2x3bU5ybnpNZHp2TDFDX3NONVBqeVJsR0QyRGlqYS1VMjRjTlZIV2NMVzFXVWhuQVJPaDBqWEduT2FrWF9lOVV3Ylh6cF9acEdvVzBNOTgwWXNKMWtiQXdoT1JSeVZQNzZWeGxKYy1CUktmb1V4dXRSdmRzaGRSd2FWRE9weXYwenhZVy1NWE9ySkMtVDNFSHJVNXUyRVZ4TXIwZjBpcjla?oc=5",
-      "date": "2026-12-29T17:00:39+00:00",
-      "importance": 4,
-      "pourquoi": "BYD produit 10 000 exemplaires de son nouveau SUV en un mois et demi, sur un segment luxe.",
+      "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbjZkQVRkVWxfLWZfamJid2lCRFBpOV9XUnJYWHpXbExaWDZKbTNTYzRmYVI1aF81blJ6SnBCOTdxQ2lJbVpVaVlqbDF0Zm9vYVZMOENSNEp5XzhZVl9udlVoX0VMbDdQeERiazFFNXJ0WUpkM3M1VTEtWmRzVENGOFFtaDFIbE9yUHROR05yM09HMHpmbHpEOEZvUDRKQWplOFAtNlNETmhMU3huMWd6dzFDWHM2cG1lTERxQWtBOVE1cGFDdTQzaTNSOXpNUld3NFdvVGhxN0ZURUp4ZUtLMHlUcUlXczROaTFwMEhyVHR0WGRkTlVZ?oc=5",
+      "date": "2026-12-30T13:30:22+00:00",
+      "importance": 5,
+      "pourquoi": "Un modèle Ford dérivé de l'Alpine A290 ferait entrer la plateforme Alpine dans une logique de partage avec un autre constructeur.",
       "sujet": "Automobile (autres segments)",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "Arturo Coello, véritable MVP de la saison 2026 devant Agustín Tapia ?",
-        "source": "Padel Magazine",
-        "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZURNcW9GeUZHVTRNSWZqOVk0VXcxemZkWFpidFBFS1AwaGFia044bE9QTU1vUGZpLWUxTThSUURuZ0Q2ZGpQZWkzQjNKVy1JSmRrZ2thdEM0a2Q0TEpSUW1GNlBSRGZUblZibTd0MlVVMXBYd1YzSTRoeEJxQWltcEpUc3Q4R3N3M0ItWjBfdE8zTUpDU2V3?oc=5",
-        "date": "2026-12-29T08:00:00+00:00",
-        "importance": 3,
-        "pourquoi": "Bilan de la saison 2026 du circuit centré sur Arturo Coello, comparé à Agustín Tapia pour le titre de MVP.",
-        "sujet": "Padel",
+        "titre": "Pouvoir d’achat en baisse : quels effets sur les vacances ?",
+        "source": "Le Monde.fr",
+        "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0pPT3htRndDbjdkWDNHWEJaeGtFMlQxYkpJMzk4cXRFME9LSDBISTJZVWVJMGc1dFR1bnE2U00xTmZIUzhITFV5dU5KR3RVb2lHWjlncS16V0tZby01SDNCODVVMnFvNW5rU2NjdnNBSHdFRVJSQWpCU2FwMV9GR1EweHFuTndqeU13ZFZaRm91bUtORkx5V012M2k4MXVDS1pwazNnVTFyWndqME9zTnF4WUVMbTQ1a2Fwdw?oc=5",
+        "date": "2026-12-30T21:40:36+00:00",
+        "importance": 2,
+        "pourquoi": "Il aborde l'impact de la baisse du pouvoir d'achat sur les dépenses de vacances des ménages.",
+        "sujet": "Pouvoir d'achat des Français",
+        "rubrique": "finance"
+      },
+      {
+        "titre": "La Ferrari 550 Maranello est de retour (et a perdu son toit)",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yTmpKbjFlY3piQm43NDZwX0ltM3UtSFFLcHRUUzR3S3d2elh4THBCdmNrZWJhZWNFbENSUHVPdUJ3cjRBRnBLcE9BaUJubUhmV2FBaHpZY1UyVUxHNTFyOTNMdFR6UkprdGFmTkRMLXFHc3c?oc=5",
+        "date": "2026-12-30T14:08:21+00:00",
+        "importance": 2,
+        "pourquoi": "Retour d'une Ferrari 550 Maranello sans toit, une information secondaire sur la marque.",
+        "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Banni des États-Unis jusqu’en 2042, BYD propose d’y construire ses voitures",
+        "titre": "Leclerc: Ferrari yet to push upgraded car | Formula 1®",
+        "source": "Formula 1",
+        "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3VnS2xnMnpaU3NueWs5OWlJbE9kbHo1cmV5OU9oZl9EdUtMNHkzTFlmYnloQkpUcEdQSEpuZmkyTXhqcGZzM21XaGhNNHA2T2NXc2M5ZTZWWkpzcXBIZGVrNTJoTzJyb1NWMVh0YzFmcHRhMjN5blBvN3VuSFEwd0hkVFd0ei1HbWVIejZTeTluRTZFR0sxdjhZb1JSblNxMUVwNlNyeUZ4bzZncEE?oc=5",
+        "date": "2026-12-30T15:31:04+00:00",
+        "importance": 1,
+        "sujet": "Formule 1",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "Renault étudie des électriques à 1000 km d’autonomie grâce à un moteur essence",
         "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSEVRWjYzbEQwMVZqSXRIODZhNkw3WXlRZ19ZUXc2NUp6eE1kbzR4aHpxMGtGLVlNRG9yR0k0bzhXaG02ZkN2Z0ItY1hSelVsV0h1Z3EwT3hKRldjSVpBYk1Id1ktdFRSU1NjNTk1ZElpcmJXUzc1S05vRFdZcnhrSFB0b3p0RGc5TFB4Q2RaZG1jLTZCWXJEMmpZYXNac3lhUkxhdkp2dzNXQVcwRkh0Smgxbm5ESVZzQy1j?oc=5",
-        "date": "2026-12-29T16:00:55+00:00",
+        "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM196U0x2TGh4X0RlNTdQQXRhX1NOZzYwT2tCUmpmc3VtTEtmZnlyNFVDcTc3aEE3NS1rcVdxM05xYWIyTTd1S3FFNUNVTlkzd0ZEOEdVYUFXZVphSzFqNUpWWnhXX0Y5TVNCbERCaXE2cGJiMGxxMFF6d25idlF1UFZxUTY5RDZrOXFMbXBvbUV5NVVnVEo2bFNuOUp5OHljaUlZbER1Wm5ZVGREOU1UZ2p0eWEzRzZEY1l5bUduZU5XUQ?oc=5",
+        "date": "2026-12-30T12:00:16+00:00",
         "importance": 4,
-        "pourquoi": "BYD, banni des États-Unis jusqu'en 2042, propose d'y construire ses voitures.",
+        "pourquoi": "Renault étudie des électriques à très grande autonomie grâce à un moteur essence, signe d'une piste technologique stratégique.",
         "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Conduite assistée en ville : BYD offre ce que Tesla fait payer",
-        "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWNIRlBQVnZkRE5fNkpqeFNUd0dpNDl3UVZIMnkyWHZNR25SRXVaajVpRDJJYTFVQ3JWOHkydHcwMVFYejVyT0RkbXAyNTVGdGt4amp4N0x4RUxndGVGZno2TEpFNGd4dzRDMDZCamgxcnA0dGJ1LVZhVldLcXN2TkFacWRkS1Y5N0lXM0N5Z185VEl2c1BxMzZWcWdDS18wTkhsTHNEMEI0aUk?oc=5",
-        "date": "2026-12-29T09:49:20+00:00",
-        "importance": 2,
-        "pourquoi": "BYD offre une conduite assistée en ville que Tesla fait payer, un argument commercial face à Tesla.",
+        "titre": "Renault Clio. Une première année qui conforte la marque dans sa « stratégie à deux jambes",
+        "source": "L'argus",
+        "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeE5iLV9HSUhHU1I3U0lhRU1SNS1xREFBVkIxbmdKWkF0RHk4d1VnbHdONF93TzZfSmNRd185LXFNVnJSY1IwSGtibnN3S3ZWZmpfYUNuaGRfdzZ0YTA2dFRmRk05bFN1cEVJaUpDWkh5RDJGSC1mSXNIaGlkdGN0TWpZa2lNUEg3ZEhuOFJ1aWhPNVgxbkIyLUZzeDVIQ3Y2TEpPbHJ2NFVIV1BwcVFxNTk3WWxBaW14eTEtdjRjczlTcU5oMFVvcU9EUTZLLWtkSTd1NU8xd0R2R3I3ZlJXck1R?oc=5",
+        "date": "2026-12-30T09:00:00+00:00",
+        "importance": 4,
+        "pourquoi": "Le bilan de la première année de la Clio éclaire la stratégie « à deux jambes » de Renault.",
         "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       }
