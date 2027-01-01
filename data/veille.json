@@ -1,88 +1,74 @@
 {
-  "genere_le": "2026-12-31T07:45:40.696332+00:00",
+  "genere_le": "2027-01-01T07:45:23.432793+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Une Ferrari 550 Maranello fait son retour, dans une version qui a perdu son toit.",
+        "resume": "Porsche est au cœur de l'actualité : un nouveau SUV à moteur V8 est annoncé et plusieurs 911 spéciales seraient en préparation, dans une logique de rentabilité inspirée de Ferrari. En France, une taxe de 90 000 € s'applique dès aujourd'hui sur des modèles comme la 911 et la BMW M2, et la première Ferrari électrique a été acquise pour 40 millions de dollars par un milliardaire.",
         "actus": [
           {
-            "titre": "La Ferrari 550 Maranello est de retour (et a perdu son toit)",
+            "titre": "Vous rêvez d’une Porsche 911 ou d’une BMW M2 ? Dès aujourd’hui en France, il faudra payer 90 000€ de taxe (ça fait mal)",
+            "source": "Caradisiac",
+            "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT28yS2R0ODJGVUVNUER3SmhIQmJoSTlXa2VETDZBNkNQSkZ4SGxjTjZsdEFHNnc4d3A5cXFhQXJTT1FQMl9FVjBJVWg0M0ttalNQTFA3Q3VpakpZeDdWNlVOVzd0a1dTR0liU3FiOUMtM3JxY0Z0ZGxmWURNTnJtU05wYV8yYmtGcFdBSk50VzBRYXhnMVA3UHdWb2g1NXhmcENBbzVmWTBzOTQ0NHkzUDZEclJIN3lSMUZCNTNYNmIxZHE2S29HaWtWWGtsX1NydGREWjE3eE55Y2c1ell5SklaOWpVMzJINkE?oc=5",
+            "date": "2027-01-01T06:00:00+00:00",
+            "importance": 5,
+            "pourquoi": "Une taxe de 90 000 € applicable dès aujourd'hui en France touche directement le marché des sportives premium comme la 911 et la BMW M2."
+          },
+          {
+            "titre": "Porsche prépare plusieurs 911 spéciales pour gagner beaucoup d’argent (et s’inspirer de Ferrari)",
+            "source": "Caradisiac",
+            "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlQ1VUY2XzZOdVptY0JtdV9hTGdtbUptbUUtVk5rSHJ6TVZTZjJuZF9lZnBHLTFaYVVDVTVSUXRsSjZZX1BUd19NU281UTNoX3hCbWZ0aFdCWl84YzFUQzFVcUZ6azB0c2lOOFZRb2dWLW8wZU5HZEhwSUZkZkJUX01tUDRnaXo1TGFRMi05bF9yS0VPYTRtdzJkdzJGZ0hpcHpUNzdyUnhmTWk4WC1oTko0elM3aEZybFR2R1lMMGc4STgyb01CeFlleVQ?oc=5",
+            "date": "2026-12-31T11:00:00+00:00",
+            "importance": 4,
+            "pourquoi": "La stratégie de Porsche, qui prépare plusieurs 911 spéciales pour accroître ses profits en s'inspirant de Ferrari, éclaire l'évolution du haut de gamme."
+          },
+          {
+            "titre": "Le nouveau SUV Porsche fait rugir son V8",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yTmpKbjFlY3piQm43NDZwX0ltM3UtSFFLcHRUUzR3S3d2elh4THBCdmNrZWJhZWNFbENSUHVPdUJ3cjRBRnBLcE9BaUJubUhmV2FBaHpZY1UyVUxHNTFyOTNMdFR6UkprdGFmTkRMLXFHc3c?oc=5",
-            "date": "2026-12-30T14:08:21+00:00",
-            "importance": 2,
-            "pourquoi": "Retour d'une Ferrari 550 Maranello sans toit, une information secondaire sur la marque."
+            "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByQWt1cjBvSWZyT2Q4emJ1WGZsUG4yZzFaQ3g3UUlLSDBfQU9vLUQyZVhQMVRaODRTQnUxdHVMeXdrNW50c25iVEdLRUtNMnE3THAwZndkdGIzbkJ0Qk15STFrNFpwbVQ5Q0FlQ1dB?oc=5",
+            "date": "2026-12-31T15:47:00+00:00",
+            "importance": 4,
+            "pourquoi": "Le nouveau SUV Porsche à moteur V8 est un lancement produit important pour la marque."
+          },
+          {
+            "titre": "Voici le milliardaire qui a déboursé 40 millions de dollars pour la première voiture électrique de Ferrari",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaDJiQlpMSHJwMTZOQlFyUEFVbWFORDB6OFlWOVN4QkczVDBrUHZIQWhreFZ3X0RSS3QxUm9oZGpxNkxKUGtZTm84b2JlbmxfWEYzaGtocnFYbExHVTAxWU45a2J5bHpDbEY5Q0pWejAwcm1BWVRUS1FHY2lSdUQ4U25n?oc=5",
+            "date": "2026-12-31T08:09:42+00:00",
+            "importance": 3,
+            "pourquoi": "L'achat de la première Ferrari électrique pour 40 millions de dollars illustre la valeur des modèles rares de la marque."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "Ford pourrait revenir sur le marché des petites sportives avec un modèle dérivé de l'Alpine A290, tandis que Renault étudie des électriques à 1000 km d'autonomie grâce à un moteur essence. Côté stratégie, la Clio conforte Renault dans sa « stratégie à deux jambes » après une première année, et BYD offre sa conduite autonome quand Tesla la fait payer.",
+        "resume": "BYD poursuit la reprise en main de la distribution de ses voitures en Europe. Par ailleurs, l'arrivée en Europe du grand SUV Renault Filante, d'origine franco-chinoise, est de nouveau évoquée.",
         "actus": [
           {
-            "titre": "Ford pourrait faire son retour sur le marché des petites voitures sportives, avec un modèle dérivé de l'Alpine A290",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbjZkQVRkVWxfLWZfamJid2lCRFBpOV9XUnJYWHpXbExaWDZKbTNTYzRmYVI1aF81blJ6SnBCOTdxQ2lJbVpVaVlqbDF0Zm9vYVZMOENSNEp5XzhZVl9udlVoX0VMbDdQeERiazFFNXJ0WUpkM3M1VTEtWmRzVENGOFFtaDFIbE9yUHROR05yM09HMHpmbHpEOEZvUDRKQWplOFAtNlNETmhMU3huMWd6dzFDWHM2cG1lTERxQWtBOVE1cGFDdTQzaTNSOXpNUld3NFdvVGhxN0ZURUp4ZUtLMHlUcUlXczROaTFwMEhyVHR0WGRkTlVZ?oc=5",
-            "date": "2026-12-30T13:30:22+00:00",
-            "importance": 5,
-            "pourquoi": "Un modèle Ford dérivé de l'Alpine A290 ferait entrer la plateforme Alpine dans une logique de partage avec un autre constructeur."
-          },
-          {
-            "titre": "Renault étudie des électriques à 1000 km d’autonomie grâce à un moteur essence",
-            "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM196U0x2TGh4X0RlNTdQQXRhX1NOZzYwT2tCUmpmc3VtTEtmZnlyNFVDcTc3aEE3NS1rcVdxM05xYWIyTTd1S3FFNUNVTlkzd0ZEOEdVYUFXZVphSzFqNUpWWnhXX0Y5TVNCbERCaXE2cGJiMGxxMFF6d25idlF1UFZxUTY5RDZrOXFMbXBvbUV5NVVnVEo2bFNuOUp5OHljaUlZbER1Wm5ZVGREOU1UZ2p0eWEzRzZEY1l5bUduZU5XUQ?oc=5",
-            "date": "2026-12-30T12:00:16+00:00",
-            "importance": 4,
-            "pourquoi": "Renault étudie des électriques à très grande autonomie grâce à un moteur essence, signe d'une piste technologique stratégique."
-          },
-          {
-            "titre": "Renault Clio. Une première année qui conforte la marque dans sa « stratégie à deux jambes",
+            "titre": "BYD poursuit la reprise en main de la distribution de ses voitures en Europe",
             "source": "L'argus",
-            "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeE5iLV9HSUhHU1I3U0lhRU1SNS1xREFBVkIxbmdKWkF0RHk4d1VnbHdONF93TzZfSmNRd185LXFNVnJSY1IwSGtibnN3S3ZWZmpfYUNuaGRfdzZ0YTA2dFRmRk05bFN1cEVJaUpDWkh5RDJGSC1mSXNIaGlkdGN0TWpZa2lNUEg3ZEhuOFJ1aWhPNVgxbkIyLUZzeDVIQ3Y2TEpPbHJ2NFVIV1BwcVFxNTk3WWxBaW14eTEtdjRjczlTcU5oMFVvcU9EUTZLLWtkSTd1NU8xd0R2R3I3ZlJXck1R?oc=5",
-            "date": "2026-12-30T09:00:00+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWxvZG1fUzNJemlNUlJsWG9GbF9YS1J2cllXT3E1T3d0cWpLSEJKZnJkSEZvTHdnd05XZ280QWZuN0lzdzNGZ2lpZUwtZXQ1ZmN6SUtCY1VYX1RKLTNtSjZ2Zk9EWTVuT1JrbTVDbHdqMmFWV2lRb2kwZVhFYnp5OHVyUm8yTE10b2RfU2RMdmE4RmtTZmd5MW54V1AwOXU5bWQ4ZWdsZm1nTk9wSmE3XzMzS0ZUWDZRRzBBZHp1RTduUlA1V0hnbWdXNmh1dnB4aWVvRA?oc=5",
+            "date": "2026-12-31T14:13:00+00:00",
             "importance": 4,
-            "pourquoi": "Le bilan de la première année de la Clio éclaire la stratégie « à deux jambes » de Renault."
+            "pourquoi": "BYD renforce son contrôle sur son réseau de distribution européen, un choix structurant pour sa stratégie sur le marché."
           },
           {
-            "titre": "Quand Tesla fait payer sa conduite autonome, BYD fait cadeau de la sienne",
-            "source": "Caradisiac",
-            "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3B2RDIzcGdPY1dkY0FqQk1aOEFpdE1ySzVnYjdrSEtLZUczMFVtWTcybFNreFNKQXhpX0lqTmhHUTBhZjRJRk1LZ0pHdXNTQ1Byai1TRFhDZ3VtV1NzVHpqMUdSb251Z3BtT1ZVbEF3MmpBNlJRYjlBR21OdFhrdkRMRTVXN3FLbWxVUzRZWllkMDFrNmtZQzNqcVZuakJfbTZRTjdWVl9sR2hfSVk4?oc=5",
-            "date": "2026-12-30T11:30:00+00:00",
+            "titre": "Renault Filante : et si le grand SUV franco-chinois arrivait finalement en Europe ?",
+            "source": "Auto Plus",
+            "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1h2MEpJYU9wM25ZQUFpX3ZHNWNjWlJ4SUFzdHlXUDF4eEhrWnN1WUI5S2o5c2h0cXRNaXBsSWVHMDNOWERkbzBmT2xzVkFadHFNSGh3MWpYZG9PMkJHZXlUaTE4T2NZMGktckp6c1AydGVvZkFrUXExRm1wQmVQamRMdEM5WjdBaldBd0w3b0V4a2hpS25HUWdBVW1wZmpHQ1ljM2Vma1U3VngySzZ6ZU1waXAwNDFNTHRmNTZ3UmhNV0lV?oc=5",
+            "date": "2026-12-31T13:30:50+00:00",
             "importance": 3,
-            "pourquoi": "BYD propose gratuitement sa conduite autonome là où Tesla la facture, ce qui révèle deux stratégies commerciales opposées."
+            "pourquoi": "Un possible lancement européen du grand SUV Renault Filante élargirait la gamme Renault et illustre sa coopération avec la Chine."
           }
         ]
       },
       {
         "id": "f1",
         "nom": "Formule 1",
-        "resume": "Synthèse indisponible.",
-        "actus": [
-          {
-            "titre": "Leclerc: Ferrari yet to push upgraded car | Formula 1®",
-            "source": "Formula 1",
-            "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3VnS2xnMnpaU3NueWs5OWlJbE9kbHo1cmV5OU9oZl9EdUtMNHkzTFlmYnloQkpUcEdQSEpuZmkyTXhqcGZzM21XaGhNNHA2T2NXc2M5ZTZWWkpzcXBIZGVrNTJoTzJyb1NWMVh0YzFmcHRhMjN5blBvN3VuSFEwd0hkVFd0ei1HbWVIejZTeTluRTZFR0sxdjhZb1JSblNxMUVwNlNyeUZ4bzZncEE?oc=5",
-            "date": "2026-12-30T15:31:04+00:00",
-            "importance": 1
-          },
-          {
-            "titre": "‘We’ll see tomorrow’ – Vasseur cautious despite Ferrari’s impressive Friday pace in Monaco",
-            "source": "Formula 1",
-            "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObmhoRVFyQ0FMUVI3ZjYyVEd6VEVaRFhKYTJGQnJ5azJlRUdrWEI1Qmg2TUdXTnhtdEREdk5reUI4UXRMd2NOcWJtOGJ5Sll4cDlzNkszZVFVaWszajVjTDAyTVhsVTBiWWJJUTJlSmpjZDZoc3NFd0p4Y2dsdGhLaEZNdUZTTTVfT3JteE9GdDFaZm41MEZBaEV2SThPZnFrSXM4WHVVN2lQOWFUc3hDZHpMcnRIeE14MmR3RmFSa3c1MzNBZ3dMU2NWLUM2eHBqOEd2UXprNGhjTDg?oc=5",
-            "date": "2026-12-30T14:14:14+00:00",
-            "importance": 1
-          },
-          {
-            "titre": "Colapinto : \"On était au tapis, mais on s'est relevés\"",
-            "source": "Motorsport.com France",
-            "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnktbWRvYWFKMk1GQmNUUU50dWtHZnJHZlF3X0VvS01ZSkw5MDJKM0h5a1N4RGxuaFpqWTZ6amhqVWpIX01icTN4Q1dmaHFfNk9YdVZXNGwycXJMVjllTng0UkJZUHAxenM1YUZJLVNkb1hSalNuRUd0d01PQWdMbEZweFZvV2Uwb0Z5Q2RsRi1jNWtwbjBCVlB3?oc=5",
-            "date": "2026-12-30T14:12:14+00:00",
-            "importance": 1
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       },
       {
         "id": "padel",
@@ -113,79 +99,71 @@
       {
         "id": "pouvoir_achat",
         "nom": "Pouvoir d'achat des Français",
-        "resume": "Le Monde s'intéresse aux effets de la baisse du pouvoir d'achat sur les vacances des ménages.",
-        "actus": [
-          {
-            "titre": "Pouvoir d’achat en baisse : quels effets sur les vacances ?",
-            "source": "Le Monde.fr",
-            "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0pPT3htRndDbjdkWDNHWEJaeGtFMlQxYkpJMzk4cXRFME9LSDBISTJZVWVJMGc1dFR1bnE2U00xTmZIUzhITFV5dU5KR3RVb2lHWjlncS16V0tZby01SDNCODVVMnFvNW5rU2NjdnNBSHdFRVJSQWpCU2FwMV9GR1EweHFuTndqeU13ZFZaRm91bUtORkx5V012M2k4MXVDS1pwazNnVTFyWndqME9zTnF4WUVMbTQ1a2Fwdw?oc=5",
-            "date": "2026-12-30T21:40:36+00:00",
-            "importance": 2,
-            "pourquoi": "Il aborde l'impact de la baisse du pouvoir d'achat sur les dépenses de vacances des ménages."
-          }
-        ]
+        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
+        "actus": []
       }
     ]
   },
   "accueil": {
     "une": {
-      "titre": "Ford pourrait faire son retour sur le marché des petites voitures sportives, avec un modèle dérivé de l'Alpine A290",
-      "source": "Auto Plus",
-      "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbjZkQVRkVWxfLWZfamJid2lCRFBpOV9XUnJYWHpXbExaWDZKbTNTYzRmYVI1aF81blJ6SnBCOTdxQ2lJbVpVaVlqbDF0Zm9vYVZMOENSNEp5XzhZVl9udlVoX0VMbDdQeERiazFFNXJ0WUpkM3M1VTEtWmRzVENGOFFtaDFIbE9yUHROR05yM09HMHpmbHpEOEZvUDRKQWplOFAtNlNETmhMU3huMWd6dzFDWHM2cG1lTERxQWtBOVE1cGFDdTQzaTNSOXpNUld3NFdvVGhxN0ZURUp4ZUtLMHlUcUlXczROaTFwMEhyVHR0WGRkTlVZ?oc=5",
-      "date": "2026-12-30T13:30:22+00:00",
+      "titre": "Vous rêvez d’une Porsche 911 ou d’une BMW M2 ? Dès aujourd’hui en France, il faudra payer 90 000€ de taxe (ça fait mal)",
+      "source": "Caradisiac",
+      "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT28yS2R0ODJGVUVNUER3SmhIQmJoSTlXa2VETDZBNkNQSkZ4SGxjTjZsdEFHNnc4d3A5cXFhQXJTT1FQMl9FVjBJVWg0M0ttalNQTFA3Q3VpakpZeDdWNlVOVzd0a1dTR0liU3FiOUMtM3JxY0Z0ZGxmWURNTnJtU05wYV8yYmtGcFdBSk50VzBRYXhnMVA3UHdWb2g1NXhmcENBbzVmWTBzOTQ0NHkzUDZEclJIN3lSMUZCNTNYNmIxZHE2S29HaWtWWGtsX1NydGREWjE3eE55Y2c1ell5SklaOWpVMzJINkE?oc=5",
+      "date": "2027-01-01T06:00:00+00:00",
       "importance": 5,
-      "pourquoi": "Un modèle Ford dérivé de l'Alpine A290 ferait entrer la plateforme Alpine dans une logique de partage avec un autre constructeur.",
-      "sujet": "Automobile (autres segments)",
+      "pourquoi": "Une taxe de 90 000 € applicable dès aujourd'hui en France touche directement le marché des sportives premium comme la 911 et la BMW M2.",
+      "sujet": "Automobile premium",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "Pouvoir d’achat en baisse : quels effets sur les vacances ?",
-        "source": "Le Monde.fr",
-        "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0pPT3htRndDbjdkWDNHWEJaeGtFMlQxYkpJMzk4cXRFME9LSDBISTJZVWVJMGc1dFR1bnE2U00xTmZIUzhITFV5dU5KR3RVb2lHWjlncS16V0tZby01SDNCODVVMnFvNW5rU2NjdnNBSHdFRVJSQWpCU2FwMV9GR1EweHFuTndqeU13ZFZaRm91bUtORkx5V012M2k4MXVDS1pwazNnVTFyWndqME9zTnF4WUVMbTQ1a2Fwdw?oc=5",
-        "date": "2026-12-30T21:40:36+00:00",
-        "importance": 2,
-        "pourquoi": "Il aborde l'impact de la baisse du pouvoir d'achat sur les dépenses de vacances des ménages.",
-        "sujet": "Pouvoir d'achat des Français",
-        "rubrique": "finance"
+        "titre": "BYD poursuit la reprise en main de la distribution de ses voitures en Europe",
+        "source": "L'argus",
+        "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWxvZG1fUzNJemlNUlJsWG9GbF9YS1J2cllXT3E1T3d0cWpLSEJKZnJkSEZvTHdnd05XZ280QWZuN0lzdzNGZ2lpZUwtZXQ1ZmN6SUtCY1VYX1RKLTNtSjZ2Zk9EWTVuT1JrbTVDbHdqMmFWV2lRb2kwZVhFYnp5OHVyUm8yTE10b2RfU2RMdmE4RmtTZmd5MW54V1AwOXU5bWQ4ZWdsZm1nTk9wSmE3XzMzS0ZUWDZRRzBBZHp1RTduUlA1V0hnbWdXNmh1dnB4aWVvRA?oc=5",
+        "date": "2026-12-31T14:13:00+00:00",
+        "importance": 4,
+        "pourquoi": "BYD renforce son contrôle sur son réseau de distribution européen, un choix structurant pour sa stratégie sur le marché.",
+        "sujet": "Automobile (autres segments)",
+        "rubrique": "auto_sport"
       },
       {
-        "titre": "La Ferrari 550 Maranello est de retour (et a perdu son toit)",
+        "titre": "Le nouveau SUV Porsche fait rugir son V8",
         "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yTmpKbjFlY3piQm43NDZwX0ltM3UtSFFLcHRUUzR3S3d2elh4THBCdmNrZWJhZWNFbENSUHVPdUJ3cjRBRnBLcE9BaUJubUhmV2FBaHpZY1UyVUxHNTFyOTNMdFR6UkprdGFmTkRMLXFHc3c?oc=5",
-        "date": "2026-12-30T14:08:21+00:00",
-        "importance": 2,
-        "pourquoi": "Retour d'une Ferrari 550 Maranello sans toit, une information secondaire sur la marque.",
+        "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByQWt1cjBvSWZyT2Q4emJ1WGZsUG4yZzFaQ3g3UUlLSDBfQU9vLUQyZVhQMVRaODRTQnUxdHVMeXdrNW50c25iVEdLRUtNMnE3THAwZndkdGIzbkJ0Qk15STFrNFpwbVQ5Q0FlQ1dB?oc=5",
+        "date": "2026-12-31T15:47:00+00:00",
+        "importance": 4,
+        "pourquoi": "Le nouveau SUV Porsche à moteur V8 est un lancement produit important pour la marque.",
         "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Leclerc: Ferrari yet to push upgraded car | Formula 1®",
-        "source": "Formula 1",
-        "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3VnS2xnMnpaU3NueWs5OWlJbE9kbHo1cmV5OU9oZl9EdUtMNHkzTFlmYnloQkpUcEdQSEpuZmkyTXhqcGZzM21XaGhNNHA2T2NXc2M5ZTZWWkpzcXBIZGVrNTJoTzJyb1NWMVh0YzFmcHRhMjN5blBvN3VuSFEwd0hkVFd0ei1HbWVIejZTeTluRTZFR0sxdjhZb1JSblNxMUVwNlNyeUZ4bzZncEE?oc=5",
-        "date": "2026-12-30T15:31:04+00:00",
-        "importance": 1,
-        "sujet": "Formule 1",
+        "titre": "Porsche prépare plusieurs 911 spéciales pour gagner beaucoup d’argent (et s’inspirer de Ferrari)",
+        "source": "Caradisiac",
+        "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlQ1VUY2XzZOdVptY0JtdV9hTGdtbUptbUUtVk5rSHJ6TVZTZjJuZF9lZnBHLTFaYVVDVTVSUXRsSjZZX1BUd19NU281UTNoX3hCbWZ0aFdCWl84YzFUQzFVcUZ6azB0c2lOOFZRb2dWLW8wZU5HZEhwSUZkZkJUX01tUDRnaXo1TGFRMi05bF9yS0VPYTRtdzJkdzJGZ0hpcHpUNzdyUnhmTWk4WC1oTko0elM3aEZybFR2R1lMMGc4STgyb01CeFlleVQ?oc=5",
+        "date": "2026-12-31T11:00:00+00:00",
+        "importance": 4,
+        "pourquoi": "La stratégie de Porsche, qui prépare plusieurs 911 spéciales pour accroître ses profits en s'inspirant de Ferrari, éclaire l'évolution du haut de gamme.",
+        "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Renault étudie des électriques à 1000 km d’autonomie grâce à un moteur essence",
+        "titre": "Renault Filante : et si le grand SUV franco-chinois arrivait finalement en Europe ?",
         "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM196U0x2TGh4X0RlNTdQQXRhX1NOZzYwT2tCUmpmc3VtTEtmZnlyNFVDcTc3aEE3NS1rcVdxM05xYWIyTTd1S3FFNUNVTlkzd0ZEOEdVYUFXZVphSzFqNUpWWnhXX0Y5TVNCbERCaXE2cGJiMGxxMFF6d25idlF1UFZxUTY5RDZrOXFMbXBvbUV5NVVnVEo2bFNuOUp5OHljaUlZbER1Wm5ZVGREOU1UZ2p0eWEzRzZEY1l5bUduZU5XUQ?oc=5",
-        "date": "2026-12-30T12:00:16+00:00",
-        "importance": 4,
-        "pourquoi": "Renault étudie des électriques à très grande autonomie grâce à un moteur essence, signe d'une piste technologique stratégique.",
+        "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1h2MEpJYU9wM25ZQUFpX3ZHNWNjWlJ4SUFzdHlXUDF4eEhrWnN1WUI5S2o5c2h0cXRNaXBsSWVHMDNOWERkbzBmT2xzVkFadHFNSGh3MWpYZG9PMkJHZXlUaTE4T2NZMGktckp6c1AydGVvZkFrUXExRm1wQmVQamRMdEM5WjdBaldBd0w3b0V4a2hpS25HUWdBVW1wZmpHQ1ljM2Vma1U3VngySzZ6ZU1waXAwNDFNTHRmNTZ3UmhNV0lV?oc=5",
+        "date": "2026-12-31T13:30:50+00:00",
+        "importance": 3,
+        "pourquoi": "Un possible lancement européen du grand SUV Renault Filante élargirait la gamme Renault et illustre sa coopération avec la Chine.",
         "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Renault Clio. Une première année qui conforte la marque dans sa « stratégie à deux jambes",
-        "source": "L'argus",
-        "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeE5iLV9HSUhHU1I3U0lhRU1SNS1xREFBVkIxbmdKWkF0RHk4d1VnbHdONF93TzZfSmNRd185LXFNVnJSY1IwSGtibnN3S3ZWZmpfYUNuaGRfdzZ0YTA2dFRmRk05bFN1cEVJaUpDWkh5RDJGSC1mSXNIaGlkdGN0TWpZa2lNUEg3ZEhuOFJ1aWhPNVgxbkIyLUZzeDVIQ3Y2TEpPbHJ2NFVIV1BwcVFxNTk3WWxBaW14eTEtdjRjczlTcU5oMFVvcU9EUTZLLWtkSTd1NU8xd0R2R3I3ZlJXck1R?oc=5",
-        "date": "2026-12-30T09:00:00+00:00",
-        "importance": 4,
-        "pourquoi": "Le bilan de la première année de la Clio éclaire la stratégie « à deux jambes » de Renault.",
-        "sujet": "Automobile (autres segments)",
+        "titre": "Voici le milliardaire qui a déboursé 40 millions de dollars pour la première voiture électrique de Ferrari",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaDJiQlpMSHJwMTZOQlFyUEFVbWFORDB6OFlWOVN4QkczVDBrUHZIQWhreFZ3X0RSS3QxUm9oZGpxNkxKUGtZTm84b2JlbmxfWEYzaGtocnFYbExHVTAxWU45a2J5bHpDbEY5Q0pWejAwcm1BWVRUS1FHY2lSdUQ4U25n?oc=5",
+        "date": "2026-12-31T08:09:42+00:00",
+        "importance": 3,
+        "pourquoi": "L'achat de la première Ferrari électrique pour 40 millions de dollars illustre la valeur des modèles rares de la marque.",
+        "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       }
     ]
