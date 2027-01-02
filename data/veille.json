@@ -1,66 +1,66 @@
 {
-  "genere_le": "2027-01-01T07:45:23.432793+00:00",
+  "genere_le": "2027-01-02T07:31:33.496513+00:00",
   "rubriques": {
     "auto_sport": [
       {
         "id": "auto_premium",
         "nom": "Automobile premium",
-        "resume": "Porsche est au cœur de l'actualité : un nouveau SUV à moteur V8 est annoncé et plusieurs 911 spéciales seraient en préparation, dans une logique de rentabilité inspirée de Ferrari. En France, une taxe de 90 000 € s'applique dès aujourd'hui sur des modèles comme la 911 et la BMW M2, et la première Ferrari électrique a été acquise pour 40 millions de dollars par un milliardaire.",
+        "resume": "Mercedes-AMG lance un nouveau modèle de 544 chevaux. Côté exclusivités, Ferrari dévoile la CZ26, une SF90 transformée en modèle unique, et réserve des Purosangue spéciales à quelques clients, tandis que Louis Vuitton et Singer signent deux Porsche 911 exclusives et qu'une 911 de 830 ch renaît en série limitée de 30 exemplaires.",
         "actus": [
           {
-            "titre": "Vous rêvez d’une Porsche 911 ou d’une BMW M2 ? Dès aujourd’hui en France, il faudra payer 90 000€ de taxe (ça fait mal)",
-            "source": "Caradisiac",
-            "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT28yS2R0ODJGVUVNUER3SmhIQmJoSTlXa2VETDZBNkNQSkZ4SGxjTjZsdEFHNnc4d3A5cXFhQXJTT1FQMl9FVjBJVWg0M0ttalNQTFA3Q3VpakpZeDdWNlVOVzd0a1dTR0liU3FiOUMtM3JxY0Z0ZGxmWURNTnJtU05wYV8yYmtGcFdBSk50VzBRYXhnMVA3UHdWb2g1NXhmcENBbzVmWTBzOTQ0NHkzUDZEclJIN3lSMUZCNTNYNmIxZHE2S29HaWtWWGtsX1NydGREWjE3eE55Y2c1ell5SklaOWpVMzJINkE?oc=5",
-            "date": "2027-01-01T06:00:00+00:00",
-            "importance": 5,
-            "pourquoi": "Une taxe de 90 000 € applicable dès aujourd'hui en France touche directement le marché des sportives premium comme la 911 et la BMW M2."
-          },
-          {
-            "titre": "Porsche prépare plusieurs 911 spéciales pour gagner beaucoup d’argent (et s’inspirer de Ferrari)",
-            "source": "Caradisiac",
-            "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlQ1VUY2XzZOdVptY0JtdV9hTGdtbUptbUUtVk5rSHJ6TVZTZjJuZF9lZnBHLTFaYVVDVTVSUXRsSjZZX1BUd19NU281UTNoX3hCbWZ0aFdCWl84YzFUQzFVcUZ6azB0c2lOOFZRb2dWLW8wZU5HZEhwSUZkZkJUX01tUDRnaXo1TGFRMi05bF9yS0VPYTRtdzJkdzJGZ0hpcHpUNzdyUnhmTWk4WC1oTko0elM3aEZybFR2R1lMMGc4STgyb01CeFlleVQ?oc=5",
-            "date": "2026-12-31T11:00:00+00:00",
-            "importance": 4,
-            "pourquoi": "La stratégie de Porsche, qui prépare plusieurs 911 spéciales pour accroître ses profits en s'inspirant de Ferrari, éclaire l'évolution du haut de gamme."
-          },
-          {
-            "titre": "Le nouveau SUV Porsche fait rugir son V8",
+            "titre": "Une nouvelle Mercedes-AMG de 544 chevaux débarque",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByQWt1cjBvSWZyT2Q4emJ1WGZsUG4yZzFaQ3g3UUlLSDBfQU9vLUQyZVhQMVRaODRTQnUxdHVMeXdrNW50c25iVEdLRUtNMnE3THAwZndkdGIzbkJ0Qk15STFrNFpwbVQ5Q0FlQ1dB?oc=5",
-            "date": "2026-12-31T15:47:00+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcXlqSWpRdmRxX1FGVW45OXF1RkJFU3hRN0pBNHdnd2FLR3Znb0VpYS1yMmVfZDN6aWZsYTlQX1JWV0YxWHhhMHpFUEczX085N0ZUMm1nQW9NREVmSHVKUFRWVEQtVTkyWXFpQzRCeWpFVnF3T244emdKTzMyX3RXWk8ydlIzck15Znc?oc=5",
+            "date": "2027-01-01T08:16:18+00:00",
             "importance": 4,
-            "pourquoi": "Le nouveau SUV Porsche à moteur V8 est un lancement produit important pour la marque."
+            "pourquoi": "Arrivée d'une nouvelle Mercedes-AMG de 544 chevaux, nouveauté au catalogue de la marque."
           },
           {
-            "titre": "Voici le milliardaire qui a déboursé 40 millions de dollars pour la première voiture électrique de Ferrari",
+            "titre": "Ferrari CZ26 : La SF90 transformée en un modèle unique et surprenant",
             "source": "Motor1.com France",
-            "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaDJiQlpMSHJwMTZOQlFyUEFVbWFORDB6OFlWOVN4QkczVDBrUHZIQWhreFZ3X0RSS3QxUm9oZGpxNkxKUGtZTm84b2JlbmxfWEYzaGtocnFYbExHVTAxWU45a2J5bHpDbEY5Q0pWejAwcm1BWVRUS1FHY2lSdUQ4U25n?oc=5",
-            "date": "2026-12-31T08:09:42+00:00",
+            "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SajJ2eDhIOE1HcnJGaEY1QXVOblB6ZVdaOEF6WW1VMEIxZnUzN2dOVVBIcF9Mdy1WdWhqV292VDVJZ0ZUZHBGaEE0aGFQUjRzOUxDd1ZjTzg3SGw2S1g0Yk9odlJMOWw2QTRnQTVab3JNNGJSS2lzeHpHWWR0QQ?oc=5",
+            "date": "2027-01-01T12:42:25+00:00",
             "importance": 3,
-            "pourquoi": "L'achat de la première Ferrari électrique pour 40 millions de dollars illustre la valeur des modèles rares de la marque."
+            "pourquoi": "Ferrari CZ26 : une SF90 transformée en modèle unique, signe de la stratégie de personnalisation extrême de la marque."
+          },
+          {
+            "titre": "Louis Vuitton et Singer ont construit deux Porsche 911 incroyablement exclusives",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vM3lRSzlQNnY5Vk9DOHFtelFpZGJ6N215UVZsNm0xZXFyUlRUUmxNWTdkNDNlREMza253bVpDU1JDSDdJLVZ5TUdNWGJkZTJiV1kyRVhVdWNxbkREU2RmcGstNW5JQXByMVZMc1psbnVkSUZ6U1E?oc=5",
+            "date": "2027-01-01T11:21:01+00:00",
+            "importance": 3,
+            "pourquoi": "Collaboration entre Louis Vuitton et Singer autour de deux Porsche 911 exclusives, à la croisée du luxe et de l'automobile."
+          },
+          {
+            "titre": "Cette Porsche 911 de 830 ch renaît sous la forme d'un monstre GT de 30 exemplaires",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QLTBrbVYtbjlfZTBHNXdzMmZ6dWF6WFNUcTdRRWo1OF9UbzNycUZjTFhjUWY5Q0FaaVZWaHBBUVhmdFhiNzluN1FyNnZPclAyRm5zNEdScDgyR0RkaVdmcmZTLWt2c0UxSGszZXd3?oc=5",
+            "date": "2027-01-01T10:13:51+00:00",
+            "importance": 2,
+            "pourquoi": "Une Porsche 911 de 830 ch devient une GT produite à 30 exemplaires seulement."
+          },
+          {
+            "titre": "Ces Ferrari Purosangue spéciales ne sont pas pour « nous »",
+            "source": "Motor1.com France",
+            "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3pYUVEtN3R3TVZKR1JrSUN1TDlZNXlpdTBIZ0pIbGhJRm1iczNrZTBSS2hsS3ltZzBDTTZfSXlLZmttOWRxRTNYM09BRnFfWFVFOF9nMUFmN3dVaVVUUDdDQTE4SEZSc0RkamQ0VUQzWktKcml4M2F2WDFIblBvVzBsTTh5RGtEV2xwMQ?oc=5",
+            "date": "2027-01-01T07:33:43+00:00",
+            "importance": 2,
+            "pourquoi": "Des Ferrari Purosangue spéciales, réservées à une clientèle très restreinte, illustrent la politique d'éditions exclusives du Cavallino."
           }
         ]
       },
       {
         "id": "auto_autres",
         "nom": "Automobile (autres segments)",
-        "resume": "BYD poursuit la reprise en main de la distribution de ses voitures en Europe. Par ailleurs, l'arrivée en Europe du grand SUV Renault Filante, d'origine franco-chinoise, est de nouveau évoquée.",
+        "resume": "Auto Plus publie l'essai de la nouvelle Renault Clio par une conductrice de Peugeot 208 hybride, qui retient surtout sa sobriété.",
         "actus": [
           {
-            "titre": "BYD poursuit la reprise en main de la distribution de ses voitures en Europe",
-            "source": "L'argus",
-            "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWxvZG1fUzNJemlNUlJsWG9GbF9YS1J2cllXT3E1T3d0cWpLSEJKZnJkSEZvTHdnd05XZ280QWZuN0lzdzNGZ2lpZUwtZXQ1ZmN6SUtCY1VYX1RKLTNtSjZ2Zk9EWTVuT1JrbTVDbHdqMmFWV2lRb2kwZVhFYnp5OHVyUm8yTE10b2RfU2RMdmE4RmtTZmd5MW54V1AwOXU5bWQ4ZWdsZm1nTk9wSmE3XzMzS0ZUWDZRRzBBZHp1RTduUlA1V0hnbWdXNmh1dnB4aWVvRA?oc=5",
-            "date": "2026-12-31T14:13:00+00:00",
-            "importance": 4,
-            "pourquoi": "BYD renforce son contrôle sur son réseau de distribution européen, un choix structurant pour sa stratégie sur le marché."
-          },
-          {
-            "titre": "Renault Filante : et si le grand SUV franco-chinois arrivait finalement en Europe ?",
+            "titre": "Isabelle roule en Peugeot 208 hybride et a essayé la nouvelle Renault Clio : « La sobriété de cette Clio a de quoi me faire réfléchir »",
             "source": "Auto Plus",
-            "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1h2MEpJYU9wM25ZQUFpX3ZHNWNjWlJ4SUFzdHlXUDF4eEhrWnN1WUI5S2o5c2h0cXRNaXBsSWVHMDNOWERkbzBmT2xzVkFadHFNSGh3MWpYZG9PMkJHZXlUaTE4T2NZMGktckp6c1AydGVvZkFrUXExRm1wQmVQamRMdEM5WjdBaldBd0w3b0V4a2hpS25HUWdBVW1wZmpHQ1ljM2Vma1U3VngySzZ6ZU1waXAwNDFNTHRmNTZ3UmhNV0lV?oc=5",
-            "date": "2026-12-31T13:30:50+00:00",
-            "importance": 3,
-            "pourquoi": "Un possible lancement européen du grand SUV Renault Filante élargirait la gamme Renault et illustre sa coopération avec la Chine."
+            "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaktnWmJVclYzaDhsS2xxTndJaG9vdWpfNmt4SEc4anJxRkhIZmg5MjNKbGo5bTBSUDYtQnA2ZmVVZkM0eTYzOUlrNXcyTTZ0clQ2aUdURklzN2VpMVM2c3RIRFZ3UjVZbEJXVlp1dDgwdnRkVERsX2dPcWZDOGpvMHRLb3hCZkt4bnFSQ0g5WUkxbDhYdHBUeFE5NmJ0QlRLV19rTHMwY3dHenRBQnYybzVOSlQzYWFyTXZNd2VTODBZdHVfOTFndjJaMFg5MWZ5NFY4OXlHNlIxT21raG9LMnF2TkFuWFA1MkRtZmZWX0tYeDdkempQN3ZvbVZha0c1a0RtUTlYeDVQQWtUWHYtU3c4MVpPV21KOVJMeXZWc05vc2lhNDI0?oc=5",
+            "date": "2027-01-01T11:30:30+00:00",
+            "importance": 2,
+            "pourquoi": "Retour d'usage sur la nouvelle Clio, comparée à une Peugeot 208 hybride, avec la sobriété comme point fort."
           }
         ]
       },
@@ -73,8 +73,17 @@
       {
         "id": "padel",
         "nom": "Padel",
-        "resume": "Pas d'actualité marquante sur ce sujet aujourd'hui.",
-        "actus": []
+        "resume": "Padel Magazine s'interroge sur la capacité de Lebrón et Augsburger à devenir les principaux rivaux de Coello et Tapia en 2027, à l'aube de la nouvelle saison du circuit.",
+        "actus": [
+          {
+            "titre": "Lebrón / Augsburger peuvent-ils devenir les principaux rivaux de Coello / Tapia en 2027 ?",
+            "source": "Padel Magazine",
+            "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXBEaTF5WDFDa2dUeDAzaVBlc0pCWVQxQW9EMVd4VnRLUmtkUW1LSERaYkdBYjFDZDF1Zk1TeUpMYVlqQWRiRXBFZHRYbWF4a0QtN182cWk5X3VGZUwtT1Zlamx1dFlrRGJiT0dUS3FOdGFQY2RvRWhZdmZhTzFBUEExMU0tTjhGYUpXVGxvWjJvbk84T0QyYkxfWmU4UWlObnBpZE5NV2ZTVUhZYmc?oc=5",
+            "date": "2027-01-01T13:14:39+00:00",
+            "importance": 3,
+            "pourquoi": "Analyse de début de saison sur la paire Coello / Tapia et ses rivaux potentiels en 2027."
+          }
+        ]
       },
       {
         "id": "wec",
@@ -106,63 +115,63 @@
   },
   "accueil": {
     "une": {
-      "titre": "Vous rêvez d’une Porsche 911 ou d’une BMW M2 ? Dès aujourd’hui en France, il faudra payer 90 000€ de taxe (ça fait mal)",
-      "source": "Caradisiac",
-      "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT28yS2R0ODJGVUVNUER3SmhIQmJoSTlXa2VETDZBNkNQSkZ4SGxjTjZsdEFHNnc4d3A5cXFhQXJTT1FQMl9FVjBJVWg0M0ttalNQTFA3Q3VpakpZeDdWNlVOVzd0a1dTR0liU3FiOUMtM3JxY0Z0ZGxmWURNTnJtU05wYV8yYmtGcFdBSk50VzBRYXhnMVA3UHdWb2g1NXhmcENBbzVmWTBzOTQ0NHkzUDZEclJIN3lSMUZCNTNYNmIxZHE2S29HaWtWWGtsX1NydGREWjE3eE55Y2c1ell5SklaOWpVMzJINkE?oc=5",
-      "date": "2027-01-01T06:00:00+00:00",
-      "importance": 5,
-      "pourquoi": "Une taxe de 90 000 € applicable dès aujourd'hui en France touche directement le marché des sportives premium comme la 911 et la BMW M2.",
+      "titre": "Une nouvelle Mercedes-AMG de 544 chevaux débarque",
+      "source": "Motor1.com France",
+      "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcXlqSWpRdmRxX1FGVW45OXF1RkJFU3hRN0pBNHdnd2FLR3Znb0VpYS1yMmVfZDN6aWZsYTlQX1JWV0YxWHhhMHpFUEczX085N0ZUMm1nQW9NREVmSHVKUFRWVEQtVTkyWXFpQzRCeWpFVnF3T244emdKTzMyX3RXWk8ydlIzck15Znc?oc=5",
+      "date": "2027-01-01T08:16:18+00:00",
+      "importance": 4,
+      "pourquoi": "Arrivée d'une nouvelle Mercedes-AMG de 544 chevaux, nouveauté au catalogue de la marque.",
       "sujet": "Automobile premium",
       "rubrique": "auto_sport"
     },
     "autres": [
       {
-        "titre": "BYD poursuit la reprise en main de la distribution de ses voitures en Europe",
-        "source": "L'argus",
-        "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWxvZG1fUzNJemlNUlJsWG9GbF9YS1J2cllXT3E1T3d0cWpLSEJKZnJkSEZvTHdnd05XZ280QWZuN0lzdzNGZ2lpZUwtZXQ1ZmN6SUtCY1VYX1RKLTNtSjZ2Zk9EWTVuT1JrbTVDbHdqMmFWV2lRb2kwZVhFYnp5OHVyUm8yTE10b2RfU2RMdmE4RmtTZmd5MW54V1AwOXU5bWQ4ZWdsZm1nTk9wSmE3XzMzS0ZUWDZRRzBBZHp1RTduUlA1V0hnbWdXNmh1dnB4aWVvRA?oc=5",
-        "date": "2026-12-31T14:13:00+00:00",
-        "importance": 4,
-        "pourquoi": "BYD renforce son contrôle sur son réseau de distribution européen, un choix structurant pour sa stratégie sur le marché.",
-        "sujet": "Automobile (autres segments)",
+        "titre": "Lebrón / Augsburger peuvent-ils devenir les principaux rivaux de Coello / Tapia en 2027 ?",
+        "source": "Padel Magazine",
+        "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXBEaTF5WDFDa2dUeDAzaVBlc0pCWVQxQW9EMVd4VnRLUmtkUW1LSERaYkdBYjFDZDF1Zk1TeUpMYVlqQWRiRXBFZHRYbWF4a0QtN182cWk5X3VGZUwtT1Zlamx1dFlrRGJiT0dUS3FOdGFQY2RvRWhZdmZhTzFBUEExMU0tTjhGYUpXVGxvWjJvbk84T0QyYkxfWmU4UWlObnBpZE5NV2ZTVUhZYmc?oc=5",
+        "date": "2027-01-01T13:14:39+00:00",
+        "importance": 3,
+        "pourquoi": "Analyse de début de saison sur la paire Coello / Tapia et ses rivaux potentiels en 2027.",
+        "sujet": "Padel",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Le nouveau SUV Porsche fait rugir son V8",
-        "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByQWt1cjBvSWZyT2Q4emJ1WGZsUG4yZzFaQ3g3UUlLSDBfQU9vLUQyZVhQMVRaODRTQnUxdHVMeXdrNW50c25iVEdLRUtNMnE3THAwZndkdGIzbkJ0Qk15STFrNFpwbVQ5Q0FlQ1dB?oc=5",
-        "date": "2026-12-31T15:47:00+00:00",
-        "importance": 4,
-        "pourquoi": "Le nouveau SUV Porsche à moteur V8 est un lancement produit important pour la marque.",
-        "sujet": "Automobile premium",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Porsche prépare plusieurs 911 spéciales pour gagner beaucoup d’argent (et s’inspirer de Ferrari)",
-        "source": "Caradisiac",
-        "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlQ1VUY2XzZOdVptY0JtdV9hTGdtbUptbUUtVk5rSHJ6TVZTZjJuZF9lZnBHLTFaYVVDVTVSUXRsSjZZX1BUd19NU281UTNoX3hCbWZ0aFdCWl84YzFUQzFVcUZ6azB0c2lOOFZRb2dWLW8wZU5HZEhwSUZkZkJUX01tUDRnaXo1TGFRMi05bF9yS0VPYTRtdzJkdzJGZ0hpcHpUNzdyUnhmTWk4WC1oTko0elM3aEZybFR2R1lMMGc4STgyb01CeFlleVQ?oc=5",
-        "date": "2026-12-31T11:00:00+00:00",
-        "importance": 4,
-        "pourquoi": "La stratégie de Porsche, qui prépare plusieurs 911 spéciales pour accroître ses profits en s'inspirant de Ferrari, éclaire l'évolution du haut de gamme.",
-        "sujet": "Automobile premium",
-        "rubrique": "auto_sport"
-      },
-      {
-        "titre": "Renault Filante : et si le grand SUV franco-chinois arrivait finalement en Europe ?",
+        "titre": "Isabelle roule en Peugeot 208 hybride et a essayé la nouvelle Renault Clio : « La sobriété de cette Clio a de quoi me faire réfléchir »",
         "source": "Auto Plus",
-        "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1h2MEpJYU9wM25ZQUFpX3ZHNWNjWlJ4SUFzdHlXUDF4eEhrWnN1WUI5S2o5c2h0cXRNaXBsSWVHMDNOWERkbzBmT2xzVkFadHFNSGh3MWpYZG9PMkJHZXlUaTE4T2NZMGktckp6c1AydGVvZkFrUXExRm1wQmVQamRMdEM5WjdBaldBd0w3b0V4a2hpS25HUWdBVW1wZmpHQ1ljM2Vma1U3VngySzZ6ZU1waXAwNDFNTHRmNTZ3UmhNV0lV?oc=5",
-        "date": "2026-12-31T13:30:50+00:00",
-        "importance": 3,
-        "pourquoi": "Un possible lancement européen du grand SUV Renault Filante élargirait la gamme Renault et illustre sa coopération avec la Chine.",
+        "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaktnWmJVclYzaDhsS2xxTndJaG9vdWpfNmt4SEc4anJxRkhIZmg5MjNKbGo5bTBSUDYtQnA2ZmVVZkM0eTYzOUlrNXcyTTZ0clQ2aUdURklzN2VpMVM2c3RIRFZ3UjVZbEJXVlp1dDgwdnRkVERsX2dPcWZDOGpvMHRLb3hCZkt4bnFSQ0g5WUkxbDhYdHBUeFE5NmJ0QlRLV19rTHMwY3dHenRBQnYybzVOSlQzYWFyTXZNd2VTODBZdHVfOTFndjJaMFg5MWZ5NFY4OXlHNlIxT21raG9LMnF2TkFuWFA1MkRtZmZWX0tYeDdkempQN3ZvbVZha0c1a0RtUTlYeDVQQWtUWHYtU3c4MVpPV21KOVJMeXZWc05vc2lhNDI0?oc=5",
+        "date": "2027-01-01T11:30:30+00:00",
+        "importance": 2,
+        "pourquoi": "Retour d'usage sur la nouvelle Clio, comparée à une Peugeot 208 hybride, avec la sobriété comme point fort.",
         "sujet": "Automobile (autres segments)",
         "rubrique": "auto_sport"
       },
       {
-        "titre": "Voici le milliardaire qui a déboursé 40 millions de dollars pour la première voiture électrique de Ferrari",
+        "titre": "Ferrari CZ26 : La SF90 transformée en un modèle unique et surprenant",
         "source": "Motor1.com France",
-        "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaDJiQlpMSHJwMTZOQlFyUEFVbWFORDB6OFlWOVN4QkczVDBrUHZIQWhreFZ3X0RSS3QxUm9oZGpxNkxKUGtZTm84b2JlbmxfWEYzaGtocnFYbExHVTAxWU45a2J5bHpDbEY5Q0pWejAwcm1BWVRUS1FHY2lSdUQ4U25n?oc=5",
-        "date": "2026-12-31T08:09:42+00:00",
+        "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SajJ2eDhIOE1HcnJGaEY1QXVOblB6ZVdaOEF6WW1VMEIxZnUzN2dOVVBIcF9Mdy1WdWhqV292VDVJZ0ZUZHBGaEE0aGFQUjRzOUxDd1ZjTzg3SGw2S1g0Yk9odlJMOWw2QTRnQTVab3JNNGJSS2lzeHpHWWR0QQ?oc=5",
+        "date": "2027-01-01T12:42:25+00:00",
         "importance": 3,
-        "pourquoi": "L'achat de la première Ferrari électrique pour 40 millions de dollars illustre la valeur des modèles rares de la marque.",
+        "pourquoi": "Ferrari CZ26 : une SF90 transformée en modèle unique, signe de la stratégie de personnalisation extrême de la marque.",
+        "sujet": "Automobile premium",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "Louis Vuitton et Singer ont construit deux Porsche 911 incroyablement exclusives",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vM3lRSzlQNnY5Vk9DOHFtelFpZGJ6N215UVZsNm0xZXFyUlRUUmxNWTdkNDNlREMza253bVpDU1JDSDdJLVZ5TUdNWGJkZTJiV1kyRVhVdWNxbkREU2RmcGstNW5JQXByMVZMc1psbnVkSUZ6U1E?oc=5",
+        "date": "2027-01-01T11:21:01+00:00",
+        "importance": 3,
+        "pourquoi": "Collaboration entre Louis Vuitton et Singer autour de deux Porsche 911 exclusives, à la croisée du luxe et de l'automobile.",
+        "sujet": "Automobile premium",
+        "rubrique": "auto_sport"
+      },
+      {
+        "titre": "Cette Porsche 911 de 830 ch renaît sous la forme d'un monstre GT de 30 exemplaires",
+        "source": "Motor1.com France",
+        "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QLTBrbVYtbjlfZTBHNXdzMmZ6dWF6WFNUcTdRRWo1OF9UbzNycUZjTFhjUWY5Q0FaaVZWaHBBUVhmdFhiNzluN1FyNnZPclAyRm5zNEdScDgyR0RkaVdmcmZTLWt2c0UxSGszZXd3?oc=5",
+        "date": "2027-01-01T10:13:51+00:00",
+        "importance": 2,
+        "pourquoi": "Une Porsche 911 de 830 ch devient une GT produite à 30 exemplaires seulement.",
         "sujet": "Automobile premium",
         "rubrique": "auto_sport"
       }
